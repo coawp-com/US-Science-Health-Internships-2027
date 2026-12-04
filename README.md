@@ -2,7 +2,7 @@
 
 # US Science & Health Internships 2027
 
-**242 open internships, co-ops and student jobs** in lab and field science, research and healthcare across the US. Read straight from employers' own job boards and updated every 2 hours.
+**241 open internships, co-ops and student jobs** in lab and field science, research and healthcare across the US. Read straight from employers' own job boards and updated every 2 hours.
 
 If this list helps, star it so you can find it again and other students can find it too. Part of **[US Internships 2027](https://github.com/coawp-com/US-Internships-2027)**, the list of every field.
 
@@ -11,14 +11,14 @@ If this list helps, star it so you can find it again and other students can find
 
 | Category | Open roles | New this week |
 |:--|--:|--:|
-| [Science & Research](#science--research) | 224 | 26 |
+| [Science & Research](#science--research) | 223 | 26 |
 | [Healthcare](#healthcare) | 18 | 8 |
 
 Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2027), [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [business](https://github.com/coawp-com/US-Business-Internships-2027) and [finance](https://github.com/coawp-com/US-Finance-Internships-2027), or [science & health in Canada](https://github.com/coawp-com/Canadian-Science-Health-Internships-2027).
 
 ## Science & Research
 
-<sub>224 open roles</sub>
+<sub>223 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -191,7 +191,6 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **WSP** | Archaeology, Intern | Tempe, AZ | Summer 2027 | Oct 7 | [Apply ↗](https://coawp.com/go/16949b77-f14d-4822-b2ea-e266c94f7db2?from=github-us-science-health) |
 | **Kenvue** | R&D, Intern | Summit, NJ<br><sub>Hybrid</sub> | Summer 2027 | Oct 6 | [Apply ↗](https://coawp.com/go/10ea1679-8f38-4817-8839-e69ef3b52b6b?from=github-us-science-health) |
 | **P&G** | R&D PhD – Polymer Synthesis, Intern | Glendale, CA | Summer 2027 | Oct 6 | [Apply ↗](https://coawp.com/go/d7441ea8-fbd9-494b-bead-7be0b51c2c92?from=github-us-science-health) |
-| **Salesforce** | Tableau Research, Intern | Palo Alto, CA<br>Seattle, WA<br><sub>Hybrid</sub> | Summer 2027<br><sub>3 months</sub> | Oct 6 | [Apply ↗](https://coawp.com/go/54afc7f2-fe47-4b27-844a-a43448397ac7?from=github-us-science-health) |
 | **Insulet** | Graduate R&D Chemistry, Co-op | Acton, MA | Winter 2027<br><sub>6 months</sub> | Oct 5 | [Apply ↗](https://coawp.com/go/9bd1d05e-259f-4325-8959-64d7da224e99?from=github-us-science-health) |
 | **P&G** | Research & Development Scientist/​Engineer, Intern | Glendale, CA<br>Cincinnati, OH<br><sub>+2 more</sub> | Summer 2027<br><sub>3 months</sub> | Oct 5 | [Apply ↗](https://coawp.com/go/9bcd1537-24cd-4c5b-a541-8fedb2f7a3d9?from=github-us-science-health) |
 | **Syngenta** | Vegetables Seed Production, Intern | Woodland, CA | — | Oct 5 | [Apply ↗](https://coawp.com/go/bed946c1-5d7b-4d4a-839c-649058d0004e?from=github-us-science-health) |
