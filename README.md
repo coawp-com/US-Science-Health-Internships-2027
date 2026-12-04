@@ -2,7 +2,7 @@
 
 # US Science & Health Internships 2027
 
-**347 open internships, co-ops and student jobs** in lab and field science, research and healthcare across the US. Read straight from employers' own job boards and updated every 2 hours.
+**348 open internships, co-ops and student jobs** in lab and field science, research and healthcare across the US. Read straight from employers' own job boards and updated every 2 hours.
 
 If this list helps, star it so you can find it again and other students can find it too. Part of **[US Internships 2027](https://github.com/coawp-com/US-Internships-2027)**, the list of every field.
 
@@ -12,7 +12,7 @@ If this list helps, star it so you can find it again and other students can find
 | Category | Open roles | New this week |
 |:--|--:|--:|
 | [Science & Research](#science--research) | 250 | 28 |
-| [Healthcare](#healthcare) | 97 | 9 |
+| [Healthcare](#healthcare) | 98 | 10 |
 
 Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2027), [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [business](https://github.com/coawp-com/US-Business-Internships-2027) and [finance](https://github.com/coawp-com/US-Finance-Internships-2027), or [science & health in Canada](https://github.com/coawp-com/Canadian-Science-Health-Internships-2027).
 
@@ -277,10 +277,11 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Healthcare
 
-<sub>97 open roles</sub>
+<sub>98 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Charles River Laboratories** | Veterinary Services, Intern | Mattawan, MI | Summer 2027 | Dec 3 | [Apply ↗](https://coawp.com/go/fb5cad74-3244-41bb-8f4e-433d510e502b?from=github-us-science-health) |
 | **Cardinal Health** | Nuclear Pharmacy, Intern | Memphis, TN | — | Nov 30 | [Apply ↗](https://coawp.com/go/8aedf383-8517-40a3-848b-7fcab2846681?from=github-us-science-health) |
 | ↳ | Nuclear Pharmacy, Intern | Little Rock, AR | — | Nov 30 | [Apply ↗](https://coawp.com/go/2442657d-31d8-42f4-9e80-dcd564402184?from=github-us-science-health) |
 | ↳ | Nuclear Pharmacy, Intern | New Mexico | — | Nov 30 | [Apply ↗](https://coawp.com/go/1d7940a9-6f60-4ea0-8e33-59e37451f9bf?from=github-us-science-health) |
