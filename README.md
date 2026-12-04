@@ -2,7 +2,7 @@
 
 # US Science & Health Internships 2027
 
-**241 open internships, co-ops and student jobs** in lab and field science, research and healthcare across the US. Read straight from employers' own job boards and updated every 2 hours.
+**242 open internships, co-ops and student jobs** in lab and field science, research and healthcare across the US. Read straight from employers' own job boards and updated every 2 hours.
 
 If this list helps, star it so you can find it again and other students can find it too. Part of **[US Internships 2027](https://github.com/coawp-com/US-Internships-2027)**, the list of every field.
 
@@ -11,18 +11,20 @@ If this list helps, star it so you can find it again and other students can find
 
 | Category | Open roles | New this week |
 |:--|--:|--:|
-| [Science & Research](#science--research) | 223 | 26 |
+| [Science & Research](#science--research) | 224 | 28 |
 | [Healthcare](#healthcare) | 18 | 8 |
 
 Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2027), [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [business](https://github.com/coawp-com/US-Business-Internships-2027) and [finance](https://github.com/coawp-com/US-Finance-Internships-2027), or [science & health in Canada](https://github.com/coawp-com/Canadian-Science-Health-Internships-2027).
 
 ## Science & Research
 
-<sub>223 open roles</sub>
+<sub>224 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
-| **AbbVie** | mRNA Process Development, Intern | North Chicago, IL<br><sub>Hybrid</sub> | Summer 2027 | Dec 4 | [Apply ↗](https://coawp.com/go/33c17d5a-64cf-4bb4-bd14-9bf9b9b1dc18?from=github-us-science-health) |
+| **AbbVie** | BioCMC Developability, Intern | North Chicago, IL<br><sub>Hybrid</sub> | Summer 2027 | Dec 4 | [Apply ↗](https://coawp.com/go/7b01077c-8e79-4973-9d8c-793c04048402?from=github-us-science-health) |
+| ↳ | Biologics Analytical Research & Development, Intern | North Chicago, IL<br><sub>Hybrid</sub> | Summer 2027 | Dec 4 | [Apply ↗](https://coawp.com/go/5214cd33-ca69-4786-a9f8-de1422c513b9?from=github-us-science-health) |
+| ↳ | mRNA Process Development, Intern | North Chicago, IL<br><sub>Hybrid</sub> | Summer 2027 | Dec 4 | [Apply ↗](https://coawp.com/go/33c17d5a-64cf-4bb4-bd14-9bf9b9b1dc18?from=github-us-science-health) |
 | **Stantec** | Environmental, Intern | Farmington Hills, MI | Summer 2027 | Dec 3 | [Apply ↗](https://coawp.com/go/e7f53ee5-9ab0-4ca7-ba81-baa8387d99d3?from=github-us-science-health) |
 | **WSP** | Restoration Ecology, Intern | San Diego, CA | Spring 2027 | Dec 3 | [Apply ↗](https://coawp.com/go/f763954d-6ccc-4256-b612-4161824b1e0d?from=github-us-science-health) |
 | **Syngenta** | Wheat Early-Stage Breeding Summer Intern | Junction City, KS | Summer 2027 | Dec 3 | [Apply ↗](https://coawp.com/go/b9d3ba7a-8b04-42ba-8a09-8fe093dbeeda?from=github-us-science-health) |
@@ -175,7 +177,6 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Syngenta** | Digital Genomics Prediction, Intern | Durham, NC<br><sub>Remote</sub> | Summer 2027<br><sub>4 months</sub> | Oct 21 | [Apply ↗](https://coawp.com/go/c9120a6d-36ba-4b2d-9956-7eac623555cd?from=github-us-science-health) |
 | **Boehringer Ingelheim Canada** | Oncology Research In Vivo Discovery, Co-op | Ridgefield, CT | — | Oct 20 | [Apply ↗](https://coawp.com/go/9de734e2-9e8c-4339-8a7f-640acbd2b232?from=github-us-science-health) |
 | **ClickHouse** | Research, Intern | United States<br><sub>Remote</sub> | — | Oct 20 | [Apply ↗](https://coawp.com/go/5bc563ff-4a47-49f9-9a29-206ebda6facc?from=github-us-science-health) |
-| **Boehringer Ingelheim Canada** | Magnetic Bead Purification & Lab Automation, Co-op | Ridgefield, CT | — | Oct 19 | [Apply ↗](https://coawp.com/go/b1d9fa45-6d12-4296-9d64-8ba19a6f9201?from=github-us-science-health) |
 | **Moderna** | Global Safety Epidemiology – Infectious Rare Disease, Intern | Cambridge, MA<br>United States | Summer 2027 | Oct 19 | [Apply ↗](https://coawp.com/go/14045111-eb88-470b-b159-65fdf8c1178c?from=github-us-science-health) |
 | **Syngenta** | Vegetable Seed Field Production Research, Intern | Pasco, WA | Summer 2027<br><sub>4 months</sub> | Oct 19 | [Apply ↗](https://coawp.com/go/324d2817-6257-47de-a584-f61cd2259246?from=github-us-science-health) |
 | ↳ | Seeds Operations, Intern | Woodland, CA | — | Oct 19 | [Apply ↗](https://coawp.com/go/406c18fb-68b7-43eb-a9cd-01e9a3b785d3?from=github-us-science-health) |
