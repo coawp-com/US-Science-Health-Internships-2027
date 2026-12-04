@@ -22,6 +22,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Veolia** | R&D, Intern | Trevose, PA | — | Dec 4 | [Apply ↗](https://coawp.com/go/ee7b6b24-7799-4d9d-b396-62a40b2b7d5e?from=github-us-science-health) |
 | **AbbVie** | BioCMC Developability, Intern | North Chicago, IL<br><sub>Hybrid</sub> | Summer 2027 | Dec 4 | [Apply ↗](https://coawp.com/go/7b01077c-8e79-4973-9d8c-793c04048402?from=github-us-science-health) |
 | ↳ | Biologics Analytical Research & Development, Intern | North Chicago, IL<br><sub>Hybrid</sub> | Summer 2027 | Dec 4 | [Apply ↗](https://coawp.com/go/5214cd33-ca69-4786-a9f8-de1422c513b9?from=github-us-science-health) |
 | ↳ | mRNA Process Development, Intern | North Chicago, IL<br><sub>Hybrid</sub> | Summer 2027 | Dec 4 | [Apply ↗](https://coawp.com/go/33c17d5a-64cf-4bb4-bd14-9bf9b9b1dc18?from=github-us-science-health) |
@@ -35,7 +36,6 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Nestlé Canada** | Coffee Innovation, Intern | Marysville, OH | Summer 2027<br><sub>3 months</sub> | Dec 2 | [Apply ↗](https://coawp.com/go/0d896502-7767-4db0-9da1-7ad28ea197a3?from=github-us-science-health) |
 | ↳ | Science & Analytical, Intern | Marysville, OH | Summer 2027<br><sub>3 months</sub> | Dec 2 | [Apply ↗](https://coawp.com/go/6c8e36c8-6910-401f-8b79-feb67ede5673?from=github-us-science-health) |
 | **AbbVie** | Genomic Medicine, Intern | North Chicago, IL<br><sub>Hybrid</sub> | Summer 2027 | Dec 2 | [Apply ↗](https://coawp.com/go/eda012a9-d69a-4ca0-aa67-32dfcc621ab9?from=github-us-science-health) |
-| ↳ | AIMS Biologics Analytical Research & Development, Intern | North Chicago, IL<br><sub>Hybrid</sub> | Summer 2027 | Dec 2 | [Apply ↗](https://coawp.com/go/6992a0c4-84c7-40c2-b0f8-f0d9a63723ba?from=github-us-science-health) |
 | **Carlisle Companies** | R&D Analytical, Intern | Carlisle, PA | — | Dec 2 | [Apply ↗](https://coawp.com/go/576f3e15-79bc-4015-870e-81e2315a8dea?from=github-us-science-health) |
 | **AbbVie** | Clinical Pharmacology, Intern | North Chicago, IL<br><sub>Hybrid</sub> | Summer 2027 | Dec 2 | [Apply ↗](https://coawp.com/go/b1db262d-9e7e-42cc-ac52-faa7352da710?from=github-us-science-health) |
 | **Boehringer Ingelheim Canada** | Molecular Parasitology, Intern | Athens, GA | Summer 2027 | Dec 1 | [Apply ↗](https://coawp.com/go/e99610dc-88e4-47c5-934d-b1d7c823eae8?from=github-us-science-health) |
