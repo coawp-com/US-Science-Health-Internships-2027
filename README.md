@@ -2,7 +2,7 @@
 
 # US Science & Health Internships 2027
 
-**157 open internships, co-ops and student jobs** in lab and field science, research and healthcare across the US. Read straight from employers' own job boards and updated every 2 hours.
+**155 open internships, co-ops and student jobs** in lab and field science, research and healthcare across the US. Read straight from employers' own job boards and updated every 2 hours.
 
 If this list helps, star it so you can find it again and other students can find it too. Part of **[US Internships 2027](https://github.com/coawp-com/US-Internships-2027)**, the list of every field.
 
@@ -11,14 +11,14 @@ If this list helps, star it so you can find it again and other students can find
 
 | Category | Open roles | New this week |
 |:--|--:|--:|
-| [Science & Research](#science--research) | 154 | 19 |
+| [Science & Research](#science--research) | 152 | 19 |
 | [Healthcare](#healthcare) | 3 | 1 |
 
 Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2027), [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [business](https://github.com/coawp-com/US-Business-Internships-2027) and [finance](https://github.com/coawp-com/US-Finance-Internships-2027), or [science & health in Canada](https://github.com/coawp-com/Canadian-Science-Health-Internships-2027).
 
 ## Science & Research
 
-<sub>154 open roles</sub>
+<sub>152 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -42,8 +42,6 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Boehringer Ingelheim Canada** | Molecular Parasitology, Intern | Athens, GA | Summer 2027 | Dec 1 | [Apply ↗](https://coawp.com/go/e99610dc-88e4-47c5-934d-b1d7c823eae8?from=github-us-science-health) |
 | **Nutrien** | Retail Field, Intern | Hannibal, MO | — | Dec 1 | [Apply ↗](https://coawp.com/go/cd3dd6d1-1e79-456b-b5b1-71b3319e428c?from=github-us-science-health) |
 | **Nestlé Canada** | Nutrition, Health and Wellness, Intern | Arlington, VA | Summer 2027 | Nov 30 | [Apply ↗](https://coawp.com/go/e45a1245-64b0-4125-b413-0bd050ed3edb?from=github-us-science-health) |
-| **Organon** | Chemistry Graduate, Intern | Pennsylvania | Summer 2027 | Nov 30 | [Apply ↗](https://coawp.com/go/3b028070-11d9-4473-be3a-7745cd7ce9cc?from=github-us-science-health) |
-| ↳ | Chemistry Undergraduate, Intern | Pennsylvania | Summer 2027 | Nov 30 | [Apply ↗](https://coawp.com/go/8e640ad5-acfd-4e40-8c15-b82b424a4fe9?from=github-us-science-health) |
 | **AbbVie** | Bio CMC Drug Substance, Intern | South San Francisco, CA<br><sub>Hybrid</sub> | Summer 2027 | Nov 30 | [Apply ↗](https://coawp.com/go/031e134c-e213-4383-9f2b-952c086bd922?from=github-us-science-health) |
 | ↳ | Tissue Materials Science, Intern | Irvine, CA<br><sub>Hybrid</sub> | Summer 2027 | Nov 30 | [Apply ↗](https://coawp.com/go/a1358811-f19c-4252-9380-efe75491836c?from=github-us-science-health) |
 | **Datadog** | Research Science, Intern | New York City, NY | — | Nov 30 | [Apply ↗](https://coawp.com/go/c50ab9c0-5a6a-440b-91a7-67a447e29766?from=github-us-science-health) |
