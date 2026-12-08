@@ -2,7 +2,7 @@
 
 # US Science & Health Internships 2027
 
-**149 open internships, co-ops and student jobs** in lab and field science, research and healthcare across the US. Read straight from employers' own job boards and updated every 2 hours.
+**148 open internships, co-ops and student jobs** in lab and field science, research and healthcare across the US. Read straight from employers' own job boards and updated every 2 hours.
 
 Top cities: Ridgefield, Allston, North Chicago, Princeton and Sunnyvale. Terms: Spring, Summer and Fall 2027, mostly 3, 4, 6 or 12 months long.
 
@@ -13,14 +13,14 @@ If this list helps, star it so you can find it again and other students can find
 
 | Category | Open roles | New this week |
 |:--|--:|--:|
-| [Science & Research](#science--research) | 145 | 17 |
+| [Science & Research](#science--research) | 144 | 17 |
 | [Healthcare](#healthcare) | 4 | 1 |
 
 Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2027), [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [business](https://github.com/coawp-com/US-Business-Internships-2027) and [finance](https://github.com/coawp-com/US-Finance-Internships-2027), or [science & health in Canada](https://github.com/coawp-com/Canadian-Science-Health-Internships-2027).
 
 ## Science & Research
 
-<sub>145 open roles</sub>
+<sub>144 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -123,7 +123,6 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Boehringer Ingelheim Canada** | Process Scientist – Material and Analytical Sciences, Co-op | Ridgefield, CT | — | Oct 21 | [Apply ↗](https://coawp.com/go/6633b45c-bc0d-493f-851f-d6094462b9d8?from=github-us-science-health) |
 | ↳ | Computational Chemistry/​Biophysics, Intern | Ridgefield, CT | — | Oct 21 | [Apply ↗](https://coawp.com/go/6235db24-ea48-47c9-b919-510e0a168789?from=github-us-science-health) |
 | **Syngenta** | Digital Genomics Prediction, Intern | Durham, NC<br><sub>Remote</sub> | Summer 2027<br><sub>4 months</sub> | Oct 21 | [Apply ↗](https://coawp.com/go/c9120a6d-36ba-4b2d-9956-7eac623555cd?from=github-us-science-health) |
-| **Boehringer Ingelheim Canada** | Oncology Research In Vivo Discovery, Co-op | Ridgefield, CT | — | Oct 20 | [Apply ↗](https://coawp.com/go/9de734e2-9e8c-4339-8a7f-640acbd2b232?from=github-us-science-health) |
 | **ClickHouse** | Research, Intern | United States<br><sub>Remote</sub> | — | Oct 20 | [Apply ↗](https://coawp.com/go/5bc563ff-4a47-49f9-9a29-206ebda6facc?from=github-us-science-health) |
 | **Syngenta** | Vegetable Seed Field Production Research, Intern | Pasco, WA | Summer 2027<br><sub>4 months</sub> | Oct 19 | [Apply ↗](https://coawp.com/go/324d2817-6257-47de-a584-f61cd2259246?from=github-us-science-health) |
 | ↳ | Seeds Operations, Intern | Woodland, CA | — | Oct 19 | [Apply ↗](https://coawp.com/go/406c18fb-68b7-43eb-a9cd-01e9a3b785d3?from=github-us-science-health) |
