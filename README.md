@@ -2,9 +2,9 @@
 
 # US Science & Health Internships 2027
 
-**163 open internships, co-ops and student jobs** in lab and field science, research and healthcare across the US. Read straight from employers' own job boards and updated every 2 hours.
+**166 open internships, co-ops and student jobs** in lab and field science, research and healthcare across the US. Read straight from employers' own job boards and updated every 2 hours.
 
-Top cities: Ridgefield, North Chicago, Allston, Princeton and Sunnyvale. Terms: Spring, Summer and Fall 2027, mostly 3, 4, 6 or 12 months long.
+Top cities: North Chicago, Ridgefield, Allston, Princeton and Sunnyvale. Terms: Spring, Summer and Fall 2027, mostly 3, 4, 6 or 12 months long.
 
 If this list helps, star it so you can find it again and other students can find it too. Part of **[US Internships 2027](https://github.com/coawp-com/US-Internships-2027)**, the list of every field.
 
@@ -13,17 +13,21 @@ If this list helps, star it so you can find it again and other students can find
 
 | Category | Open roles | New this week |
 |:--|--:|--:|
-| [Science & Research](#science--research) | 158 | 28 |
+| [Science & Research](#science--research) | 161 | 31 |
 | [Healthcare](#healthcare) | 5 | 2 |
 
 Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2027), [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [business](https://github.com/coawp-com/US-Business-Internships-2027) and [finance](https://github.com/coawp-com/US-Finance-Internships-2027), or [science & health in Canada](https://github.com/coawp-com/Canadian-Science-Health-Internships-2027).
 
 ## Science & Research
 
-<sub>158 open roles</sub>
+<sub>161 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **AbbVie** | Analytical R&D – Peptide Analytical Science, Intern | North Chicago, IL<br><sub>Hybrid</sub> | Summer 2027 | Dec 9 | [Apply ↗](https://coawp.com/go/04b6640e-0d9e-4846-abd0-202ef5a83591?from=github-us-science-health) |
+| ↳ | Computational Chemistry, Intern | North Chicago, IL<br><sub>Hybrid</sub> | Summer 2027 | Dec 9 | [Apply ↗](https://coawp.com/go/f11a75cd-da00-47e3-afb2-a9b9730b906f?from=github-us-science-health) |
+| ↳ | QTAS – Quantitative, Translational & ADME Sciences, Intern | North Chicago, IL<br><sub>Hybrid</sub> | Summer 2027 | Dec 9 | [Apply ↗](https://coawp.com/go/62031d27-1172-4c6a-ba55-8e1c8aac0c4c?from=github-us-science-health) |
+| ↳ | QTAS (Quantitative, Translational & ADME Sciences), Intern | South San Francisco, CA<br><sub>Hybrid</sub> | Summer 2027 | Dec 9 | [Apply ↗](https://coawp.com/go/7b87383d-2f4b-45dd-af28-f200494807c4?from=github-us-science-health) |
 | **Bosch** | Scalable Firmware Update Systems, Intern | Pittsburgh, PA | — | Dec 9 | [Apply ↗](https://coawp.com/go/8073ed27-c6ac-4aa3-a1d9-4148113b1e27?from=github-us-science-health) |
 | **AbbVie** | Health Economics and Outcomes Research (HEOR), Intern | Illinois<br><sub>Hybrid</sub> | Summer 2027 | Dec 8 | [Apply ↗](https://coawp.com/go/7462ebe5-9b97-485f-abe4-e4337ba9c246?from=github-us-science-health) |
 | **Nestlé Canada** | Chemistry, Intern | St. Louis, MO | Summer 2027 | Dec 8 | [Apply ↗](https://coawp.com/go/6ba6926b-acc1-44a8-956e-aa482be51692?from=github-us-science-health) |
@@ -35,7 +39,6 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Boehringer Ingelheim Canada** | Drug Metabolism and Pharmacokinetics, Intern | Ridgefield, CT | — | Dec 7 | [Apply ↗](https://coawp.com/go/15399cbe-3ab3-41f5-bedd-d1396505d261?from=github-us-science-health) |
 | ↳ | Kinetics Biotherapeutics, Intern | Ridgefield, CT | — | Dec 7 | [Apply ↗](https://coawp.com/go/6a2f6814-52b3-4da5-9bb1-e1f5ba81c4d7?from=github-us-science-health) |
 | **Nutrien** | Retail Field, Intern | Tangent, OR | — | Dec 7 | [Apply ↗](https://coawp.com/go/ae60445d-8f53-4bac-9a67-d71c064160e5?from=github-us-science-health) |
-| **Bosch** | Scalable Firmware Update Systems, Intern | Pittsburgh, PA | — | Dec 7 | [Apply ↗](https://coawp.com/go/2710e18d-f811-47da-9b8b-0733e0061ec4?from=github-us-science-health) |
 | **AbbVie** | Safety Pharmacology Neurobehavioral, Intern | North Chicago, IL<br><sub>Hybrid</sub> | Summer 2027 | Dec 7 | [Apply ↗](https://coawp.com/go/1e54cb26-afd3-438e-b6cf-c0bae24eb003?from=github-us-science-health) |
 | ↳ | Investigative Toxicology – Complex In Vitro Models, Intern | North Chicago, IL<br><sub>Hybrid</sub> | Summer 2027 | Dec 7 | [Apply ↗](https://coawp.com/go/714b6187-d6ed-4d18-8e71-aca8ab0b0a59?from=github-us-science-health) |
 | ↳ | Drug Product Design and Development, Intern | North Chicago, IL<br><sub>Hybrid</sub> | Summer 2027 | Dec 7 | [Apply ↗](https://coawp.com/go/05f27b2d-b34f-4e34-92ec-bd72015270eb?from=github-us-science-health) |
