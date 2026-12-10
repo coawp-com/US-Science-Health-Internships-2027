@@ -2,9 +2,9 @@
 
 # US Science & Health Internships 2027
 
-**149 open internships, co-ops and student jobs** in lab and field science, research and healthcare across the US. Read straight from employers' own job boards and updated every 2 hours.
+**151 open internships, co-ops and student jobs** in lab and field science, research and healthcare across the US. Read straight from employers' own job boards and updated every 2 hours.
 
-Top cities: North Chicago, Ridgefield, Sunnyvale, Hunt Valley and Mattawan. Terms: Spring, Summer and Fall 2027, mostly 3, 4, 6 or 12 months long.
+Top cities: North Chicago, Ridgefield, Sunnyvale, Hunt Valley and Irvine. Terms: Spring, Summer and Fall 2027, mostly 3, 4, 6 or 12 months long.
 
 If this list helps, star it so you can find it again and other students can find it too. Part of **[US Internships 2027](https://github.com/coawp-com/US-Internships-2027)**, the list of every field.
 
@@ -13,17 +13,18 @@ If this list helps, star it so you can find it again and other students can find
 
 | Category | Open roles | New this week |
 |:--|--:|--:|
-| [Science & Research](#science--research) | 144 | 28 |
+| [Science & Research](#science--research) | 146 | 30 |
 | [Healthcare](#healthcare) | 5 | 1 |
 
 Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2027), [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [business](https://github.com/coawp-com/US-Business-Internships-2027) and [finance](https://github.com/coawp-com/US-Finance-Internships-2027), or [science & health in Canada](https://github.com/coawp-com/Canadian-Science-Health-Internships-2027).
 
 ## Science & Research
 
-<sub>144 open roles</sub>
+<sub>146 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Nokia** | Quantum Information Research, Intern | United States<br><sub>Hybrid</sub> | Summer 2027 | Dec 9 | [Apply ↗](https://coawp.com/go/a658201e-14c8-4d72-87a3-1718e948eed4?from=github-us-science-health) |
 | **Charles River Laboratories** | Formulations, Intern | Horsham, PA | Summer 2027 | Dec 9 | [Apply ↗](https://coawp.com/go/b41dfd3f-554a-4522-8a71-9306f42d9c0f?from=github-us-science-health) |
 | **AbbVie** | Translational Safety Pharmacology – NAMs, Intern | North Chicago, IL<br><sub>Hybrid</sub> | Summer 2027 | Dec 9 | [Apply ↗](https://coawp.com/go/cf675841-b5dc-417f-a3f3-efaac37e3e4d?from=github-us-science-health) |
 | ↳ | Analytical R&D – Peptide Analytical Science, Intern | North Chicago, IL<br><sub>Hybrid</sub> | Summer 2027 | Dec 9 | [Apply ↗](https://coawp.com/go/04b6640e-0d9e-4846-abd0-202ef5a83591?from=github-us-science-health) |
@@ -33,6 +34,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Bosch** | Scalable Firmware Update Systems, Intern | Pittsburgh, PA | — | Dec 9 | [Apply ↗](https://coawp.com/go/8073ed27-c6ac-4aa3-a1d9-4148113b1e27?from=github-us-science-health) |
 | **AbbVie** | Health Economics and Outcomes Research (HEOR), Intern | Illinois<br><sub>Hybrid</sub> | Summer 2027 | Dec 8 | [Apply ↗](https://coawp.com/go/7462ebe5-9b97-485f-abe4-e4337ba9c246?from=github-us-science-health) |
 | **AGCO** | Field Operations & Agronomy Marketing, Intern | Fargo, ND | Summer 2027 | Dec 8 | [Apply ↗](https://coawp.com/go/d0031e75-6495-46d2-b979-1a952c473dca?from=github-us-science-health) |
+| **ICF** | Natural Resources, Intern | Irvine, CA<br>Orange, CA<br><sub>+2 more</sub> | Summer 2027 | Dec 8 | [Apply ↗](https://coawp.com/go/b25ea7c0-1e11-4f2d-8802-7d2ee58c373a?from=github-us-science-health) |
 | **Nestlé Canada** | Chemistry, Intern | St. Louis, MO | Summer 2027 | Dec 8 | [Apply ↗](https://coawp.com/go/6ba6926b-acc1-44a8-956e-aa482be51692?from=github-us-science-health) |
 | **Arcadis** | Environmental Risk Assessment, Intern | Knoxville, TN<br>Raleigh, NC<br><sub>Hybrid</sub> | — | Dec 8 | [Apply ↗](https://coawp.com/go/61df6168-0bd7-4073-b7b1-afd2ea235a3f?from=github-us-science-health) |
 | **AECOM** | Science, Intern | Coral Gables, FL<br><sub>Hybrid</sub> | Spring, Fall 2027<br><sub>3 months</sub> | Dec 8 | [Apply ↗](https://coawp.com/go/d2ae7c29-3579-456b-bd12-a420b1560bfa?from=github-us-science-health) |
