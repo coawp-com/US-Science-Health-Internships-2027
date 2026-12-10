@@ -2,7 +2,7 @@
 
 # US Science & Health Internships 2027
 
-**151 open internships, co-ops and student jobs** in lab and field science, research and healthcare across the US. Read straight from employers' own job boards and updated every 2 hours.
+**150 open internships, co-ops and student jobs** in lab and field science, research and healthcare across the US. Read straight from employers' own job boards and updated every 2 hours.
 
 Top cities: North Chicago, Ridgefield, Sunnyvale, Hunt Valley and Mattawan. Terms: Spring, Summer and Fall 2027, mostly 3, 4, 6 or 12 months long.
 
@@ -13,14 +13,14 @@ If this list helps, star it so you can find it again and other students can find
 
 | Category | Open roles | New this week |
 |:--|--:|--:|
-| [Science & Research](#science--research) | 146 | 28 |
+| [Science & Research](#science--research) | 145 | 28 |
 | [Healthcare](#healthcare) | 5 | 1 |
 
 Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2027), [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [business](https://github.com/coawp-com/US-Business-Internships-2027) and [finance](https://github.com/coawp-com/US-Finance-Internships-2027), or [science & health in Canada](https://github.com/coawp-com/Canadian-Science-Health-Internships-2027).
 
 ## Science & Research
 
-<sub>146 open roles</sub>
+<sub>145 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -120,7 +120,6 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **McCormick** | R&D – Consumer Product Development, Intern | Hunt Valley, MD | Summer 2027 | Oct 23 | [Apply ↗](https://coawp.com/go/b931c03a-4952-4a5d-8286-9d97e29ed1be?from=github-us-science-health) |
 | ↳ | R&D – Sensory & Consumer Science, Intern | Hunt Valley, MD | Summer 2027 | Oct 23 | [Apply ↗](https://coawp.com/go/9adeb680-d752-49b5-bf15-5ce43d61456e?from=github-us-science-health) |
 | **Alcoa** | Breakthrough Technologies, Co-op | New Kensington, PA | Spring, Summer, Fall 2027 | Oct 22 | [Apply ↗](https://coawp.com/go/2b0c3f94-7fbc-4515-ae80-d576b4e27421?from=github-us-science-health) |
-| **Simplot** | Quality Assurance, Intern | Caldwell, ID | — | Oct 22 | [Apply ↗](https://coawp.com/go/725a3429-e198-4294-97dc-2bba5dfc6702?from=github-us-science-health) |
 | **Stantec** | Hydrogeology – Energy & Resources, Intern | Phoenix, AZ<br><sub>Hybrid</sub> | Summer 2027 | Oct 22 | [Apply ↗](https://coawp.com/go/7aee4aa1-0a04-4321-90a0-9905366a66de?from=github-us-science-health) |
 | **Syngenta** | Crop Protection Field Development, Intern | Houston, TX | Summer 2027<br><sub>4 months</sub> | Oct 22 | [Apply ↗](https://coawp.com/go/91d3e99d-f90a-4754-ab9d-7c57eb413729?from=github-us-science-health) |
 | **ERCO Worldwide** | Laboratory, Intern | Nekoosa, WI | Summer 2027<br><sub>4 months</sub> | Oct 22 | [Apply ↗](https://coawp.com/go/44f7b04e-c3c9-4442-9d99-70ce8a56ba74?from=github-us-science-health) |
