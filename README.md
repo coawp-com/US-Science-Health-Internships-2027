@@ -2,7 +2,7 @@
 
 # US Science & Health Internships 2027
 
-**166 open internships, co-ops and student jobs** in lab and field science, research and healthcare across the US. Read straight from employers' own job boards and updated every 2 hours.
+**167 open internships, co-ops and student jobs** in lab and field science, research and healthcare across the US. Read straight from employers' own job boards and updated every 2 hours.
 
 Top cities: North Chicago, Ridgefield, Allston, Princeton and Sunnyvale. Terms: Spring, Summer and Fall 2027, mostly 3, 4, 6 or 12 months long.
 
@@ -13,17 +13,18 @@ If this list helps, star it so you can find it again and other students can find
 
 | Category | Open roles | New this week |
 |:--|--:|--:|
-| [Science & Research](#science--research) | 161 | 32 |
+| [Science & Research](#science--research) | 162 | 33 |
 | [Healthcare](#healthcare) | 5 | 2 |
 
 Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2027), [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [business](https://github.com/coawp-com/US-Business-Internships-2027) and [finance](https://github.com/coawp-com/US-Finance-Internships-2027), or [science & health in Canada](https://github.com/coawp-com/Canadian-Science-Health-Internships-2027).
 
 ## Science & Research
 
-<sub>161 open roles</sub>
+<sub>162 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Charles River Laboratories** | Formulations, Intern | Horsham, PA | Summer 2027 | Dec 9 | [Apply ↗](https://coawp.com/go/b41dfd3f-554a-4522-8a71-9306f42d9c0f?from=github-us-science-health) |
 | **AbbVie** | Translational Safety Pharmacology – NAMs, Intern | North Chicago, IL<br><sub>Hybrid</sub> | Summer 2027 | Dec 9 | [Apply ↗](https://coawp.com/go/cf675841-b5dc-417f-a3f3-efaac37e3e4d?from=github-us-science-health) |
 | ↳ | Analytical R&D – Peptide Analytical Science, Intern | North Chicago, IL<br><sub>Hybrid</sub> | Summer 2027 | Dec 9 | [Apply ↗](https://coawp.com/go/04b6640e-0d9e-4846-abd0-202ef5a83591?from=github-us-science-health) |
 | ↳ | Computational Chemistry, Intern | North Chicago, IL<br><sub>Hybrid</sub> | Summer 2027 | Dec 9 | [Apply ↗](https://coawp.com/go/f11a75cd-da00-47e3-afb2-a9b9730b906f?from=github-us-science-health) |
