@@ -2,9 +2,9 @@
 
 # US Science & Health Internships 2027
 
-**160 open internships, co-ops and student jobs** in lab and field science, research and healthcare across the US. Read straight from employers' own job boards and updated every 2 hours.
+**165 open internships, co-ops and student jobs** in lab and field science, research and healthcare across the US. Read straight from employers' own job boards and updated every 2 hours.
 
-Top cities: North Chicago, Ridgefield, Hunt Valley, Irvine and Mattawan. Terms: Spring and Summer 2027, mostly 3, 4, 6 or 12 months long.
+Top cities: Ridgefield, North Chicago, Hunt Valley, Irvine and Mattawan. Terms: Spring and Summer 2027, mostly 3, 4, 6 or 12 months long.
 
 If this list helps, star it so you can find it again and other students can find it too. Part of **[US Internships 2027](https://github.com/coawp-com/US-Internships-2027)**, the list of every field.
 
@@ -13,19 +13,26 @@ If this list helps, star it so you can find it again and other students can find
 
 | Category | Open roles | New this week |
 |:--|--:|--:|
-| [Science & Research](#science--research) | 156 | 33 |
+| [Science & Research](#science--research) | 161 | 40 |
 | [Healthcare](#healthcare) | 4 | 1 |
 
 Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2027), [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [business](https://github.com/coawp-com/US-Business-Internships-2027) and [finance](https://github.com/coawp-com/US-Finance-Internships-2027), or [science & health in Canada](https://github.com/coawp-com/Canadian-Science-Health-Internships-2027).
 
 ## Science & Research
 
-<sub>156 open roles</sub>
+<sub>161 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
 | **Ramboll** | Site Solutions, Intern | Oakland, CA | — | Dec 11 | [Apply ↗](https://coawp.com/go/8b949827-e4c9-42be-8373-0e249a85fe04?from=github-us-science-health) |
 | **Nokia** | Mobile Network System, Intern | United States | Summer 2027 | Dec 11 | [Apply ↗](https://coawp.com/go/f2e3e952-67e4-45ca-86f0-03847f3c7e32?from=github-us-science-health) |
+| **Boehringer Ingelheim Canada** | Material Scientist, Intern | Ridgefield, CT | — | Dec 10 | [Apply ↗](https://coawp.com/go/a23271e8-3d33-4c1a-93fa-e5ef68b65d09?from=github-us-science-health) |
+| ↳ | Molecular Pathology, Intern | Ridgefield, CT | — | Dec 10 | [Apply ↗](https://coawp.com/go/6e4e8fa3-6b52-4b4a-a0d3-b1ff30d6f862?from=github-us-science-health) |
+| ↳ | Organic Chemistry, Intern | Ridgefield, CT | — | Dec 10 | [Apply ↗](https://coawp.com/go/25a839b8-966e-4b05-bfc0-df9fd9cbc75b?from=github-us-science-health) |
+| ↳ | Sustainable Catalysis, Intern | Ridgefield, CT | — | Dec 10 | [Apply ↗](https://coawp.com/go/960f9dca-9032-4393-90b4-228a1c02b2b2?from=github-us-science-health) |
+| ↳ | Synthetic Organic Chemistry, Intern | Ridgefield, CT | — | Dec 10 | [Apply ↗](https://coawp.com/go/bcb40d4e-5156-40f9-9e8f-a99c1e407df2?from=github-us-science-health) |
+| **Charles River Laboratories** | Clinical Pathology, Intern | Mattawan, MI | Summer 2027 | Dec 10 | [Apply ↗](https://coawp.com/go/4f5cb507-c4a1-47c4-9cd1-bcfea93db279?from=github-us-science-health) |
+| ↳ | Surgery Support, Intern | Mattawan, MI | Summer 2027 | Dec 10 | [Apply ↗](https://coawp.com/go/541db86e-9e0a-4b96-88ce-191059062fe8?from=github-us-science-health) |
 | **Arcadis** | Geologist, Intern | Highlands Ranch, CO<br><sub>Hybrid</sub> | — | Dec 10 | [Apply ↗](https://coawp.com/go/454396e4-16c2-481f-80fe-65ec092c9e56?from=github-us-science-health) |
 | **Nokia** | Quantum Information Research, Intern | United States<br><sub>Hybrid</sub> | Summer 2027 | Dec 9 | [Apply ↗](https://coawp.com/go/a658201e-14c8-4d72-87a3-1718e948eed4?from=github-us-science-health) |
 | **Boehringer Ingelheim Canada** | New Biological Entity PK/​BA Bioanalytical, Intern | Ridgefield, CT | — | Dec 9 | [Apply ↗](https://coawp.com/go/3f1fbf26-1675-4716-888f-1446ee38db9a?from=github-us-science-health) |
@@ -96,8 +103,6 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Boehringer Ingelheim Canada** | Material and Analytical Sciences, Intern | Ridgefield, CT | — | Nov 16 | [Apply ↗](https://coawp.com/go/c7ebc613-4bb5-42de-8493-9cf294c6865c?from=github-us-science-health) |
 | **Kenvue** | R&D, Co-op | Summit, NJ<br><sub>Hybrid</sub> | Spring 2027<br><sub>6 months</sub> | Nov 14 | [Apply ↗](https://coawp.com/go/3710b6b6-9190-4cbf-a069-9d3957be5e5c?from=github-us-science-health) |
 | **Intuitive Surgical** | Clinical Research, Intern | Sunnyvale, CA | — | Nov 13 | [Apply ↗](https://coawp.com/go/5eb95785-6434-40b5-a026-f65b7b53b322?from=github-us-science-health) |
-| **Charles River Laboratories** | Clinical Pathology, Intern | Mattawan, MI | Summer 2027 | Nov 11 | [Apply ↗](https://coawp.com/go/4f5cb507-c4a1-47c4-9cd1-bcfea93db279?from=github-us-science-health) |
-| ↳ | Surgery Support, Intern | Mattawan, MI | Summer 2027 | Nov 11 | [Apply ↗](https://coawp.com/go/541db86e-9e0a-4b96-88ce-191059062fe8?from=github-us-science-health) |
 | **HPE** | Research Associate – Systems Architecture Lab, Intern | Milpitas, CA | — | Nov 10 | [Apply ↗](https://coawp.com/go/d400113b-76cc-4a11-bca2-c4cbce36d55d?from=github-us-science-health) |
 | **AECOM** | Archaeological Collections & Curation, Intern | Raleigh, NC | — | Nov 10 | [Apply ↗](https://coawp.com/go/5522369e-7cba-4218-bd42-9ead91aadfda?from=github-us-science-health) |
 | **Simplot** | Embryology, Intern | Kuna, ID | — | Nov 10 | [Apply ↗](https://coawp.com/go/b43eaf93-55c2-484e-8fbe-f01ef444c850?from=github-us-science-health) |
