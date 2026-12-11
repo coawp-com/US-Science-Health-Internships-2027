@@ -2,7 +2,7 @@
 
 # US Science & Health Internships 2027
 
-**154 open internships, co-ops and student jobs** in lab and field science, research and healthcare across the US. Read straight from employers' own job boards and updated every 2 hours.
+**155 open internships, co-ops and student jobs** in lab and field science, research and healthcare across the US. Read straight from employers' own job boards and updated every 2 hours.
 
 Top cities: North Chicago, Ridgefield, Hunt Valley, Irvine and Mattawan. Terms: Spring, Summer and Fall 2027, mostly 3, 4, 6 or 12 months long.
 
@@ -13,14 +13,14 @@ If this list helps, star it so you can find it again and other students can find
 
 | Category | Open roles | New this week |
 |:--|--:|--:|
-| [Science & Research](#science--research) | 150 | 30 |
+| [Science & Research](#science--research) | 151 | 30 |
 | [Healthcare](#healthcare) | 4 | 1 |
 
 Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2027), [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [business](https://github.com/coawp-com/US-Business-Internships-2027) and [finance](https://github.com/coawp-com/US-Finance-Internships-2027), or [science & health in Canada](https://github.com/coawp-com/Canadian-Science-Health-Internships-2027).
 
 ## Science & Research
 
-<sub>150 open roles</sub>
+<sub>151 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -93,6 +93,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Intuitive Surgical** | Clinical Research, Intern | Sunnyvale, CA | — | Nov 13 | [Apply ↗](https://coawp.com/go/5eb95785-6434-40b5-a026-f65b7b53b322?from=github-us-science-health) |
 | **Charles River Laboratories** | Clinical Pathology, Intern | Mattawan, MI | Summer 2027 | Nov 11 | [Apply ↗](https://coawp.com/go/4f5cb507-c4a1-47c4-9cd1-bcfea93db279?from=github-us-science-health) |
 | ↳ | Surgery Support, Intern | Mattawan, MI | Summer 2027 | Nov 11 | [Apply ↗](https://coawp.com/go/541db86e-9e0a-4b96-88ce-191059062fe8?from=github-us-science-health) |
+| **HPE** | Research Associate – Systems Architecture Lab, Intern | Milpitas, CA | — | Nov 10 | [Apply ↗](https://coawp.com/go/d400113b-76cc-4a11-bca2-c4cbce36d55d?from=github-us-science-health) |
 | **AECOM** | Archaeological Collections & Curation, Intern | Raleigh, NC | — | Nov 10 | [Apply ↗](https://coawp.com/go/5522369e-7cba-4218-bd42-9ead91aadfda?from=github-us-science-health) |
 | **Simplot** | Embryology, Intern | Kuna, ID | — | Nov 10 | [Apply ↗](https://coawp.com/go/b43eaf93-55c2-484e-8fbe-f01ef444c850?from=github-us-science-health) |
 | **AGCO** | Environmental Sustainability, Intern | Jackson, MN | Spring, Summer 2027 | Nov 9 | [Apply ↗](https://coawp.com/go/6e558bf4-852c-4536-b5a3-987d57077915?from=github-us-science-health) |
