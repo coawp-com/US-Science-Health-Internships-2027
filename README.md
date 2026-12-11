@@ -2,7 +2,7 @@
 
 # US Science & Health Internships 2027
 
-**155 open internships, co-ops and student jobs** in lab and field science, research and healthcare across the US. Read straight from employers' own job boards and updated every 2 hours.
+**156 open internships, co-ops and student jobs** in lab and field science, research and healthcare across the US. Read straight from employers' own job boards and updated every 2 hours.
 
 Top cities: North Chicago, Ridgefield, Hunt Valley, Irvine and Mattawan. Terms: Spring, Summer and Fall 2027, mostly 3, 4, 6 or 12 months long.
 
@@ -13,14 +13,14 @@ If this list helps, star it so you can find it again and other students can find
 
 | Category | Open roles | New this week |
 |:--|--:|--:|
-| [Science & Research](#science--research) | 151 | 30 |
+| [Science & Research](#science--research) | 152 | 30 |
 | [Healthcare](#healthcare) | 4 | 1 |
 
 Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2027), [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [business](https://github.com/coawp-com/US-Business-Internships-2027) and [finance](https://github.com/coawp-com/US-Finance-Internships-2027), or [science & health in Canada](https://github.com/coawp-com/Canadian-Science-Health-Internships-2027).
 
 ## Science & Research
 
-<sub>151 open roles</sub>
+<sub>152 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -64,6 +64,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Boehringer Ingelheim Canada** | Quality Control, Intern | Saint Joseph, MO | — | Dec 2 | [Apply ↗](https://coawp.com/go/8ac62ec3-673e-407e-8f61-e142fdd7551e?from=github-us-science-health) |
 | **Charles River Laboratories** | Next Gen Squencing, Intern | Newark, DE | Summer 2027 | Dec 2 | [Apply ↗](https://coawp.com/go/f3c0241d-7d3b-4c10-9f33-0583fb7b4e66?from=github-us-science-health) |
 | ↳ | R&D Bioscience, Intern | Charleston, SC | Summer 2027 | Dec 2 | [Apply ↗](https://coawp.com/go/69d08cdd-9a58-4618-a792-3fc488a1aa8a?from=github-us-science-health) |
+| **HPE** | Research Associate – Labs, Intern | Milpitas, CA | — | Dec 2 | [Apply ↗](https://coawp.com/go/ff17858d-ae40-4d01-af0d-a451d728262f?from=github-us-science-health) |
 | **Nestlé Canada** | Science & Analytical, Intern | Marysville, OH | Summer 2027<br><sub>3 months</sub> | Dec 2 | [Apply ↗](https://coawp.com/go/6c8e36c8-6910-401f-8b79-feb67ede5673?from=github-us-science-health) |
 | **AbbVie** | Genomic Medicine, Intern | North Chicago, IL<br><sub>Hybrid</sub> | Summer 2027 | Dec 2 | [Apply ↗](https://coawp.com/go/eda012a9-d69a-4ca0-aa67-32dfcc621ab9?from=github-us-science-health) |
 | **Carlisle Companies** | R&D Analytical, Intern | Carlisle, PA | — | Dec 2 | [Apply ↗](https://coawp.com/go/576f3e15-79bc-4015-870e-81e2315a8dea?from=github-us-science-health) |
