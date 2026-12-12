@@ -2,7 +2,7 @@
 
 # US Science & Health Internships 2027
 
-**187 open internships, co-ops and student jobs** in lab and field science, research and healthcare across the US. Read straight from employers' own job boards and updated every 2 hours.
+**189 open internships, co-ops and student jobs** in lab and field science, research and healthcare across the US. Read straight from employers' own job boards and updated every 2 hours.
 
 Top cities: Ridgefield, North Chicago, Indianapolis, Fargo and Horsham. Terms: Spring and Summer 2027, mostly 3, 4, 6 or 12 months long.
 
@@ -14,7 +14,7 @@ If this list helps, star it so you can find it again and other students can find
 | Category | Open roles | New this week |
 |:--|--:|--:|
 | [Science & Research](#science--research) | 176 | 49 |
-| [Healthcare](#healthcare) | 11 | 1 |
+| [Healthcare](#healthcare) | 13 | 1 |
 
 Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2027), [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [business](https://github.com/coawp-com/US-Business-Internships-2027) and [finance](https://github.com/coawp-com/US-Finance-Internships-2027), or [science & health in Canada](https://github.com/coawp-com/Canadian-Science-Health-Internships-2027).
 
@@ -205,7 +205,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Healthcare
 
-<sub>11 open roles</sub>
+<sub>13 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -216,6 +216,8 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | ↳ | Pharmacy Pre-Grad, Intern | Caldwell, TX | — | Nov 18 | [Apply ↗](https://coawp.com/go/fd1a9272-0fc4-4f1e-8fa7-986921ad58b4?from=github-us-science-health) |
 | ↳ | Pharmacy Pre-Grad, Intern | Anna, TX | — | Nov 18 | [Apply ↗](https://coawp.com/go/5fe0a83c-e7f4-4d88-b1f7-bd58015d6598?from=github-us-science-health) |
 | ↳ | Pharmacy Pre-Grad, Intern | Bastrop, TX | — | Nov 18 | [Apply ↗](https://coawp.com/go/f16be3a5-ac0c-4227-8bd5-29a68fa904a4?from=github-us-science-health) |
+| ↳ | Pharmacy Pre-Grad, Intern | United States | — | Nov 18 | [Apply ↗](https://coawp.com/go/b569663d-e916-4914-8718-ba7478baf03b?from=github-us-science-health) |
+| ↳ | Pharmacy Pre-Grad, Intern | United States | — | Nov 10 | [Apply ↗](https://coawp.com/go/a2762fde-7257-46cf-ad2e-eface9dc8862?from=github-us-science-health) |
 | ↳ | Pharmacy Pre-Grad, Intern | United States | — | Nov 4 | [Apply ↗](https://coawp.com/go/5e1bd61f-7b19-467a-a8c6-210e2cc8da94?from=github-us-science-health) |
 | ↳ | Pharmacy Pre-Grad, Intern | Marquette, MI | — | Nov 3 | [Apply ↗](https://coawp.com/go/13f41341-d089-4595-a193-c0e935f15faf?from=github-us-science-health) |
 | **Zoetis** | Laboratory Animal Veterinarian and Behavior, Intern | Kalamazoo, MI | — | Oct 8 | [Apply ↗](https://coawp.com/go/d7bd9099-4e23-474d-b65e-2d710aa854a7?from=github-us-science-health) |
