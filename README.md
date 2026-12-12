@@ -2,9 +2,9 @@
 
 # US Science & Health Internships 2027
 
-**166 open internships, co-ops and student jobs** in lab and field science, research and healthcare across the US. Read straight from employers' own job boards and updated every 2 hours.
+**170 open internships, co-ops and student jobs** in lab and field science, research and healthcare across the US. Read straight from employers' own job boards and updated every 2 hours.
 
-Top cities: Ridgefield, North Chicago, Horsham, Hunt Valley and Irvine. Terms: Spring and Summer 2027, mostly 3, 4, 6 or 12 months long.
+Top cities: Ridgefield, North Chicago, Fargo, Horsham and Hunt Valley. Terms: Spring and Summer 2027, mostly 3, 4, 6 or 12 months long.
 
 If this list helps, star it so you can find it again and other students can find it too. Part of **[US Internships 2027](https://github.com/coawp-com/US-Internships-2027)**, the list of every field.
 
@@ -13,14 +13,14 @@ If this list helps, star it so you can find it again and other students can find
 
 | Category | Open roles | New this week |
 |:--|--:|--:|
-| [Science & Research](#science--research) | 162 | 42 |
+| [Science & Research](#science--research) | 166 | 42 |
 | [Healthcare](#healthcare) | 4 | 1 |
 
 Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2027), [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [business](https://github.com/coawp-com/US-Business-Internships-2027) and [finance](https://github.com/coawp-com/US-Finance-Internships-2027), or [science & health in Canada](https://github.com/coawp-com/Canadian-Science-Health-Internships-2027).
 
 ## Science & Research
 
-<sub>162 open roles</sub>
+<sub>166 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -181,8 +181,12 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | ↳ | Retail Field – Agronomy, Intern | Pennsylvania | Summer 2027 | Sep 10 | [Apply ↗](https://coawp.com/go/515db375-f8b6-4a1c-a0c5-52ef3dd73a5f?from=github-us-science-health) |
 | ↳ | Retail – Pipeline, Intern | Auburn, MI | Summer 2027<br><sub>3 months</sub> | Sep 9 | [Apply ↗](https://coawp.com/go/20eb18bc-babb-4169-968f-97402387b53f?from=github-us-science-health) |
 | **Arcadis** | Environmental Geologist/​Scientist, Intern | Cary, NC<br><sub>Hybrid</sub> | Summer 2027 | Sep 9 | [Apply ↗](https://coawp.com/go/8c36d8dc-27e3-42b3-96fa-83e284d04368?from=github-us-science-health) |
+| **Danaher (Cytiva, Precision NanoSystems)** | Scientific Applications Support, Intern | Coralville, IA | — | Sep 8 | [Apply ↗](https://coawp.com/go/120eb24c-5d20-4d94-9eb9-2acef50eeb30?from=github-us-science-health) |
+| ↳ | Analytical Method Development, Intern | Fargo, ND | — | Sep 7 | [Apply ↗](https://coawp.com/go/05d6b090-a8a4-48cd-8300-1066935ee052?from=github-us-science-health) |
 | **Canadian Solar** | Raw Material Test Engineer, Intern | Mesquite, TX | — | Sep 3 | [Apply ↗](https://coawp.com/go/98113db3-9e8e-463e-8c6c-7cf6cb54a874?from=github-us-science-health) |
 | **Syngenta** | Crop Protection Field Development, Intern | Visalia, CA | — | Sep 1 | [Apply ↗](https://coawp.com/go/d2e5ccd5-71f0-422f-9d29-98a3607fb534?from=github-us-science-health) |
+| **Danaher (Cytiva, Precision NanoSystems)** | Research & Development Graduate, Intern | Waltham, MA | — | Aug 31 | [Apply ↗](https://coawp.com/go/284c9469-4b3f-42cd-bdfb-1561fbb798d4?from=github-us-science-health) |
+| ↳ | Research and Development, Intern | Fargo, ND | — | Aug 31 | [Apply ↗](https://coawp.com/go/af49968a-dc8a-43dd-9ca4-9ebe7d0d1205?from=github-us-science-health) |
 | **Nutrien** | Retail – Pipeline, Intern | Washington Court House, OH | Summer 2027<br><sub>3 months</sub> | Aug 26 | [Apply ↗](https://coawp.com/go/2bc74445-09f5-4afa-af7d-57241e3e20df?from=github-us-science-health) |
 | ↳ | Retail – Pipeline, Intern | Findlay, OH | Summer 2027<br><sub>3 months</sub> | Aug 17 | [Apply ↗](https://coawp.com/go/5872faa3-c8c1-4f1e-ae6e-46c19c953bd8?from=github-us-science-health) |
 | **SGS** | Lab Technician, Intern | Appleton, WI | — | Aug 14 | [Apply ↗](https://coawp.com/go/6e860b74-3f28-40ec-bd2c-d1cadfeb5464?from=github-us-science-health) |
