@@ -2,7 +2,7 @@
 
 # US Science & Health Internships 2027
 
-**191 open internships, co-ops and student jobs** in lab and field science, research and healthcare across the US. Read straight from employers' own job boards and updated every 2 hours.
+**192 open internships, co-ops and student jobs** in lab and field science, research and healthcare across the US. Read straight from employers' own job boards and updated every 2 hours.
 
 Top cities: Ridgefield, North Chicago, Indianapolis, Fargo and Horsham. Terms: Spring and Summer 2027, mostly 3, 4, 6 or 12 months long.
 
@@ -13,14 +13,14 @@ If this list helps, star it so you can find it again and other students can find
 
 | Category | Open roles | New this week |
 |:--|--:|--:|
-| [Science & Research](#science--research) | 178 | 45 |
+| [Science & Research](#science--research) | 179 | 46 |
 | [Healthcare](#healthcare) | 13 | 1 |
 
 Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2027), [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [business](https://github.com/coawp-com/US-Business-Internships-2027) and [finance](https://github.com/coawp-com/US-Finance-Internships-2027), or [science & health in Canada](https://github.com/coawp-com/Canadian-Science-Health-Internships-2027).
 
 ## Science & Research
 
-<sub>178 open roles</sub>
+<sub>179 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -37,6 +37,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | ↳ | Surgery Support, Intern | Mattawan, MI | Summer 2027 | Dec 10 | [Apply ↗](https://coawp.com/go/541db86e-9e0a-4b96-88ce-191059062fe8?from=github-us-science-health) |
 | **Eli Lilly Canada** | Advisor – Drug Discovery and Development, Intern | Indianapolis, IN<br>Boston, MA<br><sub>+5 more</sub> | — | Dec 10 | [Apply ↗](https://coawp.com/go/c9d23ba8-1b91-4f76-be65-dc50ba02e418?from=github-us-science-health) |
 | ↳ | Drug Discovery and Development, Intern | Indianapolis, IN<br>New York City, NY<br><sub>+4 more</sub> | — | Dec 10 | [Apply ↗](https://coawp.com/go/db47544d-d17c-40e3-ab80-ddd65b4dfe42?from=github-us-science-health) |
+| **Moderna** | Technical Development, Co-op | Norwood, MA<br>United States | Summer 2027 | Dec 10 | [Apply ↗](https://coawp.com/go/2b6d7076-94a2-45a9-984d-1a99845c1e3c?from=github-us-science-health) |
 | **Sanofi** | Virology Platform, Intern | Waltham, MA | Summer 2027 | Dec 10 | [Apply ↗](https://coawp.com/go/d6bf5b64-e686-4344-b32b-0540a6a4f058?from=github-us-science-health) |
 | **Arcadis** | Geologist, Intern | Highlands Ranch, CO<br><sub>Hybrid</sub> | — | Dec 10 | [Apply ↗](https://coawp.com/go/454396e4-16c2-481f-80fe-65ec092c9e56?from=github-us-science-health) |
 | **Nokia** | Quantum Information Research, Intern | United States<br><sub>Hybrid</sub> | Summer 2027 | Dec 9 | [Apply ↗](https://coawp.com/go/a658201e-14c8-4d72-87a3-1718e948eed4?from=github-us-science-health) |
