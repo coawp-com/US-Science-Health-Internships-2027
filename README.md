@@ -2,9 +2,9 @@
 
 # US Science & Health Internships 2027
 
-**200 open internships, co-ops and student jobs** in lab and field science, research and healthcare across the US. Read straight from employers' own job boards and updated every 2 hours.
+**207 open internships, co-ops and student jobs** in lab and field science, research and healthcare across the US. Read straight from employers' own job boards and updated every 2 hours.
 
-Top cities: North Chicago, Ridgefield, Boston, Indianapolis and Fargo. Terms: Spring, Summer and Fall 2027, mostly 3, 4, 6 or 12 months long.
+Top cities: North Chicago, Ridgefield, Boston, Indianapolis and Lancaster. Terms: Spring, Summer and Fall 2027, mostly 3, 4, 6 or 12 months long.
 
 If this list helps, star it so you can find it again and other students can find it too. Part of **[US Internships 2027](https://github.com/coawp-com/US-Internships-2027)**, the list of every field.
 
@@ -13,18 +13,21 @@ If this list helps, star it so you can find it again and other students can find
 
 | Category | Open roles | New this week |
 |:--|--:|--:|
-| [Science & Research](#science--research) | 180 | 35 |
-| [Healthcare](#healthcare) | 20 | 0 |
+| [Science & Research](#science--research) | 183 | 38 |
+| [Healthcare](#healthcare) | 24 | 0 |
 
 Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2027), [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [business](https://github.com/coawp-com/US-Business-Internships-2027) and [finance](https://github.com/coawp-com/US-Finance-Internships-2027), or [science & health in Canada](https://github.com/coawp-com/Canadian-Science-Health-Internships-2027).
 
 ## Science & Research
 
-<sub>180 open roles</sub>
+<sub>183 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
-| **Eurofins** | Chemistry Method Development & Validation, Intern | Lancaster, PA | — | Dec 14 | [Apply ↗](https://coawp.com/go/d246bda2-30ed-407f-a646-4a448f19f1eb?from=github-us-science-health) |
+| **Eurofins** | Sample Administration, Intern | Lancaster, PA | — | Dec 14 | [Apply ↗](https://coawp.com/go/fb4689c9-8321-4a2f-80bd-1cf84ef71dae?from=github-us-science-health) |
+| ↳ | Sample Storage, Intern | Lancaster, PA | — | Dec 14 | [Apply ↗](https://coawp.com/go/3236c29b-edf9-4b2e-aa2b-15e526f48c4c?from=github-us-science-health) |
+| ↳ | Microbiology Laboratory, Intern | Lancaster, PA | — | Dec 14 | [Apply ↗](https://coawp.com/go/eabec6d5-9909-4953-9acf-21b59c45e9ed?from=github-us-science-health) |
+| ↳ | Chemistry Method Development & Validation, Intern | Lancaster, PA | — | Dec 14 | [Apply ↗](https://coawp.com/go/d246bda2-30ed-407f-a646-4a448f19f1eb?from=github-us-science-health) |
 | **Ramboll** | Site Solutions, Intern | Oakland, CA | — | Dec 11 | [Apply ↗](https://coawp.com/go/8b949827-e4c9-42be-8373-0e249a85fe04?from=github-us-science-health) |
 | **Nokia** | Mobile Network System, Intern | United States | Summer 2027 | Dec 11 | [Apply ↗](https://coawp.com/go/f2e3e952-67e4-45ca-86f0-03847f3c7e32?from=github-us-science-health) |
 | **Boehringer Ingelheim Canada** | Material Scientist, Intern | Ridgefield, CT | — | Dec 10 | [Apply ↗](https://coawp.com/go/a23271e8-3d33-4c1a-93fa-e5ef68b65d09?from=github-us-science-health) |
@@ -209,17 +212,21 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Healthcare
 
-<sub>20 open roles</sub>
+<sub>24 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
 | **AbbVie** | Customer Solutions Specialist (CSS), Intern | Illinois<br><sub>Hybrid</sub> | Summer 2027 | Dec 7 | [Apply ↗](https://coawp.com/go/3fea97c5-0aa9-48ac-b3a3-09ac00fb26aa?from=github-us-science-health) |
+| **Ethos Veterinary Health** | Veterinary Technician Externship, Intern | West Bridgewater, MA | — | Dec 7 | [Apply ↗](https://coawp.com/go/74047fde-c20c-43c3-b8be-0fe5fb0b389e?from=github-us-science-health) |
 | **OneEighty** | Victim Services, Intern | Wooster, OH | — | Dec 7 | [Apply ↗](https://coawp.com/go/becd98df-5c47-468e-8bf1-cb69387a024e?from=github-us-science-health) |
 | **Charles River Laboratories** | Veterinary Services, Intern | Mattawan, MI | Summer 2027 | Dec 3 | [Apply ↗](https://coawp.com/go/fb5cad74-3244-41bb-8f4e-433d510e502b?from=github-us-science-health) |
+| **Bluestone Center** | Social Work, Intern | University Heights, OH | — | Dec 2 | [Apply ↗](https://coawp.com/go/37955226-06d5-4ff8-909e-1daa42a13e46?from=github-us-science-health) |
+| **EBAC** | MSW Social Work, Intern | Hayward, CA | — | Dec 1 | [Apply ↗](https://coawp.com/go/ed0928c0-5515-488e-8ae7-dfb3990c5083?from=github-us-science-health) |
 | **Instructional ABA Consultants** | Behavior Technician (RBT), Intern | Oak Lawn, IL | — | Nov 30 | [Apply ↗](https://coawp.com/go/19ebd73c-6de0-422a-bbe3-77a44d25522e?from=github-us-science-health) |
 | ↳ | Behavior Technician (RBT), Intern | Naperville, IL | 6 months | Nov 30 | [Apply ↗](https://coawp.com/go/73ae45fb-4c8c-48cb-b587-b6599b8b8738?from=github-us-science-health) |
 | ↳ | Behavior Technician (RBT), Intern | Des Plaines, IL | 6 months | Nov 30 | [Apply ↗](https://coawp.com/go/f43b5cf4-07fe-414a-bc72-7987619f4859?from=github-us-science-health) |
 | **Fenway Health** | Outpatient Psychotherapy Team, Intern | Boston, MA | Fall 2027 | Nov 30 | [Apply ↗](https://coawp.com/go/8fddd0f6-d143-4e79-b71f-b90d030e944a?from=github-us-science-health) |
+| ↳ | Violence Recovery Program, Intern | Boston, MA | Fall 2027 | Nov 30 | [Apply ↗](https://coawp.com/go/6309a254-c7ed-4b45-8cb8-8379ee4ab351?from=github-us-science-health) |
 | ↳ | Behavioral Health Specialist Team, Intern | Boston, MA | Fall 2027 | Nov 30 | [Apply ↗](https://coawp.com/go/d646fdf3-7629-4357-a903-1eb9aff64b1a?from=github-us-science-health) |
 | **Nestlé Canada** | Veterinarian, Intern | Saint Joseph, MO | 12 months | Nov 22 | [Apply ↗](https://coawp.com/go/1170750f-0a10-4d4e-a0d2-77e3e7cb0f5e?from=github-us-science-health) |
 | **Walmart** | Pharmacy Pre-Grad, Intern | Marquette, MI | — | Nov 22 | [Apply ↗](https://coawp.com/go/a5e6a071-1938-42a1-be6a-b6f949310385?from=github-us-science-health) |
