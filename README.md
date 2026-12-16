@@ -2,7 +2,7 @@
 
 # US Science & Health Internships 2027
 
-**497 open internships, co-ops and student jobs** in lab and field science, research and healthcare across the US. Read straight from employers' own job boards and updated every 2 hours.
+**496 open internships, co-ops and student jobs** in lab and field science, research and healthcare across the US. Read straight from employers' own job boards and updated every 2 hours.
 
 Top cities: Livermore, North Chicago, Ridgefield, Boston and Cambridge. Terms: Spring, Summer and Fall 2027, mostly 3, 4, 6 or 12 months long.
 
@@ -13,14 +13,14 @@ If this list helps, star it so you can find it again and other students can find
 
 | Category | Open roles | New this week |
 |:--|--:|--:|
-| [Science & Research](#science--research) | 339 | 68 |
+| [Science & Research](#science--research) | 338 | 68 |
 | [Healthcare](#healthcare) | 158 | 43 |
 
 Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2027), [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [business](https://github.com/coawp-com/US-Business-Internships-2027) and [finance](https://github.com/coawp-com/US-Finance-Internships-2027), or [science & health in Canada](https://github.com/coawp-com/Canadian-Science-Health-Internships-2027).
 
 ## Science & Research
 
-<sub>339 open roles</sub>
+<sub>338 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -280,7 +280,6 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Simplot** | Embryology, Intern | Kuna, ID | — | Nov 10 | [Apply ↗](https://coawp.com/go/b43eaf93-55c2-484e-8fbe-f01ef444c850?from=github-us-science-health) |
 | **AGCO** | Environmental Sustainability, Intern | Jackson, MN | Spring, Summer 2027 | Nov 9 | [Apply ↗](https://coawp.com/go/6e558bf4-852c-4536-b5a3-987d57077915?from=github-us-science-health) |
 | **Syngenta** | Agronomic Research, Intern | Waterloo, NE | Summer 2027<br><sub>4 months</sub> | Nov 6 | [Apply ↗](https://coawp.com/go/886e2de9-91e8-4a59-ac82-5a0deb019e29?from=github-us-science-health) |
-| **Veolia** | Chemist, Intern | New Philadelphia, OH | — | Nov 5 | [Apply ↗](https://coawp.com/go/e3951f24-4625-4b16-be49-f189b86889d0?from=github-us-science-health) |
 | **Simplot** | Field Operations, Intern | Grand Forks, ND | — | Nov 5 | [Apply ↗](https://coawp.com/go/94817172-d4bb-4f73-bf72-d33f2e75b760?from=github-us-science-health) |
 | **AbbVie** | Formulation Sciences, Intern | North Chicago, IL | Summer 2027 | Nov 4 | [Apply ↗](https://coawp.com/go/90b4eebb-d51c-49d3-be08-7bccedef168e?from=github-us-science-health) |
 | ↳ | Synthetic Chemistry (PhD), Intern | North Chicago, IL | Summer 2027 | Nov 4 | [Apply ↗](https://coawp.com/go/a58a8fdd-b8f8-40cb-a2a7-910096706c91?from=github-us-science-health) |
