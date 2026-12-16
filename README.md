@@ -2,7 +2,7 @@
 
 # US Science & Health Internships 2027
 
-**496 open internships, co-ops and student jobs** in lab and field science, research and healthcare across the US. Read straight from employers' own job boards and updated every 2 hours.
+**497 open internships, co-ops and student jobs** in lab and field science, research and healthcare across the US. Read straight from employers' own job boards and updated every 2 hours.
 
 Top cities: Livermore, Ridgefield, North Chicago, Boston and Cambridge. Terms: Spring, Summer and Fall 2027, mostly 3, 4, 6 or 12 months long.
 
@@ -14,7 +14,7 @@ If this list helps, star it so you can find it again and other students can find
 | Category | Open roles | New this week |
 |:--|--:|--:|
 | [Science & Research](#science--research) | 337 | 65 |
-| [Healthcare](#healthcare) | 159 | 45 |
+| [Healthcare](#healthcare) | 160 | 45 |
 
 Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2027), [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [business](https://github.com/coawp-com/US-Business-Internships-2027) and [finance](https://github.com/coawp-com/US-Finance-Internships-2027), or [science & health in Canada](https://github.com/coawp-com/Canadian-Science-Health-Internships-2027).
 
@@ -366,7 +366,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Healthcare
 
-<sub>159 open roles</sub>
+<sub>160 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -504,6 +504,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Prime Healthcare** | RN Extern – Telemetry, Intern | Kansas City, MO | — | Nov 19 | [Apply ↗](https://coawp.com/go/06908e6b-07d7-4041-9317-d0897e09bbb6?from=github-us-science-health) |
 | **VHC Health** | Radiographer (Non-Certified) (Per-Diem), Student | Arlington, VA | — | Nov 19 | [Apply ↗](https://coawp.com/go/6396e1bb-ba37-411f-b857-0c684c9586d8?from=github-us-science-health) |
 | **Ascension** | Imaging, Intern | Appleton, WI | — | Nov 18 | [Apply ↗](https://coawp.com/go/1ad98820-30c3-43f1-91fd-1327a5e2c156?from=github-us-science-health) |
+| ↳ | CV Imaging, Intern | Appleton, WI | — | Nov 18 | [Apply ↗](https://coawp.com/go/98657488-3dc3-46da-8352-0e285b560f26?from=github-us-science-health) |
 | ↳ | CT Imaging, Intern | Appleton, WI | — | Nov 18 | [Apply ↗](https://coawp.com/go/fece88a5-8546-408b-bf4d-573ef1ddbc23?from=github-us-science-health) |
 | **Walmart** | Pharmacy Pre-Grad, Intern | Anna, TX | — | Nov 18 | [Apply ↗](https://coawp.com/go/5fe0a83c-e7f4-4d88-b1f7-bd58015d6598?from=github-us-science-health) |
 | ↳ | Pharmacy Pre-Grad, Intern | United States | — | Nov 18 | [Apply ↗](https://coawp.com/go/b569663d-e916-4914-8718-ba7478baf03b?from=github-us-science-health) |
