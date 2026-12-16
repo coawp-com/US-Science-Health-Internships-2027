@@ -2,7 +2,7 @@
 
 # US Science & Health Internships 2027
 
-**470 open internships, co-ops and student jobs** in lab and field science, research and healthcare across the US. Read straight from employers' own job boards and updated every 2 hours.
+**471 open internships, co-ops and student jobs** in lab and field science, research and healthcare across the US. Read straight from employers' own job boards and updated every 2 hours.
 
 Top cities: Livermore, North Chicago, Ridgefield, Boston and Cambridge. Terms: Spring, Summer and Fall 2027, mostly 3, 4, 6 or 12 months long.
 
@@ -13,19 +13,20 @@ If this list helps, star it so you can find it again and other students can find
 
 | Category | Open roles | New this week |
 |:--|--:|--:|
-| [Science & Research](#science--research) | 325 | 67 |
+| [Science & Research](#science--research) | 326 | 68 |
 | [Healthcare](#healthcare) | 145 | 41 |
 
 Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2027), [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [business](https://github.com/coawp-com/US-Business-Internships-2027) and [finance](https://github.com/coawp-com/US-Finance-Internships-2027), or [science & health in Canada](https://github.com/coawp-com/Canadian-Science-Health-Internships-2027).
 
 ## Science & Research
 
-<sub>325 open roles</sub>
+<sub>326 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
 | **Mayo Clinic** | Undergraduate – Lutgens Lab, Intern | Rochester, MN | — | Dec 15 | [Apply ↗](https://coawp.com/go/2ceb024b-0ed3-4c05-82f8-f71d2469736f?from=github-us-science-health) |
 | **Kimley-Horn** | Environmental Science, Intern | Camp Hill, PA | Summer 2027 | Dec 15 | [Apply ↗](https://coawp.com/go/380a12eb-9fbc-4d36-bbcd-7456b205d7d4?from=github-us-science-health) |
+| **Bristol Myers Squibb** | Reference Standard and Critical Reagents Scientist, Co-op | New Brunswick, NJ | Summer 2027<br><sub>6 months</sub> | Dec 14 | [Apply ↗](https://coawp.com/go/3ea2b1df-e518-4384-b907-290f9f396ddd?from=github-us-science-health) |
 | **Infleqtion** | QGG, Intern | Louisville, CO | Summer 2027<br><sub>3 months</sub> | Dec 14 | [Apply ↗](https://coawp.com/go/59f79782-d69c-4a8e-984e-72b99d42d063?from=github-us-science-health) |
 | ↳ | Quantum Physicist, Intern | Madison, WI | Summer 2027 | Dec 14 | [Apply ↗](https://coawp.com/go/d1672c3d-5eb5-4974-bef8-d5891f2e0ff8?from=github-us-science-health) |
 | **Eurofins** | Laboratory, Intern | Lancaster, PA | — | Dec 14 | [Apply ↗](https://coawp.com/go/29af9d0d-5a14-43b4-b96f-97f57039899b?from=github-us-science-health) |
