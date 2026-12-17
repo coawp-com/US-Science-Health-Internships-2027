@@ -2,9 +2,9 @@
 
 # US Science & Health Internships 2027
 
-**517 open internships, co-ops and student jobs** in lab and field science, research and healthcare across the US. Read straight from employers' own job boards and updated every 2 hours.
+**519 open internships, co-ops and student jobs** in lab and field science, research and healthcare across the US. Read straight from employers' own job boards and updated every 2 hours.
 
-Top cities: Livermore, Ridgefield, North Chicago, Boston and Cambridge. Terms: Spring, Summer and Fall 2027, mostly 3, 4, 6 or 12 months long.
+Top cities: Livermore, Ridgefield, North Chicago, Boston and Cambridge. Terms: Spring and Summer 2027, mostly 3, 4, 6 or 12 months long.
 
 If this list helps, star it so you can find it again and other students can find it too. Part of **[US Internships 2027](https://github.com/coawp-com/US-Internships-2027)**, the list of every field.
 
@@ -13,14 +13,14 @@ If this list helps, star it so you can find it again and other students can find
 
 | Category | Open roles | New this week |
 |:--|--:|--:|
-| [Science & Research](#science--research) | 344 | 54 |
+| [Science & Research](#science--research) | 346 | 56 |
 | [Healthcare](#healthcare) | 173 | 42 |
 
 Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2027), [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [business](https://github.com/coawp-com/US-Business-Internships-2027) and [finance](https://github.com/coawp-com/US-Finance-Internships-2027), or [science & health in Canada](https://github.com/coawp-com/Canadian-Science-Health-Internships-2027).
 
 ## Science & Research
 
-<sub>344 open roles</sub>
+<sub>346 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -36,7 +36,9 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **AbbVie** | Epidemiology, Intern | North Chicago, IL<br><sub>Hybrid</sub> | Summer 2027 | Dec 15 | [Apply ↗](https://coawp.com/go/e2d8cd93-36e5-4c3c-b3c7-569dbd42b0e9?from=github-us-science-health) |
 | **Boehringer Ingelheim Canada** | Confocal Imaging of Transwell Cultures, Intern | Ridgefield, CT | — | Dec 15 | [Apply ↗](https://coawp.com/go/e0a1cd54-4475-44b3-8bff-f9c9340c4450?from=github-us-science-health) |
 | **Takeda** | Analytical Development, Intern | Lexington, MA | Summer 2027 | Dec 15 | [Apply ↗](https://coawp.com/go/4dde78da-6e53-4a6b-9673-fdd40372fa60?from=github-us-science-health) |
+| ↳ | Cell Line Development, Intern | Cambridge, MA | Summer 2027 | Dec 15 | [Apply ↗](https://coawp.com/go/8f4646a6-fa14-44bd-b1fa-9563e0637b30?from=github-us-science-health) |
 | ↳ | Downstream Process Development, Intern | Lexington, MA | Summer 2027 | Dec 15 | [Apply ↗](https://coawp.com/go/21568ffb-8b8e-47cf-b8da-c3cb6b5fad38?from=github-us-science-health) |
+| ↳ | MSAT Lab Scientist, Intern | Los Angeles, CA | Summer 2027 | Dec 15 | [Apply ↗](https://coawp.com/go/1040fccb-648b-4358-963c-eafc4e43097e?from=github-us-science-health) |
 | ↳ | Particle Characterization, Intern | Lexington, MA | Summer 2027 | Dec 15 | [Apply ↗](https://coawp.com/go/ff9e5a06-61b7-4923-8ad7-0b718a69430a?from=github-us-science-health) |
 | **Lawrence Livermore National Laboratory (LLNL)** | Extreme Light, Matter, and Fusion Undergraduate, Intern | Livermore, CA<br><sub>Hybrid</sub> | Summer 2027 | Dec 15 | [Apply ↗](https://coawp.com/go/65c2034c-a35c-4fe2-a7b7-c08e429aee9b?from=github-us-science-health) |
 | ↳ | Extreme Light, Matter, and Fusion Graduate, Intern | Livermore, CA<br><sub>Hybrid</sub> | Summer 2027 | Dec 15 | [Apply ↗](https://coawp.com/go/04d30ece-dbb0-459a-b0c2-47e7a6aac2be?from=github-us-science-health) |
