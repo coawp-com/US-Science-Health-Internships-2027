@@ -4,7 +4,7 @@
 
 **520 open internships, co-ops and student jobs** in lab and field science, research and healthcare across the US. Read straight from employers' own job boards and updated every 2 hours.
 
-Top cities: Livermore, Ridgefield, North Chicago, Boston and Cambridge. Terms: Spring, Summer and Fall 2027, mostly 3, 4, 6 or 12 months long.
+Top cities: Livermore, Ridgefield, North Chicago, Boston and Cambridge. Terms: Spring and Summer 2027, mostly 3, 4, 6 or 12 months long.
 
 If this list helps, star it so you can find it again and other students can find it too. Part of **[US Internships 2027](https://github.com/coawp-com/US-Internships-2027)**, the list of every field.
 
@@ -380,10 +380,10 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Northwestern Medicine** | Final Semester Student Nurse Program, Intern | Lake Forest, IL | Spring 2027 | Dec 17 | [Apply ↗](https://coawp.com/go/62a23b55-39b2-41d4-bdcd-f3ce05d0fa79?from=github-us-science-health) |
 | **Lifepoint Health** | Nurse Extern (RN), Intern | Lawrenceburg, TN | — | Dec 17 | [Apply ↗](https://coawp.com/go/eb720477-3d39-4fd1-8839-bcdb4ee1d718?from=github-us-science-health) |
 | **Albertsons** | Pharmacy, Intern | Dallas, TX | — | Dec 16 | [Apply ↗](https://coawp.com/go/1da6b88f-7482-4d17-bbb7-572eec4fc4ed?from=github-us-science-health) |
 | ↳ | Pharmacy, Intern | Grapevine, TX<br>Irving, TX | — | Dec 16 | [Apply ↗](https://coawp.com/go/1cfa5209-5783-446a-b150-c695552e8979?from=github-us-science-health) |
-| **Community Health Systems** | Nurse, Intern | Granbury, TX | — | Dec 16 | [Apply ↗](https://coawp.com/go/a07bab5c-f44b-4be8-b7c8-950e13c89916?from=github-us-science-health) |
 | **Northwell Health** | Registered Nurse – Ambulatory OBGYN, Student | Commack, NY | — | Dec 16 | [Apply ↗](https://coawp.com/go/8bcb54c6-962f-4bea-8ee5-02584d03113d?from=github-us-science-health) |
 | **Providence** | Pharmacist – Pharmacy, Intern | Mission Viejo, CA | — | Dec 16 | [Apply ↗](https://coawp.com/go/0a95e772-bdc6-401b-bd51-a5c15d75aef8?from=github-us-science-health) |
 | **Northwell Health** | Registered Nurse – PEDS Med/​Surg, Student | New Hyde Park, NY | — | Dec 16 | [Apply ↗](https://coawp.com/go/d93747e1-ceea-4813-8377-a2e7b14b0735?from=github-us-science-health) |
