@@ -2,7 +2,7 @@
 
 # US Science & Health Internships 2027
 
-**516 open internships, co-ops and student jobs** in lab and field science, research and healthcare across the US. Read straight from employers' own job boards and updated every 2 hours.
+**517 open internships, co-ops and student jobs** in lab and field science, research and healthcare across the US. Read straight from employers' own job boards and updated every 2 hours.
 
 Top cities: Livermore, Ridgefield, North Chicago, Boston and Cambridge. Terms: Spring, Summer and Fall 2027, mostly 3, 4, 6 or 12 months long.
 
@@ -14,7 +14,7 @@ If this list helps, star it so you can find it again and other students can find
 | Category | Open roles | New this week |
 |:--|--:|--:|
 | [Science & Research](#science--research) | 344 | 54 |
-| [Healthcare](#healthcare) | 172 | 40 |
+| [Healthcare](#healthcare) | 173 | 41 |
 
 Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2027), [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [business](https://github.com/coawp-com/US-Business-Internships-2027) and [finance](https://github.com/coawp-com/US-Finance-Internships-2027), or [science & health in Canada](https://github.com/coawp-com/Canadian-Science-Health-Internships-2027).
 
@@ -373,11 +373,12 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Healthcare
 
-<sub>172 open roles</sub>
+<sub>173 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
 | **Albertsons** | Pharmacy, Intern | Dallas, TX | — | Dec 16 | [Apply ↗](https://coawp.com/go/1da6b88f-7482-4d17-bbb7-572eec4fc4ed?from=github-us-science-health) |
+| **Community Health Systems** | Nurse, Intern | Granbury, TX | — | Dec 16 | [Apply ↗](https://coawp.com/go/a07bab5c-f44b-4be8-b7c8-950e13c89916?from=github-us-science-health) |
 | **Northwell Health** | Registered Nurse – Ambulatory OBGYN, Student | Commack, NY | — | Dec 16 | [Apply ↗](https://coawp.com/go/8bcb54c6-962f-4bea-8ee5-02584d03113d?from=github-us-science-health) |
 | **Providence** | Pharmacist – Pharmacy, Intern | Mission Viejo, CA | — | Dec 16 | [Apply ↗](https://coawp.com/go/0a95e772-bdc6-401b-bd51-a5c15d75aef8?from=github-us-science-health) |
 | **Northwell Health** | Registered Nurse – PEDS Med/​Surg, Student | New Hyde Park, NY | — | Dec 16 | [Apply ↗](https://coawp.com/go/d93747e1-ceea-4813-8377-a2e7b14b0735?from=github-us-science-health) |
