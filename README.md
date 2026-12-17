@@ -2,7 +2,7 @@
 
 # US Science & Health Internships 2027
 
-**518 open internships, co-ops and student jobs** in lab and field science, research and healthcare across the US. Read straight from employers' own job boards and updated every 2 hours.
+**517 open internships, co-ops and student jobs** in lab and field science, research and healthcare across the US. Read straight from employers' own job boards and updated every 2 hours.
 
 Top cities: Livermore, Ridgefield, North Chicago, Boston and Cambridge. Terms: Spring, Summer and Fall 2027, mostly 3, 4, 6 or 12 months long.
 
@@ -14,7 +14,7 @@ If this list helps, star it so you can find it again and other students can find
 | Category | Open roles | New this week |
 |:--|--:|--:|
 | [Science & Research](#science--research) | 344 | 54 |
-| [Healthcare](#healthcare) | 174 | 42 |
+| [Healthcare](#healthcare) | 173 | 42 |
 
 Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2027), [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [business](https://github.com/coawp-com/US-Business-Internships-2027) and [finance](https://github.com/coawp-com/US-Finance-Internships-2027), or [science & health in Canada](https://github.com/coawp-com/Canadian-Science-Health-Internships-2027).
 
@@ -373,7 +373,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Healthcare
 
-<sub>174 open roles</sub>
+<sub>173 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -439,7 +439,6 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | ↳ | Caregiving Where Compassion Meets Career, Intern | Ellijay, GA | — | Dec 8 | [Apply ↗](https://coawp.com/go/6ee61ba7-98b3-4907-9d7e-5cdb3eb9f1c5?from=github-us-science-health) |
 | ↳ | Cargivers - Students | Ellijay, GA | — | Dec 8 | [Apply ↗](https://coawp.com/go/6f800f69-f285-4dff-b01c-f1280b136175?from=github-us-science-health) |
 | ↳ | In-Home Caregivers, Intern | Cumming, GA | — | Dec 8 | [Apply ↗](https://coawp.com/go/7dc29ffa-fc12-486c-b0c8-50cc149a6953?from=github-us-science-health) |
-| **Intermountain Healthcare** | CNA, Student | United States | — | Dec 8 | [Apply ↗](https://coawp.com/go/11ab5769-9423-4bfa-8527-5e962710d70f?from=github-us-science-health) |
 | **State of North Carolina** | Museum Veterinary Medicine – Mentorship Program, Intern | North Carolina | Summer 2027 | Dec 8 | [Apply ↗](https://coawp.com/go/b79f63dd-0f0a-4267-a33e-41ae1b97cfc9?from=github-us-science-health) |
 | **Community Health Systems** | Radiology, Student | Knoxville, TN | — | Dec 8 | [Apply ↗](https://coawp.com/go/8437c3a6-79c6-4ecf-8bd2-de6eaa1b88fd?from=github-us-science-health) |
 | **Providence** | Nursing Assistant, Student | Santa Monica, CA | — | Dec 8 | [Apply ↗](https://coawp.com/go/938a73e0-767b-4658-b38b-eea0176209b3?from=github-us-science-health) |
