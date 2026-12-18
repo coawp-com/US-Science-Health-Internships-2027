@@ -2,7 +2,7 @@
 
 # US Science & Health Internships 2027
 
-**524 open internships, co-ops and student jobs** in lab and field science, research and healthcare across the US. Read straight from employers' own job boards and updated every 2 hours.
+**523 open internships, co-ops and student jobs** in lab and field science, research and healthcare across the US. Read straight from employers' own job boards and updated every 2 hours.
 
 Top cities: Livermore, Ridgefield, North Chicago, Boston and Cambridge. Terms: Spring and Summer 2027, mostly 3, 4, 6 or 12 months long.
 
@@ -14,7 +14,7 @@ If this list helps, star it so you can find it again and other students can find
 | Category | Open roles | New this week |
 |:--|--:|--:|
 | [Science & Research](#science--research) | 348 | 56 |
-| [Healthcare](#healthcare) | 176 | 34 |
+| [Healthcare](#healthcare) | 175 | 34 |
 
 Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2027), [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [business](https://github.com/coawp-com/US-Business-Internships-2027) and [finance](https://github.com/coawp-com/US-Finance-Internships-2027), or [science & health in Canada](https://github.com/coawp-com/Canadian-Science-Health-Internships-2027).
 
@@ -377,7 +377,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Healthcare
 
-<sub>176 open roles</sub>
+<sub>175 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -527,7 +527,6 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Trillium Family Services** | Undergraduate, Intern | Portland, OR<br>Corvallis, OR | — | Nov 20 | [Apply ↗](https://coawp.com/go/9f361f57-c4e4-43c6-a190-9819def0a310?from=github-us-science-health) |
 | **Ascension** | Imaging, Intern | Indianapolis, IN | — | Nov 20 | [Apply ↗](https://coawp.com/go/0105a32c-6a30-48dd-a466-29a8cd7bd685?from=github-us-science-health) |
 | **Select Medical** | Pharmacy, Intern | Columbus, OH | — | Nov 20 | [Apply ↗](https://coawp.com/go/378d349d-03fa-4e50-943e-cdfadbf86345?from=github-us-science-health) |
-| **Moffitt Cancer Center** | Peri-Operative Specialty RN – Operating Room, Intern | United States | — | Nov 19 | [Apply ↗](https://coawp.com/go/e3c846d0-7624-487d-b919-b631359f8b95?from=github-us-science-health) |
 | **UW Health** | Nurse Extern | Madison, WI | Summer 2027 | Nov 19 | [Apply ↗](https://coawp.com/go/6ec211ff-412d-435b-a5fa-1541dc9c3ead?from=github-us-science-health) |
 | **Mayo Clinic** | Surgical Tech, Intern | Eau Claire, WI | Summer 2027 | Nov 19 | [Apply ↗](https://coawp.com/go/e94e12ac-1c26-41a3-9d4e-46d24528f17e?from=github-us-science-health) |
 | **EHC** | Nurse Extern | Johnston, RI | — | Nov 19 | [Apply ↗](https://coawp.com/go/43c891f4-e094-47c5-88fa-c29d4bf99aff?from=github-us-science-health) |
