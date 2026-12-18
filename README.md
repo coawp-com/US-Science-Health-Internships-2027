@@ -2,7 +2,7 @@
 
 # US Science & Health Internships 2027
 
-**525 open internships, co-ops and student jobs** in lab and field science, research and healthcare across the US. Read straight from employers' own job boards and updated every 2 hours.
+**524 open internships, co-ops and student jobs** in lab and field science, research and healthcare across the US. Read straight from employers' own job boards and updated every 2 hours.
 
 Top cities: Livermore, Ridgefield, North Chicago, Boston and Cambridge. Terms: Spring and Summer 2027, mostly 3, 4, 6 or 12 months long.
 
@@ -14,7 +14,7 @@ If this list helps, star it so you can find it again and other students can find
 | Category | Open roles | New this week |
 |:--|--:|--:|
 | [Science & Research](#science--research) | 348 | 56 |
-| [Healthcare](#healthcare) | 177 | 33 |
+| [Healthcare](#healthcare) | 176 | 34 |
 
 Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2027), [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [business](https://github.com/coawp-com/US-Business-Internships-2027) and [finance](https://github.com/coawp-com/US-Finance-Internships-2027), or [science & health in Canada](https://github.com/coawp-com/Canadian-Science-Health-Internships-2027).
 
@@ -377,7 +377,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Healthcare
 
-<sub>177 open roles</sub>
+<sub>176 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -385,6 +385,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Community Health Systems** | Nurse/​LPN Grad – South, Intern | Dothan, AL | — | Dec 17 | [Apply ↗](https://coawp.com/go/3fe93858-14b0-40d7-881b-13939ba6314d?from=github-us-science-health) |
 | **Ascension** | Nurse – Neuro ICU, Intern | Wichita, KS | — | Dec 17 | [Apply ↗](https://coawp.com/go/a992b12e-7e28-4ca8-963e-61197661f047?from=github-us-science-health) |
 | **Atlantic Health System** | Visiting Nurse Services – Homecare, Intern | Morristown, NJ | Summer 2027<br><sub>3 months</sub> | Dec 17 | [Apply ↗](https://coawp.com/go/ef022114-1270-49fc-a8fc-86dc7427b5bb?from=github-us-science-health) |
+| ↳ | Visiting Nurse Services (Intake), Intern | Morristown, NJ | Summer 2027 | Dec 17 | [Apply ↗](https://coawp.com/go/7a35a0a6-9337-40a1-9934-6a23fd72009f?from=github-us-science-health) |
 | ↳ | Hospice/​Camp Clover, Intern | Morristown, NJ | Summer 2027 | Dec 17 | [Apply ↗](https://coawp.com/go/3bc86444-4539-4f0f-8141-e2bb769d7f4e?from=github-us-science-health) |
 | **The Wonderful Company** | Physical Wellness, Intern | Lost Hills, CA | Summer 2027 | Dec 17 | [Apply ↗](https://coawp.com/go/4ebed306-1bc7-4347-9c91-6cd6e10245cc?from=github-us-science-health) |
 | **Atlantic Health System** | Nursing Education, Intern | Summit, NJ | Summer 2027 | Dec 17 | [Apply ↗](https://coawp.com/go/e4733a64-c857-4828-b874-4aca9b0b50ce?from=github-us-science-health) |
@@ -420,7 +421,6 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Ascension** | Nursing, Intern | Milwaukee, WI | — | Dec 11 | [Apply ↗](https://coawp.com/go/3deee7e3-f963-4ee1-b74d-94f08d26327d?from=github-us-science-health) |
 | ↳ | Nurse – Ortho Neuro, Intern | Wichita, KS | — | Dec 11 | [Apply ↗](https://coawp.com/go/e4fdd0e4-749a-4b1e-b152-83738e9a38fc?from=github-us-science-health) |
 | ↳ | Nurse – Observation Telemetry, Intern | Wichita, KS | — | Dec 11 | [Apply ↗](https://coawp.com/go/90699cb6-3200-482e-afc1-c4962792f5c3?from=github-us-science-health) |
-| **Northwell Health** | Registered Nurse – Behavioral Health, Student | Mount Kisco, NY | — | Dec 11 | [Apply ↗](https://coawp.com/go/a50e5a2f-4476-43f1-8b1b-2378e12ce090?from=github-us-science-health) |
 | **Northwestern Medicine** | Pre-Psychology Undergraduate Program, Intern | Chicago, IL<br><sub>Hybrid</sub> | Summer 2027 | Dec 11 | [Apply ↗](https://coawp.com/go/7b996214-f721-4655-a33b-f08687b5607a?from=github-us-science-health) |
 | **Mayo Clinic** | Clinical Exercise Physiologist – Cardiac, Intern | Rochester, MN | Summer 2027 | Dec 11 | [Apply ↗](https://coawp.com/go/30f84439-e161-4878-9426-f8c32abbae7c?from=github-us-science-health) |
 | **Northwestern Medicine** | Pre-Physician Assistant Undergraduate Program, Intern | Chicago, IL | Summer 2027 | Dec 11 | [Apply ↗](https://coawp.com/go/e060afb7-eb6b-4e0f-a030-62f3bd1ae5ce?from=github-us-science-health) |
@@ -522,7 +522,6 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Select Medical** | Nurse Tech, Student | Lake Saint Louis, MO | — | Nov 23 | [Apply ↗](https://coawp.com/go/bbefc2ef-9ee0-4259-a39f-792b9911c388?from=github-us-science-health) |
 | **Nestlé Canada** | Veterinarian, Intern | Saint Joseph, MO | 12 months | Nov 22 | [Apply ↗](https://coawp.com/go/1170750f-0a10-4d4e-a0d2-77e3e7cb0f5e?from=github-us-science-health) |
 | **Walmart** | Pharmacy Pre-Grad, Intern | Marquette, MI | — | Nov 22 | [Apply ↗](https://coawp.com/go/a5e6a071-1938-42a1-be6a-b6f949310385?from=github-us-science-health) |
-| **Northwell Health** | Registered Nurse – Ambulatory Pediatrics Cardiology, Student | Bay Shore, NY<br>Millburn, NJ | — | Nov 20 | [Apply ↗](https://coawp.com/go/d909be7c-a1d4-42a0-9141-36d4be94dab5?from=github-us-science-health) |
 | **Atlantic Health System** | Nurse Externship Program, Intern | Newton, NJ<br>Hackettstown, NJ | Summer 2027 | Nov 20 | [Apply ↗](https://coawp.com/go/52b6d33f-e825-4a94-a3e8-86d84e25416d?from=github-us-science-health) |
 | ↳ | Nurse Externship, Intern | Morristown, NJ | Summer 2027 | Nov 20 | [Apply ↗](https://coawp.com/go/57de078b-4f97-44ab-8329-0ba83aea4ebf?from=github-us-science-health) |
 | **Trillium Family Services** | Undergraduate, Intern | Portland, OR<br>Corvallis, OR | — | Nov 20 | [Apply ↗](https://coawp.com/go/9f361f57-c4e4-43c6-a190-9819def0a310?from=github-us-science-health) |
