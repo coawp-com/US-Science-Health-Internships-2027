@@ -2,7 +2,7 @@
 
 # US Science & Health Internships 2027
 
-**528 open internships, co-ops and student jobs** in lab and field science, research and healthcare across the US. Read straight from employers' own job boards and updated every 2 hours.
+**530 open internships, co-ops and student jobs** in lab and field science, research and healthcare across the US. Read straight from employers' own job boards and updated every 2 hours.
 
 Top cities: Livermore, Ridgefield, North Chicago, Boston and Cambridge. Terms: Spring and Summer 2027, mostly 3, 4, 6 or 12 months long.
 
@@ -13,8 +13,8 @@ If this list helps, star it so you can find it again and other students can find
 
 | Category | Open roles | New this week |
 |:--|--:|--:|
-| [Science & Research](#science--research) | 347 | 63 |
-| [Healthcare](#healthcare) | 181 | 45 |
+| [Science & Research](#science--research) | 347 | 64 |
+| [Healthcare](#healthcare) | 183 | 47 |
 
 Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2027), [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [business](https://github.com/coawp-com/US-Business-Internships-2027) and [finance](https://github.com/coawp-com/US-Finance-Internships-2027), or [science & health in Canada](https://github.com/coawp-com/Canadian-Science-Health-Internships-2027).
 
@@ -30,6 +30,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **The Wonderful Company** | Entomology, Intern | Kalamazoo, MI | — | Dec 18 | [Apply ↗](https://coawp.com/go/b8859877-b56b-44ae-85fd-8b2134b49a9c?from=github-us-science-health) |
 | **SPLC** | Intelligence Project – Extremist Research, Intern | Washington, DC | Summer 2027 | Dec 18 | [Apply ↗](https://coawp.com/go/5bc50af3-22d5-419f-8980-6b0485a0e05d?from=github-us-science-health) |
 | **Nokia** | Mobile Network System, Intern | United States | Summer 2027 | Dec 18 | [Apply ↗](https://coawp.com/go/1afe8c8c-78bf-459b-8f67-d7bcf2a69622?from=github-us-science-health) |
+| **WSP** | Restoration Ecology, Intern | San Diego, CA | Spring 2027 | Dec 18 | [Apply ↗](https://coawp.com/go/60ee8cd9-2ab7-4254-ac01-4b73c30ef9c7?from=github-us-science-health) |
 | **Charles River Laboratories** | Immunology, Intern | Ashland, OH | Summer 2027 | Dec 17 | [Apply ↗](https://coawp.com/go/1ccfeb77-bb2f-47f3-862a-f79559a017e7?from=github-us-science-health) |
 | **Syensqo** | R&I, Intern | Bristol, PA | — | Dec 17 | [Apply ↗](https://coawp.com/go/45ea9671-dd57-4437-b14c-dc2ea17d2447?from=github-us-science-health) |
 | **Intuitive Surgical** | Biological Safety – Sterilization and Reprocessing, Intern | Sunnyvale, CA | Summer 2027 | Dec 17 | [Apply ↗](https://coawp.com/go/7ff44e2a-4252-4c63-8ee9-61884d993923?from=github-us-science-health) |
@@ -288,7 +289,6 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **BGE** | GIS, Intern | Katy, TX | — | Nov 16 | [Apply ↗](https://coawp.com/go/2ab17c01-e370-4694-9c37-a30fcb22234d?from=github-us-science-health) |
 | **Pacific Fusion** | Modeling and Simulation, Intern | San Leandro, CA | Summer 2027 | Nov 16 | [Apply ↗](https://coawp.com/go/d28d2018-ac91-4639-b503-95973ba56bbf?from=github-us-science-health) |
 | ↳ | Experimental Physics – X-Ray Diagnostics, Intern | San Leandro, CA | Summer 2027 | Nov 16 | [Apply ↗](https://coawp.com/go/d5d75e88-8d61-46e0-8154-ac383a8b1f08?from=github-us-science-health) |
-| ↳ | Materials Science, Intern | San Leandro, CA | Summer 2027 | Nov 16 | [Apply ↗](https://coawp.com/go/1fb47677-b2cc-4e1b-8755-87f7af711bf0?from=github-us-science-health) |
 | **SAS** | Optimization, Intern | Cary, NC | Summer 2027 | Nov 16 | [Apply ↗](https://coawp.com/go/1b1a2b01-c4f2-4eb7-a9b5-90c64234e6a9?from=github-us-science-health) |
 | **Kenvue** | R&D, Co-op | Summit, NJ<br><sub>Hybrid</sub> | Spring 2027<br><sub>6 months</sub> | Nov 14 | [Apply ↗](https://coawp.com/go/3710b6b6-9190-4cbf-a069-9d3957be5e5c?from=github-us-science-health) |
 | **Intuitive Surgical** | Clinical Research, Intern | Sunnyvale, CA | — | Nov 13 | [Apply ↗](https://coawp.com/go/5eb95785-6434-40b5-a026-f65b7b53b322?from=github-us-science-health) |
@@ -376,11 +376,13 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Healthcare
 
-<sub>181 open roles</sub>
+<sub>183 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
-| **Providence** | Clinical, Intern | Richland, WA | — | Dec 18 | [Apply ↗](https://coawp.com/go/4ea62b04-b729-422d-ba7a-3db4df1fc7bd?from=github-us-science-health) |
+| **Atlantic Health System** | Visiting Nurse Services (Medical Records), Intern | Morristown, NJ | Summer 2027<br><sub>3 months</sub> | Dec 18 | [Apply ↗](https://coawp.com/go/54964797-05d9-436b-b8ec-f2fd6c5ddc5f?from=github-us-science-health) |
+| **Providence** | Nursing Assistant – Orthopedic, Student | Santa Monica, CA | — | Dec 18 | [Apply ↗](https://coawp.com/go/cdf1ac27-0c6c-4572-a417-5dca1b98a659?from=github-us-science-health) |
+| ↳ | Clinical, Intern | Richland, WA | — | Dec 18 | [Apply ↗](https://coawp.com/go/4ea62b04-b729-422d-ba7a-3db4df1fc7bd?from=github-us-science-health) |
 | **Ascension** | Nursing, Intern | Mequon, WI | — | Dec 18 | [Apply ↗](https://coawp.com/go/1239e247-afa7-4144-bca3-d02435c15b8a?from=github-us-science-health) |
 | **Northwell Health** | Registered Nurse – Ambulatory Oncology, Student | Bay Shore, NY | — | Dec 18 | [Apply ↗](https://coawp.com/go/c7478d68-a11c-4dcd-8479-4fbf72d1b368?from=github-us-science-health) |
 | **Community Health Systems** | Nurse – Ortho, Intern | Gadsden, AL | — | Dec 18 | [Apply ↗](https://coawp.com/go/7423a194-cecc-48ac-8340-ca13122c44a3?from=github-us-science-health) |
