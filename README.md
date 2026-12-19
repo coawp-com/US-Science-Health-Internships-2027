@@ -2,7 +2,7 @@
 
 # US Science & Health Internships 2027
 
-**530 open internships, co-ops and student jobs** in lab and field science, research and healthcare across the US. Read straight from employers' own job boards and updated every 2 hours.
+**529 open internships, co-ops and student jobs** in lab and field science, research and healthcare across the US. Read straight from employers' own job boards and updated every 2 hours.
 
 Top cities: Livermore, Ridgefield, North Chicago, Boston and Cambridge. Terms: Spring and Summer 2027, mostly 3, 4, 6 or 12 months long.
 
@@ -14,7 +14,7 @@ If this list helps, star it so you can find it again and other students can find
 | Category | Open roles | New this week |
 |:--|--:|--:|
 | [Science & Research](#science--research) | 347 | 64 |
-| [Healthcare](#healthcare) | 183 | 47 |
+| [Healthcare](#healthcare) | 182 | 46 |
 
 Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2027), [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [business](https://github.com/coawp-com/US-Business-Internships-2027) and [finance](https://github.com/coawp-com/US-Finance-Internships-2027), or [science & health in Canada](https://github.com/coawp-com/Canadian-Science-Health-Internships-2027).
 
@@ -376,7 +376,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Healthcare
 
-<sub>183 open roles</sub>
+<sub>182 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -403,7 +403,6 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **The Wonderful Company** | Physical Wellness, Intern | Lost Hills, CA | Summer 2027 | Dec 17 | [Apply ↗](https://coawp.com/go/4ebed306-1bc7-4347-9c91-6cd6e10245cc?from=github-us-science-health) |
 | **Atlantic Health System** | Nursing Education, Intern | Summit, NJ | Summer 2027 | Dec 17 | [Apply ↗](https://coawp.com/go/e4733a64-c857-4828-b874-4aca9b0b50ce?from=github-us-science-health) |
 | **Community Health Systems** | Cardiac Tele, Intern | Fort Wayne, IN | — | Dec 17 | [Apply ↗](https://coawp.com/go/539ce201-0dc6-49a6-ad0b-b431cc3a64fd?from=github-us-science-health) |
-| **Northwestern Medicine** | Final Semester Student Nurse Program, Intern | Lake Forest, IL | Spring 2027 | Dec 17 | [Apply ↗](https://coawp.com/go/62a23b55-39b2-41d4-bdcd-f3ce05d0fa79?from=github-us-science-health) |
 | **Lifepoint Health** | Nurse Extern (RN), Intern | Lawrenceburg, TN | — | Dec 17 | [Apply ↗](https://coawp.com/go/eb720477-3d39-4fd1-8839-bcdb4ee1d718?from=github-us-science-health) |
 | **Albertsons** | Pharmacy, Intern | Dallas, TX | — | Dec 16 | [Apply ↗](https://coawp.com/go/1da6b88f-7482-4d17-bbb7-572eec4fc4ed?from=github-us-science-health) |
 | ↳ | Pharmacy, Intern | Grapevine, TX<br>Irving, TX | — | Dec 16 | [Apply ↗](https://coawp.com/go/1cfa5209-5783-446a-b150-c695552e8979?from=github-us-science-health) |
