@@ -2,7 +2,7 @@
 
 # US Science & Health Internships 2027
 
-**530 open internships, co-ops and student jobs** in lab and field science, research and healthcare across the US. Read straight from employers' own job boards and updated every 2 hours.
+**528 open internships, co-ops and student jobs** in lab and field science, research and healthcare across the US. Read straight from employers' own job boards and updated every 2 hours.
 
 Top cities: Livermore, Ridgefield, North Chicago, Boston and Cambridge. Terms: Spring and Summer 2027, mostly 3, 4, 6 or 12 months long.
 
@@ -13,14 +13,14 @@ If this list helps, star it so you can find it again and other students can find
 
 | Category | Open roles | New this week |
 |:--|--:|--:|
-| [Science & Research](#science--research) | 347 | 64 |
+| [Science & Research](#science--research) | 345 | 64 |
 | [Healthcare](#healthcare) | 183 | 47 |
 
 Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2027), [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [business](https://github.com/coawp-com/US-Business-Internships-2027) and [finance](https://github.com/coawp-com/US-Finance-Internships-2027), or [science & health in Canada](https://github.com/coawp-com/Canadian-Science-Health-Internships-2027).
 
 ## Science & Research
 
-<sub>347 open roles</sub>
+<sub>345 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -163,8 +163,6 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | ↳ | Environmental Science, Intern | Apple Valley, MN | — | Dec 8 | [Apply ↗](https://coawp.com/go/71effd6f-95f8-4d40-87da-26139cd6a764?from=github-us-science-health) |
 | ↳ | Environmental Science, Intern | Saint Paul, MN | — | Dec 8 | [Apply ↗](https://coawp.com/go/8aba1c05-0113-4b31-974f-014dbba780a8?from=github-us-science-health) |
 | ↳ | Environmental Science, Intern | Dallas, TX | — | Dec 8 | [Apply ↗](https://coawp.com/go/c7b67db4-3f08-405c-98bd-cf76514b3aba?from=github-us-science-health) |
-| **Ericsson** | Digital Representation Research, Intern | Santa Clara, CA<br><sub>Hybrid</sub> | Summer 2027 | Dec 7 | [Apply ↗](https://coawp.com/go/4ac6e649-fbb8-464f-afcb-0287e838e97d?from=github-us-science-health) |
-| ↳ | Researcher, Intern | Santa Clara, CA<br><sub>Hybrid</sub> | Summer 2027 | Dec 7 | [Apply ↗](https://coawp.com/go/d1399d46-c9d7-4d34-b8a9-c6f269ad1ca9?from=github-us-science-health) |
 | **AstraZeneca** | Cell Line Development – Viral Vector, Intern | Gaithersburg, MD | Summer 2027 | Dec 7 | [Apply ↗](https://coawp.com/go/87c74afd-dce9-4e84-82f3-f79b2ba1ba5d?from=github-us-science-health) |
 | ↳ | In Vitro Oncology – Antibody Drug Conjugates, Intern | Cambridge, MA | Summer 2027 | Dec 7 | [Apply ↗](https://coawp.com/go/1e27a433-ef16-44aa-b571-027b6b78d9e8?from=github-us-science-health) |
 | ↳ | Oncology Targeted Discovery Undergraduate, Intern | Gaithersburg, MD | Summer 2027 | Dec 7 | [Apply ↗](https://coawp.com/go/fe1a93c6-8bea-4976-a600-99cd362489c9?from=github-us-science-health) |
