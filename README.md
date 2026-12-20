@@ -2,7 +2,7 @@
 
 # US Science & Health Internships 2027
 
-**531 open internships, co-ops and student jobs** in lab and field science, research and healthcare across the US. Read straight from employers' own job boards and updated every 2 hours.
+**533 open internships, co-ops and student jobs** in lab and field science, research and healthcare across the US. Read straight from employers' own job boards and updated every 2 hours.
 
 Top cities: Livermore, Ridgefield, North Chicago, Boston and Cambridge. Terms: Spring and Summer 2027, mostly 3, 4, 6 or 12 months long.
 
@@ -13,14 +13,14 @@ If this list helps, star it so you can find it again and other students can find
 
 | Category | Open roles | New this week |
 |:--|--:|--:|
-| [Science & Research](#science--research) | 346 | 59 |
+| [Science & Research](#science--research) | 348 | 59 |
 | [Healthcare](#healthcare) | 185 | 48 |
 
 Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2027), [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [business](https://github.com/coawp-com/US-Business-Internships-2027) and [finance](https://github.com/coawp-com/US-Finance-Internships-2027), or [science & health in Canada](https://github.com/coawp-com/Canadian-Science-Health-Internships-2027).
 
 ## Science & Research
 
-<sub>346 open roles</sub>
+<sub>348 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -85,6 +85,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Kimley-Horn** | Environmental Science, Intern | Virginia Beach, VA | — | Dec 14 | [Apply ↗](https://coawp.com/go/5aeb35f4-95f6-4262-b378-0123a75bd9ae?from=github-us-science-health) |
 | **AstraZeneca** | ADC Design and Mechanistic Modeling PhD, Intern | Cambridge, MA | Summer 2027 | Dec 13 | [Apply ↗](https://coawp.com/go/d0af06f9-a367-41d9-8df9-eaa1e6a63bc4?from=github-us-science-health) |
 | ↳ | Biochemistry & Protein Science, Intern | Gaithersburg, MD | Summer 2027 | Dec 13 | [Apply ↗](https://coawp.com/go/012afa02-336c-4da9-abd2-a806954e1c40?from=github-us-science-health) |
+| **Entegris** | R&D, Co-op | Franklin, MA | Spring 2027<br><sub>6 months</sub> | Dec 13 | [Apply ↗](https://coawp.com/go/214d8c34-98ee-443e-bacf-08fe5767b787?from=github-us-science-health) |
 | **State of North Carolina** | State Archives Preservation, Intern | North Carolina | Summer 2027 | Dec 13 | [Apply ↗](https://coawp.com/go/71fa1764-7ce5-4b8b-98d0-1ab149db9e0a?from=github-us-science-health) |
 | ↳ | Visitor Impressions – First Floor Welcome, Intern | North Carolina | Summer 2027 | Dec 13 | [Apply ↗](https://coawp.com/go/7dbe9173-3e6d-492e-be9d-840dbf9472db?from=github-us-science-health) |
 | **TOPPAN Packaging Americas** | Student Associate – R&D Flexibles | Hartsville, SC | — | Dec 13 | [Apply ↗](https://coawp.com/go/ca75160a-8034-41c1-b214-e756cdb8545b?from=github-us-science-health) |
@@ -203,6 +204,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Boehringer Ingelheim Canada** | Quality Control, Intern | Saint Joseph, MO | — | Dec 2 | [Apply ↗](https://coawp.com/go/8ac62ec3-673e-407e-8f61-e142fdd7551e?from=github-us-science-health) |
 | **Charles River Laboratories** | Next Gen Squencing, Intern | Newark, DE | Summer 2027 | Dec 2 | [Apply ↗](https://coawp.com/go/f3c0241d-7d3b-4c10-9f33-0583fb7b4e66?from=github-us-science-health) |
 | ↳ | R&D Bioscience, Intern | Charleston, SC | Summer 2027 | Dec 2 | [Apply ↗](https://coawp.com/go/69d08cdd-9a58-4618-a792-3fc488a1aa8a?from=github-us-science-health) |
+| **Environmental Defense Fund** | Climate Resilience & Mental Health, Intern | Home, WA<br><sub>Remote</sub> | Summer 2027 | Dec 2 | [Apply ↗](https://coawp.com/go/1408de17-16b1-471e-8560-11f5c0901145?from=github-us-science-health) |
 | **HPE** | Research Associate – Labs, Intern | Milpitas, CA | — | Dec 2 | [Apply ↗](https://coawp.com/go/ff17858d-ae40-4d01-af0d-a451d728262f?from=github-us-science-health) |
 | **Nestlé Canada** | Science & Analytical, Intern | Marysville, OH | Summer 2027<br><sub>3 months</sub> | Dec 2 | [Apply ↗](https://coawp.com/go/6c8e36c8-6910-401f-8b79-feb67ede5673?from=github-us-science-health) |
 | **William & Mary** | Lab & Field, Intern | United States<br><sub>Remote</sub> | — | Dec 2 | [Apply ↗](https://coawp.com/go/79a721b3-d7cb-414d-8418-283a3ab2beed?from=github-us-science-health) |
