@@ -2,7 +2,7 @@
 
 # US Science & Health Internships 2027
 
-**533 open internships, co-ops and student jobs** in lab and field science, research and healthcare across the US. Read straight from employers' own job boards and updated every 2 hours.
+**534 open internships, co-ops and student jobs** in lab and field science, research and healthcare across the US. Read straight from employers' own job boards and updated every 2 hours.
 
 Top cities: Livermore, Ridgefield, North Chicago, Boston and Cambridge. Terms: Spring and Summer 2027, mostly 3, 4, 6 or 12 months long.
 
@@ -13,14 +13,14 @@ If this list helps, star it so you can find it again and other students can find
 
 | Category | Open roles | New this week |
 |:--|--:|--:|
-| [Science & Research](#science--research) | 348 | 59 |
+| [Science & Research](#science--research) | 349 | 59 |
 | [Healthcare](#healthcare) | 185 | 48 |
 
 Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2027), [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [business](https://github.com/coawp-com/US-Business-Internships-2027) and [finance](https://github.com/coawp-com/US-Finance-Internships-2027), or [science & health in Canada](https://github.com/coawp-com/Canadian-Science-Health-Internships-2027).
 
 ## Science & Research
 
-<sub>348 open roles</sub>
+<sub>349 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -139,6 +139,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **AstraZeneca** | Oncology Targeted Discovery, Intern | Gaithersburg, MD | Summer 2027 | Dec 8 | [Apply ↗](https://coawp.com/go/65dbcf0b-05d4-4523-9462-c24917fbf4fd?from=github-us-science-health) |
 | ↳ | Research Assistant – Hematological Cancer Drug Research | Cambridge, MA | Summer 2027 | Dec 8 | [Apply ↗](https://coawp.com/go/e6bb3b4f-07df-4bc8-8ec1-78af9df07ad4?from=github-us-science-health) |
 | **Dow** | Research & Development, Co-op | Freeport, TX | 12 months | Dec 8 | [Apply ↗](https://coawp.com/go/bb237930-07e4-414f-be47-8410df0b0ab4?from=github-us-science-health) |
+| **EPRI** | Energy Supply – Materials and Energy Systems, Intern | Charlotte, NC | 4 months | Dec 8 | [Apply ↗](https://coawp.com/go/91e9b4d9-0170-4388-a58a-4b4322dc66d6?from=github-us-science-health) |
 | **ICF** | Natural Resources, Intern | Irvine, CA<br>Orange, CA<br><sub>+2 more</sub> | Summer 2027 | Dec 8 | [Apply ↗](https://coawp.com/go/b25ea7c0-1e11-4f2d-8802-7d2ee58c373a?from=github-us-science-health) |
 | **Sanofi** | Analytical Sciences, Co-op | Pennsylvania | Summer 2027<br><sub>6 months</sub> | Dec 8 | [Apply ↗](https://coawp.com/go/d8878729-aaea-4bbc-bacd-22c3374012bc?from=github-us-science-health) |
 | **Shell** | Meteorology, Intern | Houston, TX | — | Dec 8 | [Apply ↗](https://coawp.com/go/eaa0334a-ea44-498b-9212-420c72c7fc97?from=github-us-science-health) |
