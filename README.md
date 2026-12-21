@@ -2,7 +2,7 @@
 
 # US Science & Health Internships 2027
 
-**531 open internships, co-ops and student jobs** in lab and field science, research and healthcare across the US. Read straight from employers' own job boards and updated every 2 hours.
+**532 open internships, co-ops and student jobs** in lab and field science, research and healthcare across the US. Read straight from employers' own job boards and updated every 2 hours.
 
 Top cities: Livermore, Ridgefield, North Chicago, Boston and Cambridge. Terms: Spring and Summer 2027, mostly 3, 4, 6 or 12 months long.
 
@@ -13,14 +13,14 @@ If this list helps, star it so you can find it again and other students can find
 
 | Category | Open roles | New this week |
 |:--|--:|--:|
-| [Science & Research](#science--research) | 348 | 38 |
+| [Science & Research](#science--research) | 349 | 38 |
 | [Healthcare](#healthcare) | 183 | 42 |
 
 Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2027), [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [business](https://github.com/coawp-com/US-Business-Internships-2027) and [finance](https://github.com/coawp-com/US-Finance-Internships-2027), or [science & health in Canada](https://github.com/coawp-com/Canadian-Science-Health-Internships-2027).
 
 ## Science & Research
 
-<sub>348 open roles</sub>
+<sub>349 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -169,6 +169,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **AstraZeneca** | Cell Line Development – Viral Vector, Intern | Gaithersburg, MD | Summer 2027 | Dec 7 | [Apply ↗](https://coawp.com/go/87c74afd-dce9-4e84-82f3-f79b2ba1ba5d?from=github-us-science-health) |
 | ↳ | In Vitro Oncology – Antibody Drug Conjugates, Intern | Cambridge, MA | Summer 2027 | Dec 7 | [Apply ↗](https://coawp.com/go/1e27a433-ef16-44aa-b571-027b6b78d9e8?from=github-us-science-health) |
 | ↳ | Oncology Targeted Discovery Undergraduate, Intern | Gaithersburg, MD | Summer 2027 | Dec 7 | [Apply ↗](https://coawp.com/go/fe1a93c6-8bea-4976-a600-99cd362489c9?from=github-us-science-health) |
+| **International Flavors & Fragrances** | Bioscience, Intern | Palo Alto, CA | — | Dec 7 | [Apply ↗](https://coawp.com/go/f45329bc-1281-4f1e-b186-4c57e63e1312?from=github-us-science-health) |
 | **JBT Marel** | Applications Engineering, Intern | Sandusky, OH | — | Dec 7 | [Apply ↗](https://coawp.com/go/28ca17ce-0227-43c1-a00b-67ac1e8820ed?from=github-us-science-health) |
 | **Nutrien** | Retail Field, Intern | Tangent, OR | — | Dec 7 | [Apply ↗](https://coawp.com/go/ae60445d-8f53-4bac-9a67-d71c064160e5?from=github-us-science-health) |
 | **Takeda** | Downstream Process Development – Chromatography, Intern | Lexington, MA | Summer 2027<br><sub>3 months</sub> | Dec 7 | [Apply ↗](https://coawp.com/go/6e1e075a-9871-4171-acaf-88e9eede92df?from=github-us-science-health) |
