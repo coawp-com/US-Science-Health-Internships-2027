@@ -2,7 +2,7 @@
 
 # US Science & Health Internships 2027
 
-**534 open internships, co-ops and student jobs** in lab and field science, research and healthcare across the US. Read straight from employers' own job boards and updated every 2 hours.
+**533 open internships, co-ops and student jobs** in lab and field science, research and healthcare across the US. Read straight from employers' own job boards and updated every 2 hours.
 
 Top cities: Livermore, Ridgefield, North Chicago, Boston and Cambridge. Terms: Spring and Summer 2027, mostly 3, 4, 6 or 12 months long.
 
@@ -13,14 +13,14 @@ If this list helps, star it so you can find it again and other students can find
 
 | Category | Open roles | New this week |
 |:--|--:|--:|
-| [Science & Research](#science--research) | 348 | 37 |
+| [Science & Research](#science--research) | 347 | 37 |
 | [Healthcare](#healthcare) | 186 | 44 |
 
 Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2027), [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [business](https://github.com/coawp-com/US-Business-Internships-2027) and [finance](https://github.com/coawp-com/US-Finance-Internships-2027), or [science & health in Canada](https://github.com/coawp-com/Canadian-Science-Health-Internships-2027).
 
 ## Science & Research
 
-<sub>348 open roles</sub>
+<sub>347 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -209,7 +209,6 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Nestlé Canada** | Science & Analytical, Intern | Marysville, OH | Summer 2027<br><sub>3 months</sub> | Dec 2 | [Apply ↗](https://coawp.com/go/6c8e36c8-6910-401f-8b79-feb67ede5673?from=github-us-science-health) |
 | **William & Mary** | Lab & Field, Intern | United States<br><sub>Remote</sub> | — | Dec 2 | [Apply ↗](https://coawp.com/go/79a721b3-d7cb-414d-8418-283a3ab2beed?from=github-us-science-health) |
 | **AbbVie** | Genomic Medicine, Intern | North Chicago, IL<br><sub>Hybrid</sub> | Summer 2027 | Dec 2 | [Apply ↗](https://coawp.com/go/eda012a9-d69a-4ca0-aa67-32dfcc621ab9?from=github-us-science-health) |
-| **Substrate Bio** | Science, AI and Engineering – Partnerships, Intern | San Francisco, CA | — | Dec 2 | [Apply ↗](https://coawp.com/go/3b56415e-a819-4c8c-ab51-eb0f0f32355f?from=github-us-science-health) |
 | **Emerson Collective** | Social Science Researcher – XQ Institute, Intern | Oakland, CA | Summer 2027 | Dec 2 | [Apply ↗](https://coawp.com/go/a3cecf5d-9f24-42a5-9793-ae8d46ee563a?from=github-us-science-health) |
 | **Carlisle Companies** | R&D Analytical, Intern | Carlisle, PA | — | Dec 2 | [Apply ↗](https://coawp.com/go/576f3e15-79bc-4015-870e-81e2315a8dea?from=github-us-science-health) |
 | **Olsson** | Environmental Sciences, Intern | Denver, CO | Summer 2027 | Dec 2 | [Apply ↗](https://coawp.com/go/c24f2e80-86b7-4ca2-85c2-a75a4647386d?from=github-us-science-health) |
