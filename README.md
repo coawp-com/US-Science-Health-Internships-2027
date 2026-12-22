@@ -2,7 +2,7 @@
 
 # US Science & Health Internships 2027
 
-**576 open internships, co-ops and student jobs** in lab and field science, research and healthcare across the US. Read straight from employers' own job boards and updated every 2 hours.
+**577 open internships, co-ops and student jobs** in lab and field science, research and healthcare across the US. Read straight from employers' own job boards and updated every 2 hours.
 
 Top cities: Livermore, Ridgefield, North Chicago, South San Francisco and Boston. Terms: Spring and Summer 2027, mostly 3, 4, 6 or 12 months long.
 
@@ -13,14 +13,14 @@ If this list helps, star it so you can find it again and other students can find
 
 | Category | Open roles | New this week |
 |:--|--:|--:|
-| [Science & Research](#science--research) | 384 | 35 |
+| [Science & Research](#science--research) | 385 | 36 |
 | [Healthcare](#healthcare) | 192 | 47 |
 
 Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2027), [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [business](https://github.com/coawp-com/US-Business-Internships-2027) and [finance](https://github.com/coawp-com/US-Finance-Internships-2027), or [science & health in Canada](https://github.com/coawp-com/Canadian-Science-Health-Internships-2027).
 
 ## Science & Research
 
-<sub>384 open roles</sub>
+<sub>385 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -43,6 +43,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Nokia** | Mobile Network System, Intern | United States | Summer 2027 | Dec 18 | [Apply ↗](https://coawp.com/go/1afe8c8c-78bf-459b-8f67-d7bcf2a69622?from=github-us-science-health) |
 | **WSP** | Restoration Ecology, Intern | San Diego, CA | Spring 2027 | Dec 18 | [Apply ↗](https://coawp.com/go/60ee8cd9-2ab7-4254-ac01-4b73c30ef9c7?from=github-us-science-health) |
 | **Amgen** | Global Development Biosimilars Grad, Intern | Thousand Oaks, CA<br><sub>Hybrid</sub> | Summer 2027 | Dec 17 | [Apply ↗](https://coawp.com/go/b552c8fd-a4b3-4c8d-b1d3-b8c84a8bc208?from=github-us-science-health) |
+| **AstraZeneca** | Analytical Bioinformatic, Intern | Gaithersburg, MD | Summer 2027<br><sub>3 months</sub> | Dec 17 | [Apply ↗](https://coawp.com/go/aa1cd946-077c-4c35-bf67-1b85a82b7daf?from=github-us-science-health) |
 | **Charles River Laboratories** | Immunology, Intern | Ashland, OH | Summer 2027 | Dec 17 | [Apply ↗](https://coawp.com/go/1ccfeb77-bb2f-47f3-862a-f79559a017e7?from=github-us-science-health) |
 | **IJM** | Monitoring, Evaluation, Research & Learning, Intern | Washington, DC | Summer 2027 | Dec 17 | [Apply ↗](https://coawp.com/go/53329096-c322-4fc8-a9b9-3a341fb779fa?from=github-us-science-health) |
 | **Syensqo** | R&I, Intern | Bristol, PA | — | Dec 17 | [Apply ↗](https://coawp.com/go/45ea9671-dd57-4437-b14c-dc2ea17d2447?from=github-us-science-health) |
@@ -187,7 +188,6 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Baxter** | Pharma R&D, Intern | Round Lake, IL | — | Dec 7 | [Apply ↗](https://coawp.com/go/d713be4b-b2da-4921-a54e-d4c616cba1df?from=github-us-science-health) |
 | **International Flavors & Fragrances** | Bioscience, Intern | Palo Alto, CA | — | Dec 7 | [Apply ↗](https://coawp.com/go/f45329bc-1281-4f1e-b186-4c57e63e1312?from=github-us-science-health) |
 | **JBT Marel** | Applications Engineering, Intern | Sandusky, OH | — | Dec 7 | [Apply ↗](https://coawp.com/go/28ca17ce-0227-43c1-a00b-67ac1e8820ed?from=github-us-science-health) |
-| **Nutrien** | Retail Field, Intern | Tangent, OR | — | Dec 7 | [Apply ↗](https://coawp.com/go/ae60445d-8f53-4bac-9a67-d71c064160e5?from=github-us-science-health) |
 | **Takeda** | Downstream Process Development – Chromatography, Intern | Lexington, MA | Summer 2027<br><sub>3 months</sub> | Dec 7 | [Apply ↗](https://coawp.com/go/6e1e075a-9871-4171-acaf-88e9eede92df?from=github-us-science-health) |
 | ↳ | Physiologically Based Pharmacokinetic Modeling, Intern | Boston, MA | Summer 2027 | Dec 7 | [Apply ↗](https://coawp.com/go/b2aa31a8-3854-4264-b6c5-a30543e5f036?from=github-us-science-health) |
 | **AbbVie** | Safety Pharmacology Neurobehavioral, Intern | North Chicago, IL<br><sub>Hybrid</sub> | Summer 2027 | Dec 7 | [Apply ↗](https://coawp.com/go/1e54cb26-afd3-438e-b6cf-c0bae24eb003?from=github-us-science-health) |
@@ -229,6 +229,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Carlisle Companies** | R&D Analytical, Intern | Carlisle, PA | — | Dec 2 | [Apply ↗](https://coawp.com/go/576f3e15-79bc-4015-870e-81e2315a8dea?from=github-us-science-health) |
 | **Olsson** | Environmental Sciences, Intern | Denver, CO | Summer 2027 | Dec 2 | [Apply ↗](https://coawp.com/go/c24f2e80-86b7-4ca2-85c2-a75a4647386d?from=github-us-science-health) |
 | **Sygaldry Technologies** | Quantum Hardware Program, Intern | Ann Arbor, MI | Summer 2027 | Dec 2 | [Apply ↗](https://coawp.com/go/c987d825-dc15-4e7f-bb47-b49a2c3c25d8?from=github-us-science-health) |
+| **AstraZeneca** | Trace Analysis, Intern | Durham, NC | Summer 2027 | Dec 1 | [Apply ↗](https://coawp.com/go/808c6088-6e1a-4568-b919-ed8f42255c52?from=github-us-science-health) |
 | **Boehringer Ingelheim Canada** | Molecular Parasitology, Intern | Athens, GA | Summer 2027 | Dec 1 | [Apply ↗](https://coawp.com/go/e99610dc-88e4-47c5-934d-b1d7c823eae8?from=github-us-science-health) |
 | **GE Aerospace** | Research – Electric Machines and Systems, Intern | Niskayuna, NY | Summer 2027 | Dec 1 | [Apply ↗](https://coawp.com/go/463f4ef2-c9ce-4233-874e-3c70511b2db8?from=github-us-science-health) |
 | **Nutrien** | Retail Field, Intern | Hannibal, MO | — | Dec 1 | [Apply ↗](https://coawp.com/go/cd3dd6d1-1e79-456b-b5b1-71b3319e428c?from=github-us-science-health) |
