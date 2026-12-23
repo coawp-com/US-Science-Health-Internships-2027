@@ -2,7 +2,7 @@
 
 # US Science & Health Internships 2027
 
-Summer, Fall and Spring 2027 science and health internships and co-ops in the US, in lab and field science, research and healthcare. **659 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 23, 2026.
+Summer, Fall and Spring 2027 science and health internships and co-ops in the US, in lab and field science, research and healthcare. **658 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 23, 2026.
 
 Top cities: Livermore, North Chicago, Ridgefield, Boston and South San Francisco. Terms: Spring and Summer 2027, mostly 3, 4, 6 or 12 months long.
 
@@ -26,7 +26,7 @@ New roles are added every day. Star this list to find it again, and so other stu
 | Category | Open roles | New this week |
 |:--|--:|--:|
 | [Science & Research](#science--research) | 450 | 37 |
-| [Healthcare](#healthcare) | 209 | 40 |
+| [Healthcare](#healthcare) | 208 | 40 |
 
 Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2027), [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [business](https://github.com/coawp-com/US-Business-Internships-2027) and [finance](https://github.com/coawp-com/US-Finance-Internships-2027), or [science & health in Canada](https://github.com/coawp-com/Canadian-Science-Health-Internships-2027).
 
@@ -460,7 +460,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Healthcare
 
-<sub>209 open roles</sub>
+<sub>208 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -512,8 +512,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Southcoast Health** | Medical Assistant, Co-op | Fairhaven, MA | — | Dec 16 | [Apply ↗](https://coawp.com/go/197a05b1-8f8a-4936-938e-7c1a4bfc2fca?from=github-us-science-health) |
 | **Saint Luke's** | Nursing – Pulmonary, Intern | Kansas City, MO | — | Dec 15 | [Apply ↗](https://coawp.com/go/ce3ea637-80ea-4c3a-ae1d-1c6c22b876f0?from=github-us-science-health) |
 | **Northwell Health** | Registered Nurse – Cath Lab, Student | New Hyde Park, NY | — | Dec 15 | [Apply ↗](https://coawp.com/go/03cb5ef5-71d8-4388-9457-78caacc08f0e?from=github-us-science-health) |
-| **Ascension** | Nurse – Cardiovascular, Intern | Wichita, KS | — | Dec 15 | [Apply ↗](https://coawp.com/go/0f4edc6e-fa1f-4f66-a745-250e703464f2?from=github-us-science-health) |
-| **Northwell Health** | Home Care Registered Nurse, Student | Westbury, NY | — | Dec 15 | [Apply ↗](https://coawp.com/go/758bf7e6-3bfc-4327-82c1-524f8a6caad1?from=github-us-science-health) |
+| ↳ | Home Care Registered Nurse, Student | Westbury, NY | — | Dec 15 | [Apply ↗](https://coawp.com/go/758bf7e6-3bfc-4327-82c1-524f8a6caad1?from=github-us-science-health) |
 | **Cummings Electrical** | UNAVAILABLE | South Salt Lake, UT | — | Dec 15 | [Apply ↗](https://coawp.com/go/65fa9a7a-13cd-468f-bced-46b7c59d0332?from=github-us-science-health) |
 | ↳ | UNAVAILABLE | Salt Lake City, UT | — | Dec 15 | [Apply ↗](https://coawp.com/go/ce068254-1955-4c78-b835-773cc674c45f?from=github-us-science-health) |
 | **Dartmouth Health** | Undergraduate Programs, Intern | United States | Summer 2027 | Dec 15 | [Apply ↗](https://coawp.com/go/f9968ada-7e93-403d-8e4b-87d660130882?from=github-us-science-health) |
