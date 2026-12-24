@@ -2,7 +2,7 @@
 
 # US Science & Health Internships 2027
 
-Summer, Fall and Spring 2027 science and health internships and co-ops in the US, in lab and field science, research and healthcare. **653 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 23, 2026.
+Summer, Fall and Spring 2027 science and health internships and co-ops in the US, in lab and field science, research and healthcare. **652 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 23, 2026.
 
 Top cities: Livermore, North Chicago, Ridgefield, Boston and South San Francisco. Terms: Spring and Summer 2027, mostly 3, 4, 6 or 12 months long.
 
@@ -26,7 +26,7 @@ New roles are added every day. Star this list to find it again, and so other stu
 | Category | Open roles | New this week |
 |:--|--:|--:|
 | [Science & Research](#science--research) | 448 | 38 |
-| [Healthcare](#healthcare) | 205 | 40 |
+| [Healthcare](#healthcare) | 204 | 40 |
 
 Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2027), [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [business](https://github.com/coawp-com/US-Business-Internships-2027) and [finance](https://github.com/coawp-com/US-Finance-Internships-2027), or [science & health in Canada](https://github.com/coawp-com/Canadian-Science-Health-Internships-2027).
 
@@ -459,7 +459,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Healthcare
 
-<sub>205 open roles</sub>
+<sub>204 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -608,8 +608,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Covenant Health of East Tennessee** | Student Nurse Associate | Knoxville, TN | — | Nov 19 | [Apply ↗](https://coawp.com/go/2dcf434a-c5c0-4a7e-adc0-0527a4c0fa79?from=github-us-science-health) |
 | **Prime Healthcare** | RN Extern – Telemetry, Intern | Kansas City, MO | — | Nov 19 | [Apply ↗](https://coawp.com/go/06908e6b-07d7-4041-9317-d0897e09bbb6?from=github-us-science-health) |
 | **VHC Health** | Radiographer (Non-Certified) (Per-Diem), Student | Arlington, VA | — | Nov 19 | [Apply ↗](https://coawp.com/go/6396e1bb-ba37-411f-b857-0c684c9586d8?from=github-us-science-health) |
-| **Ascension** | Imaging, Intern | Appleton, WI | — | Nov 18 | [Apply ↗](https://coawp.com/go/1ad98820-30c3-43f1-91fd-1327a5e2c156?from=github-us-science-health) |
-| ↳ | CT Imaging, Intern | Appleton, WI | — | Nov 18 | [Apply ↗](https://coawp.com/go/fece88a5-8546-408b-bf4d-573ef1ddbc23?from=github-us-science-health) |
+| **Ascension** | CT Imaging, Intern | Appleton, WI | — | Nov 18 | [Apply ↗](https://coawp.com/go/fece88a5-8546-408b-bf4d-573ef1ddbc23?from=github-us-science-health) |
 | **Walmart** | Pharmacy Pre-Grad, Intern | [Anna, TX](https://coawp.com/go/5fe0a83c-e7f4-4d88-b1f7-bd58015d6598?from=github-us-science-health)<br>[Bastrop, TX](https://coawp.com/go/f16be3a5-ac0c-4227-8bd5-29a68fa904a4?from=github-us-science-health)<br>[Caldwell, TX](https://coawp.com/go/fd1a9272-0fc4-4f1e-8fa7-986921ad58b4?from=github-us-science-health)<br>[United States](https://coawp.com/go/a2762fde-7257-46cf-ad2e-eface9dc8862?from=github-us-science-health)<br><sub>[+3 more postings](https://coawp.com/?near=5128581&radius=country&field=science_health&company=walmart&q=%22Pharmacy%20Pre-Grad%2C%20Intern%22&utm_source=github&utm_medium=readme&utm_campaign=us-science-health)</sub> | — | Nov 18 | [Apply ↗](https://coawp.com/go/5fe0a83c-e7f4-4d88-b1f7-bd58015d6598?from=github-us-science-health) |
 | **Community Health Systems** | Respiratory Tech, Student | Gadsden, AL | — | Nov 18 | [Apply ↗](https://coawp.com/go/4eaca5e5-e739-4dcd-b956-3fec327935e2?from=github-us-science-health) |
 | **Mayo Clinic** | Radiology Aide, Student | Rochester, MN | — | Nov 17 | [Apply ↗](https://coawp.com/go/72f286d7-5bc2-4c2c-b3ef-abe364970dbf?from=github-us-science-health) |
