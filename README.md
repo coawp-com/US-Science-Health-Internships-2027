@@ -2,7 +2,7 @@
 
 # US Science & Health Internships 2027
 
-Summer, Fall and Spring 2027 science and health internships and co-ops in the US, in lab and field science, research and healthcare. **647 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 24, 2026.
+Summer, Fall and Spring 2027 science and health internships and co-ops in the US, in lab and field science, research and healthcare. **646 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 24, 2026.
 
 Top cities: Livermore, North Chicago, Ridgefield, Boston and South San Francisco. Terms: Spring and Summer 2027, mostly 3, 4, 6 or 12 months long.
 
@@ -25,14 +25,14 @@ New roles are added every day. Star this list to find it again, and so other stu
 
 | Category | Open roles | New this week |
 |:--|--:|--:|
-| [Science & Research](#science--research) | 446 | 28 |
+| [Science & Research](#science--research) | 445 | 28 |
 | [Healthcare](#healthcare) | 201 | 27 |
 
 Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2027), [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [business](https://github.com/coawp-com/US-Business-Internships-2027) and [finance](https://github.com/coawp-com/US-Finance-Internships-2027), or [science & health in Canada](https://github.com/coawp-com/Canadian-Science-Health-Internships-2027).
 
 ## Science & Research
 
-<sub>446 open roles</sub>
+<sub>445 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -421,7 +421,6 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | ↳ | Quantum Error Correction Research, Intern | Boston, MA | — | Sep 27 | [Apply ↗](https://coawp.com/go/3c53e7fc-2da2-4c4a-8b29-38d73a0b3533?from=github-us-science-health) |
 | **Mars** | Petcare Quality and Food Safety, Intern | Arkansas | Summer 2027 | Sep 24 | [Apply ↗](https://coawp.com/go/772dcfac-2a1a-4050-a475-13f6dff6bb62?from=github-us-science-health) |
 | **Watts Water Technologies** | Research & Development, Intern | Fort Myers, FL | Summer 2027 | Sep 24 | [Apply ↗](https://coawp.com/go/3146ab6f-ab6b-471c-8b12-19f5e260afcb?from=github-us-science-health) |
-| **Cummins** | Materials Science, Intern | Columbus, IN<br><sub>Hybrid</sub> | — | Sep 24 | [Apply ↗](https://coawp.com/go/32dddeac-eb29-4531-983f-3a49517bcb6a?from=github-us-science-health) |
 | **Colgate-Palmolive** | Analytical Sciences, Intern | Topeka, KS | Summer 2027 | Sep 22 | [Apply ↗](https://coawp.com/go/0940b17a-3f50-4c59-8453-5edea96d1c43?from=github-us-science-health) |
 | **Nutrien** | Retail Field – Agronomy, Intern | Moultrie, GA | — | Sep 22 | [Apply ↗](https://coawp.com/go/33cd54c0-c3a9-4798-90b3-7311358bb791?from=github-us-science-health) |
 | **Clean Harbors** | Chemist, Intern | Sumter, SC | Summer 2027 | Sep 21 | [Apply ↗](https://coawp.com/go/9d48135f-e6ee-47f0-a2f3-904eaa8c97f3?from=github-us-science-health) |
