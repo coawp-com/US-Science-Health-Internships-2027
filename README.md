@@ -2,7 +2,7 @@
 
 # US Science & Health Internships 2027
 
-Summer, Fall and Spring 2027 science and health internships and co-ops in the US, in lab and field science, research and healthcare. **645 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 25, 2026.
+Summer, Fall and Spring 2027 science and health internships and co-ops in the US, in lab and field science, research and healthcare. **642 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 25, 2026.
 
 Top cities: Livermore, North Chicago, Ridgefield, South San Francisco and Boston. Terms: Spring and Summer 2027, mostly 3, 4, 6 or 12 months long.
 
@@ -25,14 +25,14 @@ New roles are added every day. Star this list to find it again, and so other stu
 
 | Category | Open roles | New this week |
 |:--|--:|--:|
-| [Science & Research](#science--research) | 448 | 21 |
-| [Healthcare](#healthcare) | 197 | 14 |
+| [Science & Research](#science--research) | 447 | 21 |
+| [Healthcare](#healthcare) | 195 | 14 |
 
 Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2027), [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [business](https://github.com/coawp-com/US-Business-Internships-2027) and [finance](https://github.com/coawp-com/US-Finance-Internships-2027), or [science & health in Canada](https://github.com/coawp-com/Canadian-Science-Health-Internships-2027).
 
 ## Science & Research
 
-<sub>448 open roles</sub>
+<sub>447 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -393,7 +393,6 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Mayo Clinic** | Biomedical Ethics, Intern | Phoenix, AZ | Summer 2027 | Oct 12 | [Apply ↗](https://coawp.com/go/87de2d27-09e7-46be-80fb-3f1b48e03bf3?from=github-us-science-health) |
 | **General Motors** | Computational Materials Science – Continuum Scales, Intern | Warren, MI<br><sub>Hybrid</sub> | Summer 2027 | Oct 11 | [Apply ↗](https://coawp.com/go/33ce203c-d622-4da7-bcc1-d5742116d95c?from=github-us-science-health) |
 | ↳ | Research and Development – Driving Simulation, Intern | Warren, MI<br><sub>Hybrid</sub> | Summer 2027 | Oct 11 | [Apply ↗](https://coawp.com/go/15f2515e-ab72-4f13-bbb0-46fdda4e5c3f?from=github-us-science-health) |
-| **Omya** | R&D, Co-op | United States | Spring 2027 | Oct 11 | [Apply ↗](https://coawp.com/go/7531fecb-9117-4bdc-82a0-9a67f689d230?from=github-us-science-health) |
 | **Richardson International** | QA Lab, Intern | Carrington, ND | — | Oct 11 | [Apply ↗](https://coawp.com/go/e814f0ed-4d94-40ee-9041-2ef8ce39a7ab?from=github-us-science-health) |
 | **Boehringer Ingelheim** | Crystallization, Material and Analytical Sciences, Intern | Ridgefield, CT | — | Oct 8 | [Apply ↗](https://coawp.com/go/1d45ef5a-d11f-4404-81ea-e230c65c388c?from=github-us-science-health) |
 | **Kenvue** | R&D, Intern | Summit, NJ<br><sub>Hybrid</sub> | Summer 2027 | Oct 6 | [Apply ↗](https://coawp.com/go/10ea1679-8f38-4817-8839-e69ef3b52b6b?from=github-us-science-health) |
@@ -459,7 +458,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Healthcare
 
-<sub>197 open roles</sub>
+<sub>195 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -611,8 +610,6 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Prime Healthcare** | Respiratory Care, Intern | Lewiston, ME | — | Nov 16 | [Apply ↗](https://coawp.com/go/662ba753-0c5e-440f-9d86-9cba7382e460?from=github-us-science-health) |
 | **Trillium Family Services** | Graduate Clinical, Intern | Portland, OR<br>Corvallis, OR | Spring, Summer 2027 | Nov 11 | [Apply ↗](https://coawp.com/go/781a2c06-d731-4634-9d08-0b3b64de35f7?from=github-us-science-health) |
 | **Bellefaire JCB** | Crisis Care Navigation Therapy, Intern | Cleveland, OH | Spring, Summer 2027 | Nov 8 | [Apply ↗](https://coawp.com/go/249ff160-81cf-4240-ba03-9902c6f989ad?from=github-us-science-health) |
-| **NewYork-Presbyterian** | Flynn Fellowship – Adult Oncology Nursing, Intern | United States | Summer 2027 | Nov 8 | [Apply ↗](https://coawp.com/go/a7df43fe-13e8-4da0-97fe-bbe90864ad61?from=github-us-science-health) |
-| ↳ | Flynn Fellowship – Pediatric Oncology Nursing, Intern | Morgan, UT | Summer 2027 | Nov 8 | [Apply ↗](https://coawp.com/go/cd099fca-4875-4932-a473-1929da8d6f4a?from=github-us-science-health) |
 | **Molina Healthcare** | Healthcare Growth & Community Engagement, Intern | Nebraska | Summer 2027 | Nov 4 | [Apply ↗](https://coawp.com/go/edc7de71-2e57-4914-99ea-35794998282d?from=github-us-science-health) |
 | **Mayo Clinic** | Student Nurse, Intern | [Mankato, MN](https://coawp.com/go/0e580fde-2ea4-4654-a5b4-7754bae15397?from=github-us-science-health)<br>[Cannon Falls, MN](https://coawp.com/go/604aa1d8-909d-4de5-9ef6-75d9a3b89b19?from=github-us-science-health)<br>[Eau Claire, WI](https://coawp.com/go/f3f7c6e4-d674-403a-bfa2-da37bb178537?from=github-us-science-health)<br>[La Crosse, WI](https://coawp.com/go/fcee0f5e-15fc-489e-89c9-caa220a3cce1?from=github-us-science-health) | Summer 2027 | Nov 2 | [Apply ↗](https://coawp.com/go/0e580fde-2ea4-4654-a5b4-7754bae15397?from=github-us-science-health) |
 | **UW Health** | Professional Student Nurse, Intern | Rockford, IL | Summer 2027 | Oct 31 | [Apply ↗](https://coawp.com/go/f83dfac8-d81c-4dd8-b84d-2b572d55a39c?from=github-us-science-health) |
