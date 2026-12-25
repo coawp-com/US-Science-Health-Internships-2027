@@ -2,13 +2,13 @@
 
 # US Science & Health Internships 2027
 
-Summer, Fall and Spring 2027 science and health internships and co-ops in the US, in lab and field science, research and healthcare. **646 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 24, 2026.
+Summer, Fall and Spring 2027 science and health internships and co-ops in the US, in lab and field science, research and healthcare. **645 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 24, 2026.
 
 Top cities: Livermore, North Chicago, Ridgefield, South San Francisco and Boston. Terms: Spring and Summer 2027, mostly 3, 4, 6 or 12 months long.
 
 ## New this week
 
-<sub>The newest 6 of 56 added in the past 7 days</sub>
+<sub>The newest 6 of 55 added in the past 7 days</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -26,7 +26,7 @@ New roles are added every day. Star this list to find it again, and so other stu
 | Category | Open roles | New this week |
 |:--|--:|--:|
 | [Science & Research](#science--research) | 448 | 29 |
-| [Healthcare](#healthcare) | 198 | 27 |
+| [Healthcare](#healthcare) | 197 | 26 |
 
 Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2027), [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [business](https://github.com/coawp-com/US-Business-Internships-2027) and [finance](https://github.com/coawp-com/US-Finance-Internships-2027), or [science & health in Canada](https://github.com/coawp-com/Canadian-Science-Health-Internships-2027).
 
@@ -459,7 +459,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Healthcare
 
-<sub>198 open roles</sub>
+<sub>197 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -472,7 +472,6 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Atlantic Health System** | Visiting Nurse Services – Finance, Intern | Morristown, NJ | Summer 2027 | Dec 21 | [Apply ↗](https://coawp.com/go/b6e39a50-4d11-4e24-82f3-dd001643a327?from=github-us-science-health) |
 | **Providence** | Student, Intern | Portland, OR | — | Dec 21 | [Apply ↗](https://coawp.com/go/70311c2d-5a6d-4e5d-9446-924d2167e3ad?from=github-us-science-health) |
 | **EHC** | Nurse Extern | [Town and Country, MO](https://coawp.com/go/3907e420-8c43-4b43-85a6-93b4fd774527?from=github-us-science-health)<br>[Fayetteville, AR](https://coawp.com/go/f318366d-5faf-426f-a6f9-db8f32b1a562?from=github-us-science-health)<br>[Johnston, RI](https://coawp.com/go/43c891f4-e094-47c5-88fa-c29d4bf99aff?from=github-us-science-health) | — | Dec 21 | [Apply ↗](https://coawp.com/go/3907e420-8c43-4b43-85a6-93b4fd774527?from=github-us-science-health) |
-| **Northwell Health** | Registered Nurse – Ambulatory OB/​GYN, Student | Copiague, NY | — | Dec 21 | [Apply ↗](https://coawp.com/go/eb0a305f-afe8-42d4-860c-5b9657a6b6fb?from=github-us-science-health) |
 | **The Wonderful Company** | Family Wellness, Intern<br><sub>Requires Spanish</sub> | Lost Hills, CA | Summer 2027 | Dec 21 | [Apply ↗](https://coawp.com/go/e6795e35-cf88-4a10-b93c-222faf9fee62?from=github-us-science-health) |
 | **Community Health Systems** | Student Nurse PRN – House Rotation, Intern | Fort Wayne, IN | — | Dec 21 | [Apply ↗](https://coawp.com/go/e05d687d-b34d-41b7-bb62-d1b44e7198b9?from=github-us-science-health) |
 | **Ascension** | Nurse – Medical ICU, Intern | Wichita, KS | — | Dec 21 | [Apply ↗](https://coawp.com/go/dc4c06dd-0d61-4be5-87b6-1883299b2d35?from=github-us-science-health) |
