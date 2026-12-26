@@ -2,13 +2,13 @@
 
 # US Science & Health Internships 2027
 
-Summer, Fall and Spring 2027 science and health internships and co-ops in the US, in lab and field science, research and healthcare. **742 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 26, 2026.
+Summer, Fall and Spring 2027 science and health internships and co-ops in the US, in lab and field science, research and healthcare. **743 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 26, 2026.
 
 Top cities: Livermore, Boston, North Chicago, Ridgefield and New York City. Terms: Spring and Summer 2027, mostly 3, 4, 6 or 12 months long.
 
 ## New this week
 
-<sub>The newest 5 of 68 added in the past 7 days</sub>
+<sub>The newest 5 of 69 added in the past 7 days</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -26,7 +26,7 @@ New roles are added every day. Star this list to find it again, and so other stu
 | Category | Open roles | New this week |
 |:--|--:|--:|
 | [Science & Research](#science--research) | 513 | 38 |
-| [Healthcare](#healthcare) | 229 | 30 |
+| [Healthcare](#healthcare) | 230 | 31 |
 
 Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2027), [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [business](https://github.com/coawp-com/US-Business-Internships-2027) and [finance](https://github.com/coawp-com/US-Finance-Internships-2027), or [science & health in Canada](https://github.com/coawp-com/Canadian-Science-Health-Internships-2027).
 
@@ -518,7 +518,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Healthcare
 
-<sub>229 open roles</sub>
+<sub>230 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -542,6 +542,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Intermountain Healthcare** | Hospital Inpatient Pharmacy, Intern | Saint Joseph, MO | — | Dec 21 | [Apply ↗](https://coawp.com/go/eae65fee-904a-40c0-a0b1-a61c2448d731?from=github-us-science-health) |
 | **International Rescue Committee (IRC)** | Refugee Health and Social Integration, Intern | Silver Spring, MD<br><sub>Hybrid</sub> | Spring 2027<br><sub>4 months</sub> | Dec 21 | [Apply ↗](https://coawp.com/go/52bb441d-9c6e-4cfd-8e16-e02dbf9ac4ef?from=github-us-science-health) |
 | **Nestlé** | Veterinarian, Intern | Saint Joseph, MO | 12 months | Dec 21 | [Apply ↗](https://coawp.com/go/1170750f-0a10-4d4e-a0d2-77e3e7cb0f5e?from=github-us-science-health) |
+| **Saint Luke's** | Nursing – Surgical Care, Intern | Kansas City, MO | — | Dec 21 | [Apply ↗](https://coawp.com/go/58eef494-bb98-4f99-8ca3-c39cabfd64f7?from=github-us-science-health) |
 | **Yai** | Music Therapy, Intern | New York City, NY | — | Dec 21 | [Apply ↗](https://coawp.com/go/d062fdc8-8405-414e-9b60-271a5d1fec56?from=github-us-science-health) |
 | **Atlantic Health System** | Visiting Nurse Services – Finance, Intern | Morristown, NJ | Summer 2027 | Dec 21 | [Apply ↗](https://coawp.com/go/b6e39a50-4d11-4e24-82f3-dd001643a327?from=github-us-science-health) |
 | **Providence** | Student, Intern | Portland, OR | — | Dec 21 | [Apply ↗](https://coawp.com/go/70311c2d-5a6d-4e5d-9446-924d2167e3ad?from=github-us-science-health) |
