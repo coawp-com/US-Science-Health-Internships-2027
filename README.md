@@ -2,7 +2,7 @@
 
 # US Science & Health Internships 2027
 
-Summer, Fall and Spring 2027 science and health internships and co-ops in the US, in lab and field science, research and healthcare. **742 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 26, 2026.
+Summer, Fall and Spring 2027 science and health internships and co-ops in the US, in lab and field science, research and healthcare. **741 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 26, 2026.
 
 Top cities: Livermore, Boston, North Chicago, Ridgefield and South San Francisco. Terms: Spring and Summer 2027, mostly 3, 4, 6 or 12 months long.
 
@@ -25,14 +25,14 @@ New roles are added every day. Star this list to find it again, and so other stu
 
 | Category | Open roles | New this week |
 |:--|--:|--:|
-| [Science & Research](#science--research) | 513 | 37 |
+| [Science & Research](#science--research) | 512 | 37 |
 | [Healthcare](#healthcare) | 229 | 29 |
 
 Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2027), [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [business](https://github.com/coawp-com/US-Business-Internships-2027) and [finance](https://github.com/coawp-com/US-Finance-Internships-2027), or [science & health in Canada](https://github.com/coawp-com/Canadian-Science-Health-Internships-2027).
 
 ## Science & Research
 
-<sub>513 open roles</sub>
+<sub>512 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -392,7 +392,6 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Simplot** | Field Operations, Intern | Grand Forks, ND | — | Nov 5 | [Apply ↗](https://coawp.com/go/94817172-d4bb-4f73-bf72-d33f2e75b760?from=github-us-science-health) |
 | **The Federal Reserve System** | Economic Research, Intern | Kansas City, MO | Summer 2027 | Nov 4 | [Apply ↗](https://coawp.com/go/a1cbddc9-ceb9-403e-9142-57d35ea35773?from=github-us-science-health) |
 | ↳ | Economics PhD, Intern | Kansas City, MO | Summer 2027 | Nov 4 | [Apply ↗](https://coawp.com/go/14674ef7-4d52-4a16-a4ef-38a591192e84?from=github-us-science-health) |
-| **Vertex Pharmaceuticals** | Protein Sciences, Co-op | San Diego, CA | Spring 2027<br><sub>6 months</sub> | Nov 4 | [Apply ↗](https://coawp.com/go/3854809a-07fb-4d7f-9d81-060331b3bc3f?from=github-us-science-health) |
 | **Center for Strategic and International Studies** | Center for the Industrial Base, Intern | Washington, DC | Spring 2027 | Nov 4 | [Apply ↗](https://coawp.com/go/168336b4-880b-4f4f-b939-ae484e9a2a3b?from=github-us-science-health) |
 | **AbbVie** | Formulation Sciences, Intern | North Chicago, IL | Summer 2027 | Nov 4 | [Apply ↗](https://coawp.com/go/90b4eebb-d51c-49d3-be08-7bccedef168e?from=github-us-science-health) |
 | ↳ | Synthetic Chemistry (PhD), Intern | North Chicago, IL | Summer 2027 | Nov 4 | [Apply ↗](https://coawp.com/go/a58a8fdd-b8f8-40cb-a2a7-910096706c91?from=github-us-science-health) |
