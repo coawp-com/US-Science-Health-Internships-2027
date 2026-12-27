@@ -2,7 +2,7 @@
 
 # US Science & Health Internships 2027
 
-Summer, Fall and Spring 2027 science and health internships and co-ops in the US, in lab and field science, research and healthcare. **743 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 26, 2026.
+Summer, Fall and Spring 2027 science and health internships and co-ops in the US, in lab and field science, research and healthcare. **742 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 26, 2026.
 
 Top cities: Livermore, Boston, North Chicago, Ridgefield and New York City. Terms: Spring and Summer 2027, mostly 3, 4, 6 or 12 months long.
 
@@ -25,14 +25,14 @@ New roles are added every day. Star this list to find it again, and so other stu
 
 | Category | Open roles | New this week |
 |:--|--:|--:|
-| [Science & Research](#science--research) | 513 | 38 |
+| [Science & Research](#science--research) | 512 | 38 |
 | [Healthcare](#healthcare) | 230 | 31 |
 
 Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2027), [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [business](https://github.com/coawp-com/US-Business-Internships-2027) and [finance](https://github.com/coawp-com/US-Finance-Internships-2027), or [science & health in Canada](https://github.com/coawp-com/Canadian-Science-Health-Internships-2027).
 
 ## Science & Research
 
-<sub>513 open roles</sub>
+<sub>512 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -318,7 +318,6 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | ↳ | Natural Resources, Intern | Ketchikan, AK | Summer 2027 | Nov 23 | [Apply ↗](https://coawp.com/go/c3bb1e15-3b73-45e9-87ec-79faa80aeb24?from=github-us-science-health) |
 | **Woocheen** | Natural Resources, Intern | [Alaska](https://coawp.com/go/42d13694-5145-4adb-845e-bccaceb70b3b?from=github-us-science-health)<br>[Ketchikan, AK](https://coawp.com/go/6cddb3d1-987d-4289-a41f-7bc68c98905e?from=github-us-science-health) | Summer 2027 | Nov 23 | [Apply ↗](https://coawp.com/go/42d13694-5145-4adb-845e-bccaceb70b3b?from=github-us-science-health) |
 | **Amgen** | siRNA Stability and Data Science, Intern | Thousand Oaks, CA | Summer 2027 | Nov 22 | [Apply ↗](https://coawp.com/go/002f43e1-4d11-4958-8ed8-2f8c019b84b4?from=github-us-science-health) |
-| **National Laboratory of the Rockies** | Commercial Vehicle Logistics and Data Science, Intern | Golden, CO | — | Nov 22 | [Apply ↗](https://coawp.com/go/18e823c8-cbc0-4e53-9e1a-b2f1b7addf3c?from=github-us-science-health) |
 | **Cell Signaling Technology** | Lab, Intern | Danvers, MA | Summer 2027<br><sub>3 months</sub> | Nov 22 | [Apply ↗](https://coawp.com/go/a412486d-c561-4cd6-b0bb-3ca0f89668b7?from=github-us-science-health) |
 | **JPMorgan Chase** | Applied Research Associate, Summer Associate | New York City, NY | Summer 2027 | Nov 20 | [Apply ↗](https://coawp.com/go/69612dea-f93d-42d4-a0e0-1ecf1ebc0e48?from=github-us-science-health) |
 | **Lawrence Livermore National Laboratory (LLNL)** | Graduate – Nuclear and Chemical Sciences Division, Intern | Livermore, CA | Summer 2027 | Nov 19 | [Apply ↗](https://coawp.com/go/81283a81-da40-4417-bf7b-5784a02b9c4f?from=github-us-science-health) |
