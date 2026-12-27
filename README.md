@@ -2,7 +2,7 @@
 
 # US Science & Health Internships 2027
 
-Summer, Fall and Spring 2027 science and health internships and co-ops in the US, in lab and field science, research and healthcare. **758 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 27, 2026.
+Summer, Fall and Spring 2027 science and health internships and co-ops in the US, in lab and field science, research and healthcare. **759 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 27, 2026.
 
 Top cities: Livermore, Boston, Allston, North Chicago and Ridgefield. Terms: Spring, Summer and Fall 2027, mostly 3, 4, 6 or 12 months long.
 
@@ -25,14 +25,14 @@ New roles are added every day. Star this list to find it again, and so other stu
 
 | Category | Open roles | New this week |
 |:--|--:|--:|
-| [Science & Research](#science--research) | 529 | 25 |
+| [Science & Research](#science--research) | 530 | 25 |
 | [Healthcare](#healthcare) | 229 | 27 |
 
 Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2027), [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [business](https://github.com/coawp-com/US-Business-Internships-2027) and [finance](https://github.com/coawp-com/US-Finance-Internships-2027), or [science & health in Canada](https://github.com/coawp-com/Canadian-Science-Health-Internships-2027).
 
 ## Science & Research
 
-<sub>529 open roles</sub>
+<sub>530 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -256,6 +256,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | ↳ | Neuroscience Assay Development – Microfluidics, Co-op | Allston, MA | — | Dec 6 | [Apply ↗](https://coawp.com/go/98c3ed39-9f14-4b90-9f14-be568f44cbfd?from=github-us-science-health) |
 | ↳ | Pancreatic Cancer Translational Multi-Omics, Intern | Allston, MA | — | Dec 6 | [Apply ↗](https://coawp.com/go/dcd2891c-e075-48dc-9234-0ea2c639b7b6?from=github-us-science-health) |
 | ↳ | Quantitative Biology – Target Discovery, Intern | San Diego, CA<br>Brisbane, CA | — | Dec 6 | [Apply ↗](https://coawp.com/go/347a95f5-5ecf-4102-ade8-729747fdf37e?from=github-us-science-health) |
+| ↳ | Translational Biomarker Informatics – Neuroscience, Intern | Princeton, NJ<br>Allston, MA | — | Dec 6 | [Apply ↗](https://coawp.com/go/37177260-b780-49ed-8780-0a56f95ff453?from=github-us-science-health) |
 | **Danaher (Cytiva, Precision NanoSystems)** | R&D Process Research, Co-op | Pensacola, FL | Spring 2027<br><sub>6 months</sub> | Dec 6 | [Apply ↗](https://coawp.com/go/f7885e9f-fc15-485e-994e-6dca097109b9?from=github-us-science-health) |
 | **Eli Lilly** | Quantum Computing Simulation – Advanced Intelligence, Intern | Indianapolis, IN | — | Dec 6 | [Apply ↗](https://coawp.com/go/84a4197c-c893-435a-84b3-fef0fa513b32?from=github-us-science-health) |
 | **InterDigital** | Ph.D. – 6G RAN Research, Intern | United States<br>Conshohocken, PA | Summer 2027 | Dec 6 | [Apply ↗](https://coawp.com/go/17315bf2-978b-48cb-9526-27654db65a4e?from=github-us-science-health) |
