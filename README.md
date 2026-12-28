@@ -2,13 +2,13 @@
 
 # US Science & Health Internships 2027
 
-Summer, Fall and Spring 2027 science and health internships and co-ops in the US, in lab and field science, research and healthcare. **720 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 28, 2026.
+Summer, Fall and Spring 2027 science and health internships and co-ops in the US, in lab and field science, research and healthcare. **723 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 28, 2026.
 
 Top cities: Livermore, Boston, Allston, North Chicago and Ridgefield. Terms: Spring, Summer and Fall 2027, mostly 3, 4, 6 or 12 months long.
 
 ## New this week
 
-<sub>The newest 5 of 33 added in the past 7 days</sub>
+<sub>The newest 5 of 36 added in the past 7 days</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -25,14 +25,14 @@ New roles are added every day. Star this list to find it again, and so other stu
 
 | Category | Open roles | New this week |
 |:--|--:|--:|
-| [Science & Research](#science--research) | 526 | 19 |
-| [Healthcare](#healthcare) | 194 | 14 |
+| [Science & Research](#science--research) | 527 | 20 |
+| [Healthcare](#healthcare) | 196 | 16 |
 
 Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2027), [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [business](https://github.com/coawp-com/US-Business-Internships-2027) and [finance](https://github.com/coawp-com/US-Finance-Internships-2027), or [science & health in Canada](https://github.com/coawp-com/Canadian-Science-Health-Internships-2027).
 
 ## Science & Research
 
-<sub>526 open roles</sub>
+<sub>527 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -44,6 +44,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Ramboll** | Environment & Health, Intern | [New York City, NY](https://coawp.com/go/bfa2f3ce-dd13-4664-b77a-2f0cef84d325?from=github-us-science-health)<br>[Westford, MA](https://coawp.com/go/b515c663-abc1-4fe8-874e-a1ed72d22d92?from=github-us-science-health)<br>[Princeton, NJ](https://coawp.com/go/33fdb22c-818e-4481-824e-c467d40c0686?from=github-us-science-health)<br>[Boston, MA](https://coawp.com/go/1d47452a-f7e9-446c-bd9b-1eea10a8e2ab?from=github-us-science-health)<br><sub>[+1 more posting](https://coawp.com/?near=5128581&radius=country&field=science_health&company=ramboll&q=%22Environment%20%26%20Health%2C%20Intern%22&utm_source=github&utm_medium=readme&utm_campaign=us-science-health)</sub> | — | Dec 23 | [Apply ↗](https://coawp.com/go/bfa2f3ce-dd13-4664-b77a-2f0cef84d325?from=github-us-science-health) |
 | ↳ | Environment & Health, Intern | Hartford, CT | Summer 2027 | Dec 23 | [Apply ↗](https://coawp.com/go/25e00087-dd5e-4aef-8cb7-252f6deb7212?from=github-us-science-health) |
 | **Tools for Humanity** | College Aide – Veterinary and Pest Control Services | New York City, NY | — | Dec 23 | [Apply ↗](https://coawp.com/go/b0cd668d-69a2-4f99-bb67-7e020150cf75?from=github-us-science-health) |
+| **Aero** | Space Domain Awareness Undergraduate, Intern | Colorado Springs, CO<br>El Segundo, CA | — | Dec 22 | [Apply ↗](https://coawp.com/go/20bab112-67c5-4c79-84e7-a25dba9ee466?from=github-us-science-health) |
 | **Regeneron Pharmaceuticals** | MD – Human Genetics & Translational Research, Intern | Tarrytown, NY<br>Cambridge, MA | Summer 2027 | Dec 22 | [Apply ↗](https://coawp.com/go/bdd0f6f8-603c-499f-a547-cc84e28242d2?from=github-us-science-health) |
 | **Takeda** | Manufacturing Sciences and Technology (MSAT), Intern | Thousand Oaks, CA | Summer 2027 | Dec 22 | [Apply ↗](https://coawp.com/go/b84b4701-d3b0-4ff5-b8d2-308301fb29a5?from=github-us-science-health) |
 | **Texas A&M AgriLife Research** | NIH GREAT Graduate Assistant | Prairie View, TX | — | Dec 22 | [Apply ↗](https://coawp.com/go/75001b84-fbd2-4d52-93b1-e0f337acfd4c?from=github-us-science-health) |
@@ -538,7 +539,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Healthcare
 
-<sub>194 open roles</sub>
+<sub>196 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -553,6 +554,8 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Community Health Systems** | Pharmacy, Intern | Knoxville, TN | — | Dec 23 | [Apply ↗](https://coawp.com/go/b694e291-0b24-4af6-9f43-7e36a09f723c?from=github-us-science-health) |
 | **Lifepoint Health** | Nurse Extern | Richlands, VA | — | Dec 23 | [Apply ↗](https://coawp.com/go/22ed73c7-8e54-4881-b16c-a5f25b21d2b8?from=github-us-science-health) |
 | **Community Health Systems** | Nurse, Intern | [Birmingham, AL](https://coawp.com/go/81aa92df-1ae3-46b6-a920-73a45013920c?from=github-us-science-health)<br>[Dothan, AL](https://coawp.com/go/e8bf554f-fcc7-412c-8412-535518704af6?from=github-us-science-health)<br>[Carlsbad, NM](https://coawp.com/go/8d1a85ca-74ab-4f9d-b6a5-89fcca5a7a4c?from=github-us-science-health)<br>[Gadsden, AL](https://coawp.com/go/716bb5a5-8711-4369-b6f9-9ac228a57c63?from=github-us-science-health)<br><sub>[+1 more posting](https://coawp.com/?near=5128581&radius=country&field=science_health&company=community-health-systems&q=%22Nurse%2C%20Intern%22&utm_source=github&utm_medium=readme&utm_campaign=us-science-health)</sub> | — | Dec 23 | [Apply ↗](https://coawp.com/go/81aa92df-1ae3-46b6-a920-73a45013920c?from=github-us-science-health) |
+| **CoxHealth** | Surgical Technologist Extern, Intern | Springfield, MO | — | Dec 22 | [Apply ↗](https://coawp.com/go/9aeb6676-df98-4ca8-bbfc-72c1e51a626d?from=github-us-science-health) |
+| ↳ | Surgical Technologist, Intern | [Springfield, MO](https://coawp.com/go/429085e2-958d-41df-9950-31bffb0787e7?from=github-us-science-health)<br><sub>[+1 more posting](https://coawp.com/?near=5128581&radius=country&field=science_health&company=coxhealth&q=%22Surgical%20Technologist%2C%20Intern%22&utm_source=github&utm_medium=readme&utm_campaign=us-science-health)</sub> | — | Dec 22 | [Apply ↗](https://coawp.com/go/429085e2-958d-41df-9950-31bffb0787e7?from=github-us-science-health) |
 | **Albertsons** | Pharmacy, Intern | Lafayette, LA | — | Dec 22 | [Apply ↗](https://coawp.com/go/76e0bb45-c72d-49de-a5a0-1a9235091a8f?from=github-us-science-health) |
 | **Northwell Health** | Registered Nurse – Ambulatory Cardiology, Student | Manhasset, NY | — | Dec 22 | [Apply ↗](https://coawp.com/go/93295975-976d-4e9f-954b-eebeb590fad6?from=github-us-science-health) |
 | ↳ | Registered Nurse Case Manager, Student | Sleepy Hollow, NY | — | Dec 22 | [Apply ↗](https://coawp.com/go/da57cd6d-20c8-40b1-8363-c7975e78b0d5?from=github-us-science-health) |
@@ -666,7 +669,6 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | ↳ | Violence Recovery Program, Intern | Boston, MA | Fall 2027 | Nov 30 | [Apply ↗](https://coawp.com/go/6309a254-c7ed-4b45-8cb8-8379ee4ab351?from=github-us-science-health) |
 | ↳ | Behavioral Health Specialist Team, Intern | Boston, MA | Fall 2027 | Nov 30 | [Apply ↗](https://coawp.com/go/d646fdf3-7629-4357-a903-1eb9aff64b1a?from=github-us-science-health) |
 | **Ascension** | Nurse, Intern | Jacksonville, FL | — | Nov 30 | [Apply ↗](https://coawp.com/go/1f5036dd-48be-4364-bb3e-36a9e165be9c?from=github-us-science-health) |
-| **CoxHealth** | Surgical Technologist, Intern | Springfield, MO | — | Nov 29 | [Apply ↗](https://coawp.com/go/bfb33531-7ae5-44d7-9e68-716a3c91c208?from=github-us-science-health) |
 | **Northwell Health** | Hospice Care Registered Nurse, Student | Westbury, NY | — | Nov 27 | [Apply ↗](https://coawp.com/go/34c4c217-8ece-4446-90d9-4b7a4ea74955?from=github-us-science-health) |
 | **Meijer** | Pharmacy, Intern | Lorain, OH | — | Nov 24 | [Apply ↗](https://coawp.com/go/6e8a318a-ad06-48cc-9bbc-5befa2bb36d3?from=github-us-science-health) |
 | **Amgen** | Undergrad – Global Patient Safety, Intern | United States<br><sub>Remote</sub> | Summer 2027 | Nov 23 | [Apply ↗](https://coawp.com/go/17f64870-f930-4058-9290-844f8353ad3a?from=github-us-science-health) |
