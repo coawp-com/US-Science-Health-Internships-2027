@@ -8,15 +8,15 @@ Top cities: Livermore, Boston, Allston, North Chicago and Ridgefield. Terms: Spr
 
 ## New this week
 
-<sub>The newest 5 of 52 added in the past 7 days</sub>
+<sub>The newest 5 of 53 added in the past 7 days</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
 | **Cargill** | Ingredient Chemistry, Intern | Plymouth, MN | Summer 2027 | Dec 25 | [Apply ↗](https://coawp.com/go/f5f286ae-6d1a-47cf-98e6-992ae4006feb?from=github-us-science-health) |
 | **Lifepoint Health** | Extern Surgical Technician, Intern | Missoula, MT | — | Dec 25 | [Apply ↗](https://coawp.com/go/8019073c-c8af-405e-80c5-abbb6cf447dd?from=github-us-science-health) |
+| **Bunge** | QFS, Intern | Channahon, IL | Summer 2027<br><sub>3 months</sub> | Dec 24 | [Apply ↗](https://coawp.com/go/2ddcd15e-d25d-4ae5-98ee-ad420ff6779a?from=github-us-science-health) |
 | **Ascension** | Nurse – Oncology, Intern | Wichita, KS | — | Dec 24 | [Apply ↗](https://coawp.com/go/e072bf35-c42b-44dd-8097-afd6bfbc8a89?from=github-us-science-health) |
 | **Cummins** | Materials Science, Intern | Columbus, IN<br><sub>Hybrid</sub> | Summer 2027 | Dec 24 | [Apply ↗](https://coawp.com/go/9c336c09-200d-4a1b-af4b-77b2af1b5fac?from=github-us-science-health) |
-| **Northwell Health** | Registered Nurse – PACU, Student | Staten Island, NY | — | Dec 23 | [Apply ↗](https://coawp.com/go/2dfd6ab2-f307-4420-a7b0-63255cfd90d1?from=github-us-science-health) |
 
 New roles are added every day. Star this list to find it again, and so other students can find it too. Part of **[US Internships 2027](https://github.com/coawp-com/US-Internships-2027)**, the list of every field.
 
@@ -25,7 +25,7 @@ New roles are added every day. Star this list to find it again, and so other stu
 
 | Category | Open roles | New this week |
 |:--|--:|--:|
-| [Science & Research](#science--research) | 523 | 25 |
+| [Science & Research](#science--research) | 523 | 26 |
 | [Healthcare](#healthcare) | 194 | 27 |
 
 Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2027), [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [business](https://github.com/coawp-com/US-Business-Internships-2027) and [finance](https://github.com/coawp-com/US-Finance-Internships-2027), or [science & health in Canada](https://github.com/coawp-com/Canadian-Science-Health-Internships-2027).
@@ -37,6 +37,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
 | **Cargill** | Ingredient Chemistry, Intern | Plymouth, MN | Summer 2027 | Dec 25 | [Apply ↗](https://coawp.com/go/f5f286ae-6d1a-47cf-98e6-992ae4006feb?from=github-us-science-health) |
+| **Bunge** | QFS, Intern | Channahon, IL | Summer 2027<br><sub>3 months</sub> | Dec 24 | [Apply ↗](https://coawp.com/go/2ddcd15e-d25d-4ae5-98ee-ad420ff6779a?from=github-us-science-health) |
 | **Cummins** | Materials Science, Intern | Columbus, IN<br><sub>Hybrid</sub> | Summer 2027 | Dec 24 | [Apply ↗](https://coawp.com/go/9c336c09-200d-4a1b-af4b-77b2af1b5fac?from=github-us-science-health) |
 | **BWXT** | Analytical Services, Intern | Erwin, TN | — | Dec 23 | [Apply ↗](https://coawp.com/go/8d95a563-a359-47dc-a758-02045c8d7024?from=github-us-science-health) |
 | **Sartorius** | Research – Downstream Processing, Intern | Marlborough, MA | — | Dec 23 | [Apply ↗](https://coawp.com/go/fe9942d1-360c-4a6e-9aea-f4148f16fbd5?from=github-us-science-health) |
@@ -309,7 +310,6 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Nissan Global** | Research, Intern | Santa Clara, CA | Summer 2027<br><sub>3 months</sub> | Nov 29 | [Apply ↗](https://coawp.com/go/55f0f8c2-3307-44dd-8894-09c1397032cb?from=github-us-science-health) |
 | **CN** | Environmental Assessment and Impact, Intern | Homewood, IL<br><sub>Remote</sub> | Summer 2027<br><sub>4 months</sub> | Nov 26 | [Apply ↗](https://coawp.com/go/667c8fd3-8b24-4173-8e80-d79c7e76a0fa?from=github-us-science-health) |
 | **Intuitive Surgical** | HEOR, Intern | Sunnyvale, CA | — | Nov 26 | [Apply ↗](https://coawp.com/go/3a4c8bee-08c6-4372-9321-9656773fc8aa?from=github-us-science-health) |
-| **Bunge** | QFS, Intern | Channahon, IL | Summer 2027<br><sub>3 months</sub> | Nov 25 | [Apply ↗](https://coawp.com/go/2ddcd15e-d25d-4ae5-98ee-ad420ff6779a?from=github-us-science-health) |
 | **Amgen** | Global Medical Affairs – Thoracic Oncology, Intern | United States<br><sub>Remote</sub> | Summer 2027 | Nov 24 | [Apply ↗](https://coawp.com/go/d8c3ee02-90a8-4511-8e70-0940ad1a8c25?from=github-us-science-health) |
 | **Bristol Myers Squibb** | Biochemistry, Co-op | Allston, MA | Fall 2027<br><sub>6 months</sub> | Nov 24 | [Apply ↗](https://coawp.com/go/fca3c02a-eed8-44dd-a39d-a3cf8da5342d?from=github-us-science-health) |
 | ↳ | Discovery Chemistry Undergraduate, Intern | Princeton, NJ | — | Nov 24 | [Apply ↗](https://coawp.com/go/990642d9-cd6b-44e2-ac7a-58eafab406d3?from=github-us-science-health) |
