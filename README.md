@@ -2,13 +2,13 @@
 
 # US Science & Health Internships 2027
 
-Summer, Fall and Spring 2027 science and health internships and co-ops in the US, in lab and field science, research and healthcare. **730 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 28, 2026.
+Summer, Fall and Spring 2027 science and health internships and co-ops in the US, in lab and field science, research and healthcare. **732 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 28, 2026.
 
 Top cities: Livermore, Boston, Allston, North Chicago and Ridgefield. Terms: Spring, Summer and Fall 2027, mostly 3, 4, 6 or 12 months long.
 
 ## New this week
 
-<sub>The newest 11 of 46 added in the past 7 days</sub>
+<sub>The newest 11 of 48 added in the past 7 days</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -25,14 +25,14 @@ New roles are added every day. Star this list to find it again, and so other stu
 
 | Category | Open roles | New this week |
 |:--|--:|--:|
-| [Science & Research](#science--research) | 528 | 23 |
+| [Science & Research](#science--research) | 530 | 25 |
 | [Healthcare](#healthcare) | 202 | 23 |
 
 Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2027), [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [business](https://github.com/coawp-com/US-Business-Internships-2027) and [finance](https://github.com/coawp-com/US-Finance-Internships-2027), or [science & health in Canada](https://github.com/coawp-com/Canadian-Science-Health-Internships-2027).
 
 ## Science & Research
 
-<sub>528 open roles</sub>
+<sub>530 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -40,10 +40,12 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Ramboll** | Environment & Health, Intern | [Hartford, CT](https://coawp.com/go/f2f656f1-607c-4c5e-9c6f-92216266a151?from=github-us-science-health)<br>[New York City, NY](https://coawp.com/go/bfa2f3ce-dd13-4664-b77a-2f0cef84d325?from=github-us-science-health)<br>[Westford, MA](https://coawp.com/go/b515c663-abc1-4fe8-874e-a1ed72d22d92?from=github-us-science-health)<br>[Princeton, NJ](https://coawp.com/go/33fdb22c-818e-4481-824e-c467d40c0686?from=github-us-science-health)<br><sub>[+2 more postings](https://coawp.com/?near=5128581&radius=country&field=science_health&company=ramboll&q=%22Environment%20%26%20Health%2C%20Intern%22&utm_source=github&utm_medium=readme&utm_campaign=us-science-health)</sub> | — | Dec 28 | [Apply ↗](https://coawp.com/go/f2f656f1-607c-4c5e-9c6f-92216266a151?from=github-us-science-health) |
 | **VAST** | Space Food Systems, Intern | Long Beach, CA | Summer 2027 | Dec 28 | [Apply ↗](https://coawp.com/go/06f57b41-96a0-4d49-b598-d366de91d59a?from=github-us-science-health) |
 | **Microsoft** | Research – AI Frameworks, Intern | Redmond, WA | 3 months | Dec 28 | [Apply ↗](https://coawp.com/go/b5056a4a-6ed5-4c2f-a2da-81f261fa63ee?from=github-us-science-health) |
+| **National Laboratory of the Rockies** | Post Undergraduate – Chemistry, Intern | Golden, CO | 12 months | Dec 27 | [Apply ↗](https://coawp.com/go/7b447aa2-2c5f-438b-b51e-b71ece51867e?from=github-us-science-health) |
 | **Cargill** | Ingredient Chemistry, Intern | Plymouth, MN | Summer 2027 | Dec 25 | [Apply ↗](https://coawp.com/go/f5f286ae-6d1a-47cf-98e6-992ae4006feb?from=github-us-science-health) |
 | **Bunge** | QFS, Intern | Channahon, IL | Summer 2027<br><sub>3 months</sub> | Dec 24 | [Apply ↗](https://coawp.com/go/2ddcd15e-d25d-4ae5-98ee-ad420ff6779a?from=github-us-science-health) |
 | **Cummins** | Materials Science, Intern | Columbus, IN<br><sub>Hybrid</sub> | Summer 2027 | Dec 24 | [Apply ↗](https://coawp.com/go/9c336c09-200d-4a1b-af4b-77b2af1b5fac?from=github-us-science-health) |
 | **BWXT** | Analytical Services, Intern | Erwin, TN | — | Dec 23 | [Apply ↗](https://coawp.com/go/8d95a563-a359-47dc-a758-02045c8d7024?from=github-us-science-health) |
+| **National Laboratory of the Rockies** | Post Undergraduate – Photocatalysis, Intern | Golden, CO | Summer 2027 | Dec 23 | [Apply ↗](https://coawp.com/go/6f295f9f-e7b4-4612-bdf9-ed6550a5e3de?from=github-us-science-health) |
 | **Sartorius** | Research – Downstream Processing, Intern | Marlborough, MA | — | Dec 23 | [Apply ↗](https://coawp.com/go/fe9942d1-360c-4a6e-9aea-f4148f16fbd5?from=github-us-science-health) |
 | **Tools for Humanity** | College Aide – Veterinary and Pest Control Services | New York City, NY | — | Dec 23 | [Apply ↗](https://coawp.com/go/b0cd668d-69a2-4f99-bb67-7e020150cf75?from=github-us-science-health) |
 | **Aero** | Space Domain Awareness Undergraduate, Intern | Colorado Springs, CO<br>El Segundo, CA | — | Dec 22 | [Apply ↗](https://coawp.com/go/20bab112-67c5-4c79-84e7-a25dba9ee466?from=github-us-science-health) |
