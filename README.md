@@ -2,7 +2,7 @@
 
 # US Science & Health Internships 2027
 
-Summer, Fall and Spring 2027 science and health internships and co-ops in the US, in lab and field science, research and healthcare. **757 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 29, 2026.
+Summer, Fall and Spring 2027 science and health internships and co-ops in the US, in lab and field science, research and healthcare. **756 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 29, 2026.
 
 Top cities: Livermore, Boston, Allston, North Chicago and Ridgefield. Terms: Spring, Summer and Fall 2027, mostly 3, 4, 6 or 12 months long.
 
@@ -25,14 +25,14 @@ New roles are added every day. Star this list to find it again, and so other stu
 
 | Category | Open roles | New this week |
 |:--|--:|--:|
-| [Science & Research](#science--research) | 533 | 17 |
+| [Science & Research](#science--research) | 532 | 17 |
 | [Healthcare](#healthcare) | 224 | 24 |
 
 Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2027), [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [business](https://github.com/coawp-com/US-Business-Internships-2027) and [finance](https://github.com/coawp-com/US-Finance-Internships-2027), or [science & health in Canada](https://github.com/coawp-com/Canadian-Science-Health-Internships-2027).
 
 ## Science & Research
 
-<sub>533 open roles</sub>
+<sub>532 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -59,7 +59,6 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **National Laboratory of the Rockies** | Quantum Computing Emulation for Optimization, Intern | Golden, CO<br>United States | — | Dec 21 | [Apply ↗](https://coawp.com/go/bd84261a-2619-434f-a668-21554dc1c94e?from=github-us-science-health) |
 | **Self-Help Credit Union** | Policy Research, Intern | California | Summer 2027 | Dec 21 | [Apply ↗](https://coawp.com/go/27c73122-2001-4769-b559-f75cb348eb8a?from=github-us-science-health) |
 | **Takeda** | Global Product Protection Forensic Laboratory, Intern | Lexington, MA | Summer 2027 | Dec 21 | [Apply ↗](https://coawp.com/go/d7cc024c-0b9f-4069-9366-f9172f3998ba?from=github-us-science-health) |
-| **Eurofins** | Biochemistry, Intern | Lancaster, PA | — | Dec 21 | [Apply ↗](https://coawp.com/go/d2da26f0-21b7-487a-a3bb-54c8c0b84e6a?from=github-us-science-health) |
 | **Warp Sciences** | Scientist – Chemistry, Intern | South San Francisco, CA | Summer 2027 | Dec 21 | [Apply ↗](https://coawp.com/go/c88c623b-e130-4399-a8b1-4a9731f40b3e?from=github-us-science-health) |
 | **Tapestry Energy** | PhD Resident – Power Systems Optimization & Control, Intern | Mountain View, CA | 6 months | Dec 21 | [Apply ↗](https://coawp.com/go/c74fc036-5d63-431e-a13f-681b8782258f?from=github-us-science-health) |
 | ↳ | PhD Resident – Power Systems Simulation, Intern | Mountain View, CA | 6 months | Dec 21 | [Apply ↗](https://coawp.com/go/af5b8257-9d9e-4d35-aa2d-bc0212976012?from=github-us-science-health) |
