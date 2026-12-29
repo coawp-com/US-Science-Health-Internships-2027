@@ -8,15 +8,15 @@ Top cities: Livermore, Boston, Allston, North Chicago and Ridgefield. Terms: Spr
 
 ## New this week
 
-<sub>The newest 11 of 35 added in the past 7 days</sub>
+<sub>The newest 6 of 36 added in the past 7 days</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Ascension** | Respiratory Therapy, Intern | Evansville, IN | — | Dec 29 | [Apply ↗](https://coawp.com/go/1448c06b-2600-433a-9469-b62a94614f2c?from=github-us-science-health) |
 | **Quest Diagnostics** | Clinical Laboratory, Intern | St. Louis, MO | — | Dec 28 | [Apply ↗](https://coawp.com/go/4ca7f151-0774-46cf-945e-3d55fa2c0ab7?from=github-us-science-health) |
 | **Lifepoint Health** | Nurse Extern (RN), Intern | [Beckley, WV](https://coawp.com/go/b994102a-115a-48c6-9e84-16cdb2ff04bb?from=github-us-science-health)<br>[Lawrenceburg, TN](https://coawp.com/go/d6d2fd46-ce46-48cb-8bc2-9c9acaf8d653?from=github-us-science-health) | — | Dec 28 | [Apply ↗](https://coawp.com/go/b994102a-115a-48c6-9e84-16cdb2ff04bb?from=github-us-science-health) |
 | **Quest Diagnostics** | College, Intern | Cincinnati, OH | — | Dec 28 | [Apply ↗](https://coawp.com/go/ec2fd936-3cbf-4c77-b623-78e56b51cfac?from=github-us-science-health) |
 | **WSP** | Geology, Intern | Morristown, NJ | Summer 2027 | Dec 28 | [Apply ↗](https://coawp.com/go/ef3e9bf4-e1cc-415a-9c96-406fc7a73e18?from=github-us-science-health) |
-| **Ramboll** | Environment & Health, Intern | [Hartford, CT](https://coawp.com/go/f2f656f1-607c-4c5e-9c6f-92216266a151?from=github-us-science-health)<br>[New York City, NY](https://coawp.com/go/bfa2f3ce-dd13-4664-b77a-2f0cef84d325?from=github-us-science-health)<br>[Westford, MA](https://coawp.com/go/b515c663-abc1-4fe8-874e-a1ed72d22d92?from=github-us-science-health)<br>[Princeton, NJ](https://coawp.com/go/33fdb22c-818e-4481-824e-c467d40c0686?from=github-us-science-health)<br><sub>[+2 more postings](https://coawp.com/?near=5128581&radius=country&field=science_health&company=ramboll&q=%22Environment%20%26%20Health%2C%20Intern%22&utm_source=github&utm_medium=readme&utm_campaign=us-science-health)</sub> | — | Dec 28 | [Apply ↗](https://coawp.com/go/f2f656f1-607c-4c5e-9c6f-92216266a151?from=github-us-science-health) |
 
 New roles are added every day. Star this list to find it again, and so other students can find it too. Part of **[US Internships 2027](https://github.com/coawp-com/US-Internships-2027)**, the list of every field.
 
@@ -26,7 +26,7 @@ New roles are added every day. Star this list to find it again, and so other stu
 | Category | Open roles | New this week |
 |:--|--:|--:|
 | [Science & Research](#science--research) | 533 | 17 |
-| [Healthcare](#healthcare) | 208 | 18 |
+| [Healthcare](#healthcare) | 208 | 19 |
 
 Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2027), [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [business](https://github.com/coawp-com/US-Business-Internships-2027) and [finance](https://github.com/coawp-com/US-Finance-Internships-2027), or [science & health in Canada](https://github.com/coawp-com/Canadian-Science-Health-Internships-2027).
 
@@ -548,6 +548,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Ascension** | Respiratory Therapy, Intern | [Evansville, IN](https://coawp.com/go/1448c06b-2600-433a-9469-b62a94614f2c?from=github-us-science-health)<br>[Milwaukee, WI](https://coawp.com/go/c2798981-499d-4175-83c8-5aaa851b7195?from=github-us-science-health) | — | Dec 29 | [Apply ↗](https://coawp.com/go/1448c06b-2600-433a-9469-b62a94614f2c?from=github-us-science-health) |
 | **Quest Diagnostics** | Clinical Laboratory, Intern | St. Louis, MO | — | Dec 28 | [Apply ↗](https://coawp.com/go/4ca7f151-0774-46cf-945e-3d55fa2c0ab7?from=github-us-science-health) |
 | **Lifepoint Health** | Nurse Extern (RN), Intern | [Beckley, WV](https://coawp.com/go/b994102a-115a-48c6-9e84-16cdb2ff04bb?from=github-us-science-health)<br>[Lawrenceburg, TN](https://coawp.com/go/d6d2fd46-ce46-48cb-8bc2-9c9acaf8d653?from=github-us-science-health) | — | Dec 28 | [Apply ↗](https://coawp.com/go/b994102a-115a-48c6-9e84-16cdb2ff04bb?from=github-us-science-health) |
 | **Quest Diagnostics** | College, Intern | Cincinnati, OH | — | Dec 28 | [Apply ↗](https://coawp.com/go/ec2fd936-3cbf-4c77-b623-78e56b51cfac?from=github-us-science-health) |
@@ -576,7 +577,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **International Rescue Committee (IRC)** | Refugee Health and Social Integration, Intern | Silver Spring, MD<br><sub>Hybrid</sub> | Spring 2027<br><sub>4 months</sub> | Dec 21 | [Apply ↗](https://coawp.com/go/52bb441d-9c6e-4cfd-8e16-e02dbf9ac4ef?from=github-us-science-health) |
 | **Nestlé** | Veterinarian, Intern | Saint Joseph, MO | 12 months | Dec 21 | [Apply ↗](https://coawp.com/go/1170750f-0a10-4d4e-a0d2-77e3e7cb0f5e?from=github-us-science-health) |
 | **Saint Luke's** | Nursing – Surgical Care, Intern | Kansas City, MO | — | Dec 21 | [Apply ↗](https://coawp.com/go/58eef494-bb98-4f99-8ca3-c39cabfd64f7?from=github-us-science-health) |
-| **Walmart** | Pharmacy Pre-Grad, Intern | [Hewitt, TX](https://coawp.com/go/7a750992-5299-4dfb-a078-279291e19684?from=github-us-science-health)<br>[United States](https://coawp.com/go/9bdbd8ef-c47d-426b-a29f-7bab9b463f5d?from=github-us-science-health)<br>[Mart, TX](https://coawp.com/go/6623e220-0436-49b3-b049-c7415be6776e?from=github-us-science-health)<br>[Marquette, MI](https://coawp.com/go/b8567a48-b762-4f5c-9851-19a63c3e1b17?from=github-us-science-health)<br><sub>[+5 more postings](https://coawp.com/?near=5128581&radius=country&field=science_health&company=walmart&q=%22Pharmacy%20Pre-Grad%2C%20Intern%22&utm_source=github&utm_medium=readme&utm_campaign=us-science-health)</sub> | — | Dec 21 | [Apply ↗](https://coawp.com/go/7a750992-5299-4dfb-a078-279291e19684?from=github-us-science-health) |
+| **Walmart** | Pharmacy Pre-Grad, Intern | [Hewitt, TX](https://coawp.com/go/7a750992-5299-4dfb-a078-279291e19684?from=github-us-science-health)<br>[Mart, TX](https://coawp.com/go/6623e220-0436-49b3-b049-c7415be6776e?from=github-us-science-health)<br>[United States](https://coawp.com/go/44ad53c3-2d86-4e96-8b8a-667465924b84?from=github-us-science-health)<br>[Anna, TX](https://coawp.com/go/5fe0a83c-e7f4-4d88-b1f7-bd58015d6598?from=github-us-science-health)<br><sub>[+4 more postings](https://coawp.com/?near=5128581&radius=country&field=science_health&company=walmart&q=%22Pharmacy%20Pre-Grad%2C%20Intern%22&utm_source=github&utm_medium=readme&utm_campaign=us-science-health)</sub> | — | Dec 21 | [Apply ↗](https://coawp.com/go/7a750992-5299-4dfb-a078-279291e19684?from=github-us-science-health) |
 | **Yai** | Music Therapy, Intern | New York City, NY | — | Dec 21 | [Apply ↗](https://coawp.com/go/d062fdc8-8405-414e-9b60-271a5d1fec56?from=github-us-science-health) |
 | **Atlantic Health System** | Visiting Nurse Services – Finance, Intern | Morristown, NJ | Summer 2027 | Dec 21 | [Apply ↗](https://coawp.com/go/b6e39a50-4d11-4e24-82f3-dd001643a327?from=github-us-science-health) |
 | **EHC** | Nurse Extern | [Town and Country, MO](https://coawp.com/go/3907e420-8c43-4b43-85a6-93b4fd774527?from=github-us-science-health)<br>[Fayetteville, AR](https://coawp.com/go/f318366d-5faf-426f-a6f9-db8f32b1a562?from=github-us-science-health)<br>[Johnston, RI](https://coawp.com/go/43c891f4-e094-47c5-88fa-c29d4bf99aff?from=github-us-science-health) | — | Dec 21 | [Apply ↗](https://coawp.com/go/3907e420-8c43-4b43-85a6-93b4fd774527?from=github-us-science-health) |
@@ -586,7 +587,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Fresenius Medical Care** | Dietician Clinical Placement, Student | Dallas, TX | — | Dec 20 | [Apply ↗](https://coawp.com/go/689a9c95-bc44-4f9e-8534-bbe67d80dbdf?from=github-us-science-health) |
 | **Intermountain Healthcare** | Hospital Pharmacy, Intern | United States | — | Dec 20 | [Apply ↗](https://coawp.com/go/778d4d29-2c9d-4609-868b-c2456149d946?from=github-us-science-health) |
 | **Saint Luke's** | Nursing, Intern | Overland Park, KS | — | Dec 20 | [Apply ↗](https://coawp.com/go/cdc036ff-619b-4384-b30d-74293b99d45a?from=github-us-science-health) |
-| **Walmart** | Pharmacy Pre-Grad, Intern | [Seguin, TX](https://coawp.com/go/7e5e8d24-1df8-4c4b-b52b-02f61ae45ce8?from=github-us-science-health)<br>[United States](https://coawp.com/go/65347c11-7358-42d6-93d3-a89a67c0a514?from=github-us-science-health)<br>[Marquette, MI](https://coawp.com/go/a5e6a071-1938-42a1-be6a-b6f949310385?from=github-us-science-health) | — | Dec 20 | [Apply ↗](https://coawp.com/go/7e5e8d24-1df8-4c4b-b52b-02f61ae45ce8?from=github-us-science-health) |
+| **Walmart** | Pharmacy Pre-Grad, Intern | [Seguin, TX](https://coawp.com/go/7e5e8d24-1df8-4c4b-b52b-02f61ae45ce8?from=github-us-science-health)<br>[United States](https://coawp.com/go/65347c11-7358-42d6-93d3-a89a67c0a514?from=github-us-science-health) | — | Dec 20 | [Apply ↗](https://coawp.com/go/7e5e8d24-1df8-4c4b-b52b-02f61ae45ce8?from=github-us-science-health) |
 | **Providence** | Nursing Assistant, Student | Valdez, AK | — | Dec 18 | [Apply ↗](https://coawp.com/go/c73c92af-f0be-4ca6-b436-3373d6d0f674?from=github-us-science-health) |
 | **Atlantic Health System** | Visiting Nurse Services (Medical Records), Intern | Morristown, NJ | Summer 2027<br><sub>3 months</sub> | Dec 18 | [Apply ↗](https://coawp.com/go/54964797-05d9-436b-b8ec-f2fd6c5ddc5f?from=github-us-science-health) |
 | **Providence** | Clinical, Intern | Richland, WA | — | Dec 18 | [Apply ↗](https://coawp.com/go/4ea62b04-b729-422d-ba7a-3db4df1fc7bd?from=github-us-science-health) |
@@ -637,7 +638,6 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **INTEGRIS Health** | Radiology Tech, Student | Miami, OK | — | Dec 10 | [Apply ↗](https://coawp.com/go/44a41f69-dfc5-47d2-b78c-c89bf4c37ae0?from=github-us-science-health) |
 | **Community Health Systems** | Nurse – Emergency Room Nights, Intern | Naples, FL | — | Dec 10 | [Apply ↗](https://coawp.com/go/8a6e98ae-426c-4d32-9c5d-ec9c58c27ffa?from=github-us-science-health) |
 | **Lifepoint Health** | Medical Lab Technician, Student | Ishpeming, MI | — | Dec 10 | [Apply ↗](https://coawp.com/go/15797479-e5b0-4343-a9f3-36c1f930e188?from=github-us-science-health) |
-| **Ascension** | Respiratory Therapy, Intern | [Milwaukee, WI](https://coawp.com/go/c2798981-499d-4175-83c8-5aaa851b7195?from=github-us-science-health)<br>[Evansville, IN](https://coawp.com/go/ebffd45e-ea62-4422-b04c-c03ae0344b36?from=github-us-science-health) | — | Dec 9 | [Apply ↗](https://coawp.com/go/c2798981-499d-4175-83c8-5aaa851b7195?from=github-us-science-health) |
 | **Community Health Systems** | Nurse – Float Pool, Intern | Gadsden, AL | — | Dec 9 | [Apply ↗](https://coawp.com/go/c040261f-354c-45dc-98fb-f63c12f451e0?from=github-us-science-health) |
 | **Henry Ford Health** | Clinical, Intern | Troy, MI<br><sub>Hybrid</sub> | — | Dec 9 | [Apply ↗](https://coawp.com/go/086baa10-de53-4bab-8153-1fcf8cef8d47?from=github-us-science-health) |
 | **Wayne County** | Student, Intern | Michigan | Summer 2027 | Dec 9 | [Apply ↗](https://coawp.com/go/6d462fb2-3c04-4ce5-b6d2-988f81d9e11a?from=github-us-science-health) |
@@ -689,6 +689,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **UW Health** | Nurse Extern | Madison, WI | Summer 2027 | Nov 19 | [Apply ↗](https://coawp.com/go/6ec211ff-412d-435b-a5fa-1541dc9c3ead?from=github-us-science-health) |
 | **Mayo Clinic** | Surgical Tech, Intern | [Eau Claire, WI](https://coawp.com/go/e94e12ac-1c26-41a3-9d4e-46d24528f17e?from=github-us-science-health)<br>[Mankato, MN](https://coawp.com/go/ada95152-d3d8-4f87-b621-2e3a0adaab68?from=github-us-science-health)<br>[Rochester, MN](https://coawp.com/go/543de399-9880-4b1f-a4d5-bbabb5b6df5b?from=github-us-science-health) | Summer 2027 | Nov 19 | [Apply ↗](https://coawp.com/go/e94e12ac-1c26-41a3-9d4e-46d24528f17e?from=github-us-science-health) |
 | **Ascension** | CT Imaging, Intern | Appleton, WI | — | Nov 18 | [Apply ↗](https://coawp.com/go/fece88a5-8546-408b-bf4d-573ef1ddbc23?from=github-us-science-health) |
+| **Walmart** | Pre-Grad, Intern | United States | — | Nov 18 | [Apply ↗](https://coawp.com/go/9ad3eefb-ade3-49e1-ac75-5726a2504794?from=github-us-science-health) |
 | **Community Health Systems** | Respiratory Tech, Student | Gadsden, AL | — | Nov 18 | [Apply ↗](https://coawp.com/go/4eaca5e5-e739-4dcd-b956-3fec327935e2?from=github-us-science-health) |
 | **Mayo Clinic** | Radiology Aide, Student | Rochester, MN | — | Nov 17 | [Apply ↗](https://coawp.com/go/72f286d7-5bc2-4c2c-b3ef-abe364970dbf?from=github-us-science-health) |
 | **Lifepoint Health** | Nurse Extern | Rutherfordton, NC | — | Nov 17 | [Apply ↗](https://coawp.com/go/4660bc12-e63d-4efc-85cc-0fec013de002?from=github-us-science-health) |
@@ -704,6 +705,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | ↳ | Student Nurse, Intern | [Mankato, MN](https://coawp.com/go/0e580fde-2ea4-4654-a5b4-7754bae15397?from=github-us-science-health)<br>[Cannon Falls, MN](https://coawp.com/go/604aa1d8-909d-4de5-9ef6-75d9a3b89b19?from=github-us-science-health)<br>[Austin, MN](https://coawp.com/go/6e230142-c8de-47e8-a261-6e390d6e41d1?from=github-us-science-health)<br>[Eau Claire, WI](https://coawp.com/go/f3f7c6e4-d674-403a-bfa2-da37bb178537?from=github-us-science-health)<br><sub>[+1 more posting](https://coawp.com/?near=5128581&radius=country&field=science_health&company=mayo-clinic&q=%22Student%20Nurse%2C%20Intern%22&utm_source=github&utm_medium=readme&utm_campaign=us-science-health)</sub> | Summer 2027 | Nov 2 | [Apply ↗](https://coawp.com/go/0e580fde-2ea4-4654-a5b4-7754bae15397?from=github-us-science-health) |
 | **Denver** | Therapeutic Recreation, Intern | Denver, CO | Summer 2027<br><sub>4 months</sub> | Nov 1 | [Apply ↗](https://coawp.com/go/a0d147b8-9b90-48c5-b009-b15b5f2576e7?from=github-us-science-health) |
 | **UW Health** | Professional Student Nurse, Intern | Rockford, IL | Summer 2027 | Oct 31 | [Apply ↗](https://coawp.com/go/f83dfac8-d81c-4dd8-b84d-2b572d55a39c?from=github-us-science-health) |
+| **Walmart** | Pre Grad, Intern | Thornton, CO | — | Oct 28 | [Apply ↗](https://coawp.com/go/3feeeb44-0368-493e-8a07-5d53407cc0ae?from=github-us-science-health) |
 | **Regeneron Pharmaceuticals** | Clinical Trial Operations & Study Start-up, Intern | Tarrytown, NY<br>Armonk, NY<br><sub>+1 more</sub> | Summer 2027 | Oct 27 | [Apply ↗](https://coawp.com/go/868c81b9-cec1-4e48-a56a-32d19b2fef32?from=github-us-science-health) |
 | **Helpline Center** | Mental Health Services, Intern | Sioux Falls, SD | Fall 2027 | Oct 26 | [Apply ↗](https://coawp.com/go/b1cfbafe-a005-4342-95ed-76b8c8d1d91b?from=github-us-science-health) |
 | **State of Nebraska** | Public Health, Intern | Lincoln, NE | Summer 2027 | Oct 19 | [Apply ↗](https://coawp.com/go/62255f0e-dedd-464d-8441-2a903f5352e6?from=github-us-science-health) |
