@@ -2,7 +2,7 @@
 
 # US Science & Health Internships 2027
 
-Summer, Fall and Spring 2027 science and health internships and co-ops in the US, in lab and field science, research and healthcare. **763 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 29, 2026.
+Summer, Fall and Spring 2027 science and health internships and co-ops in the US, in lab and field science, research and healthcare. **764 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 29, 2026.
 
 Top cities: Livermore, Boston, Allston, North Chicago and Ridgefield. Terms: Spring, Summer and Fall 2027, mostly 3, 4, 6 or 12 months long.
 
@@ -25,14 +25,14 @@ New roles are added every day. Star this list to find it again, and so other stu
 
 | Category | Open roles | New this week |
 |:--|--:|--:|
-| [Science & Research](#science--research) | 534 | 17 |
+| [Science & Research](#science--research) | 535 | 17 |
 | [Healthcare](#healthcare) | 229 | 27 |
 
 Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2027), [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [business](https://github.com/coawp-com/US-Business-Internships-2027) and [finance](https://github.com/coawp-com/US-Finance-Internships-2027), or [science & health in Canada](https://github.com/coawp-com/Canadian-Science-Health-Internships-2027).
 
 ## Science & Research
 
-<sub>534 open roles</sub>
+<sub>535 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -517,6 +517,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | ↳ | Regulatory Affairs, Intern | Topeka, KS | — | Sep 20 | [Apply ↗](https://coawp.com/go/874fd895-15ab-4922-97ad-a4cab144962b?from=github-us-science-health) |
 | **Formlabs** | PhD Materials Science, Intern | Somerville, MA | Summer 2027 | Sep 17 | [Apply ↗](https://coawp.com/go/bdbc24f4-43c8-4dc7-9e5f-ac7a66404b1c?from=github-us-science-health) |
 | ↳ | Materials, Intern | Somerville, MA | Summer 2027 | Sep 17 | [Apply ↗](https://coawp.com/go/4f9adcea-ce97-4750-88f4-332bdb2b0102?from=github-us-science-health) |
+| **Central Hudson** | Environmental, Intern | West Lafayette, IN | — | Sep 17 | [Apply ↗](https://coawp.com/go/338f3959-dcb0-4fc1-be02-1f468e996fa5?from=github-us-science-health) |
 | **Teknor Apex** | Sustainability, Co-op | Pawtucket, RI | Spring 2027 | Sep 16 | [Apply ↗](https://coawp.com/go/a979e00f-b3eb-4df6-8882-0808a1508eb8?from=github-us-science-health) |
 | **Lawrence Livermore National Laboratory (LLNL)** | Data Science Institute Undergraduate, Intern | Livermore, CA<br><sub>Hybrid</sub> | Summer 2027 | Sep 15 | [Apply ↗](https://coawp.com/go/526bdf21-daf0-4584-8091-e9625c150c16?from=github-us-science-health) |
 | **Teknor Apex** | Technical Research, Co-op | Pawtucket, RI | Spring 2027 | Sep 15 | [Apply ↗](https://coawp.com/go/52c6e1f1-ce47-4c17-9b0f-163771951935?from=github-us-science-health) |
