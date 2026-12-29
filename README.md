@@ -2,7 +2,7 @@
 
 # US Science & Health Internships 2027
 
-Summer, Fall and Spring 2027 science and health internships and co-ops in the US, in lab and field science, research and healthcare. **756 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 29, 2026.
+Summer, Fall and Spring 2027 science and health internships and co-ops in the US, in lab and field science, research and healthcare. **755 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 29, 2026.
 
 Top cities: Livermore, Boston, Allston, North Chicago and Ridgefield. Terms: Spring, Summer and Fall 2027, mostly 3, 4, 6 or 12 months long.
 
@@ -25,14 +25,14 @@ New roles are added every day. Star this list to find it again, and so other stu
 
 | Category | Open roles | New this week |
 |:--|--:|--:|
-| [Science & Research](#science--research) | 532 | 17 |
+| [Science & Research](#science--research) | 531 | 17 |
 | [Healthcare](#healthcare) | 224 | 24 |
 
 Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2027), [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [business](https://github.com/coawp-com/US-Business-Internships-2027) and [finance](https://github.com/coawp-com/US-Finance-Internships-2027), or [science & health in Canada](https://github.com/coawp-com/Canadian-Science-Health-Internships-2027).
 
 ## Science & Research
 
-<sub>532 open roles</sub>
+<sub>531 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -527,7 +527,6 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | ↳ | Opportunities, Intern | Cambridge, MA | Summer 2027 | Sep 10 | [Apply ↗](https://coawp.com/go/70b0e8fc-095a-442d-89f3-66fc64cf6cb3?from=github-us-science-health) |
 | **Arcadis** | Environmental Geologist/​Scientist, Intern | Cary, NC<br><sub>Hybrid</sub> | Summer 2027 | Sep 9 | [Apply ↗](https://coawp.com/go/a0adaaf8-d02f-4b3f-bb31-1537169233a8?from=github-us-science-health) |
 | **Danaher (Cytiva, Precision NanoSystems)** | Scientific Applications Support, Intern | Coralville, IA | — | Sep 8 | [Apply ↗](https://coawp.com/go/120eb24c-5d20-4d94-9eb9-2acef50eeb30?from=github-us-science-health) |
-| **Momentive** | Construction Application Development Lab, Intern | Waterford, NY | Summer 2027 | Sep 8 | [Apply ↗](https://coawp.com/go/8058438d-3aa9-4ddd-8113-d80ffbb2cef3?from=github-us-science-health) |
 | **RPM International** | Chemist, Intern | St. Louis, MO | Summer 2027 | Sep 8 | [Apply ↗](https://coawp.com/go/f9cd2b17-edfc-4eb2-9275-6250e00ff619?from=github-us-science-health) |
 | **Danaher (Cytiva, Precision NanoSystems)** | Analytical Method Development, Intern | Fargo, ND | — | Sep 7 | [Apply ↗](https://coawp.com/go/05d6b090-a8a4-48cd-8300-1066935ee052?from=github-us-science-health) |
 | **Canadian Solar** | Raw Material Test Engineer, Intern | Mesquite, TX | — | Sep 3 | [Apply ↗](https://coawp.com/go/98113db3-9e8e-463e-8c6c-7cf6cb54a874?from=github-us-science-health) |
