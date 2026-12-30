@@ -2,7 +2,7 @@
 
 # US Science & Health Internships 2027
 
-Summer, Fall and Spring 2027 science and health internships and co-ops in the US, in lab and field science, research and healthcare. **789 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 30, 2026.
+Summer, Fall and Spring 2027 science and health internships and co-ops in the US, in lab and field science, research and healthcare. **788 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 30, 2026.
 
 Top cities: Livermore, Boston, Allston, North Chicago and New York City. Terms: Spring, Summer and Fall 2027, mostly 3, 4, 6 or 12 months long.
 
@@ -25,14 +25,14 @@ New roles are added every day. Star this list to find it again, and so other stu
 
 | Category | Open roles | New this week |
 |:--|--:|--:|
-| [Science & Research](#science--research) | 547 | 9 |
+| [Science & Research](#science--research) | 546 | 9 |
 | [Healthcare](#healthcare) | 242 | 24 |
 
 Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2027), [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [business](https://github.com/coawp-com/US-Business-Internships-2027) and [finance](https://github.com/coawp-com/US-Finance-Internships-2027), or [science & health in Canada](https://github.com/coawp-com/Canadian-Science-Health-Internships-2027).
 
 ## Science & Research
 
-<sub>547 open roles</sub>
+<sub>546 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -485,7 +485,6 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **General Motors** | 2027 Summer Intern – Research and Developement – Display Optical Simulation | Warren, MI<br><sub>Hybrid</sub> | Summer 2027 | Oct 11 | [Apply ↗](https://coawp.com/go/d40e9372-a1de-4e80-9150-e0abcb1b2108?from=github-us-science-health) |
 | ↳ | Computational Materials Science – Continuum Scales, Intern | Warren, MI<br><sub>Hybrid</sub> | Summer 2027 | Oct 11 | [Apply ↗](https://coawp.com/go/33ce203c-d622-4da7-bcc1-d5742116d95c?from=github-us-science-health) |
 | ↳ | Physical Metallurgist – Steels, Intern | Warren, MI<br><sub>Hybrid</sub> | Summer 2027 | Oct 11 | [Apply ↗](https://coawp.com/go/c3eb2d32-3217-45e1-970c-6778191aec3c?from=github-us-science-health) |
-| ↳ | Research and Development – Driving Simulation, Intern | Warren, MI<br><sub>Hybrid</sub> | Summer 2027 | Oct 11 | [Apply ↗](https://coawp.com/go/15f2515e-ab72-4f13-bbb0-46fdda4e5c3f?from=github-us-science-health) |
 | ↳ | Research and Development – Magnetic Materials, Intern | Warren, MI<br><sub>Hybrid</sub> | Summer 2027 | Oct 11 | [Apply ↗](https://coawp.com/go/3ef37bf3-237d-4a84-90c9-c6b3e7701c09?from=github-us-science-health) |
 | **Omya** | R&D, Co-op | United States | Spring 2027 | Oct 11 | [Apply ↗](https://coawp.com/go/7531fecb-9117-4bdc-82a0-9a67f689d230?from=github-us-science-health) |
 | **Richardson International** | QA Lab, Intern | Carrington, ND | — | Oct 11 | [Apply ↗](https://coawp.com/go/e814f0ed-4d94-40ee-9041-2ef8ce39a7ab?from=github-us-science-health) |
