@@ -2,7 +2,7 @@
 
 # US Science & Health Internships 2027
 
-Summer, Fall and Spring 2027 science and health internships and co-ops in the US, in lab and field science, research and healthcare. **776 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 30, 2026.
+Summer, Fall and Spring 2027 science and health internships and co-ops in the US, in lab and field science, research and healthcare. **777 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 30, 2026.
 
 Top cities: Livermore, Boston, Allston, North Chicago and Ridgefield. Terms: Spring, Summer and Fall 2027, mostly 3, 4, 6 or 12 months long.
 
@@ -26,7 +26,7 @@ New roles are added every day. Star this list to find it again, and so other stu
 | Category | Open roles | New this week |
 |:--|--:|--:|
 | [Science & Research](#science--research) | 540 | 9 |
-| [Healthcare](#healthcare) | 236 | 20 |
+| [Healthcare](#healthcare) | 237 | 20 |
 
 Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2027), [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [business](https://github.com/coawp-com/US-Business-Internships-2027) and [finance](https://github.com/coawp-com/US-Finance-Internships-2027), or [science & health in Canada](https://github.com/coawp-com/Canadian-Science-Health-Internships-2027).
 
@@ -551,7 +551,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Healthcare
 
-<sub>236 open roles</sub>
+<sub>237 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -723,6 +723,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Molina Healthcare** | Healthcare Growth & Community Engagement, Intern | Nebraska | Summer 2027 | Nov 4 | [Apply ↗](https://coawp.com/go/edc7de71-2e57-4914-99ea-35794998282d?from=github-us-science-health) |
 | **Mayo Clinic** | Nurse, Intern | Rochester, MN | Summer 2027 | Nov 2 | [Apply ↗](https://coawp.com/go/bcecbc0f-e208-4a37-9ad0-a0089823f856?from=github-us-science-health) |
 | ↳ | Student Nurse, Intern | [Mankato, MN](https://coawp.com/go/0e580fde-2ea4-4654-a5b4-7754bae15397?from=github-us-science-health)<br>[Cannon Falls, MN](https://coawp.com/go/604aa1d8-909d-4de5-9ef6-75d9a3b89b19?from=github-us-science-health)<br>[Austin, MN](https://coawp.com/go/6e230142-c8de-47e8-a261-6e390d6e41d1?from=github-us-science-health)<br>[Eau Claire, WI](https://coawp.com/go/f3f7c6e4-d674-403a-bfa2-da37bb178537?from=github-us-science-health)<br><sub>[+1 more posting](https://coawp.com/?near=5128581&radius=country&field=science_health&company=mayo-clinic&q=%22Student%20Nurse%2C%20Intern%22&utm_source=github&utm_medium=readme&utm_campaign=us-science-health)</sub> | Summer 2027 | Nov 2 | [Apply ↗](https://coawp.com/go/0e580fde-2ea4-4654-a5b4-7754bae15397?from=github-us-science-health) |
+| **Corewell Health** | Medicare Quality Pharmacy, Intern | Grand Rapids, MI<br><sub>Hybrid</sub> | Summer 2027<br><sub>4 months</sub> | Nov 1 | [Apply ↗](https://coawp.com/go/ffbc76c2-d626-4275-afbc-12ac618031b7?from=github-us-science-health) |
 | **Denver** | Therapeutic Recreation, Intern | Denver, CO | Summer 2027<br><sub>4 months</sub> | Nov 1 | [Apply ↗](https://coawp.com/go/a0d147b8-9b90-48c5-b009-b15b5f2576e7?from=github-us-science-health) |
 | **UW Health** | Professional Student Nurse, Intern | Rockford, IL | Summer 2027 | Oct 31 | [Apply ↗](https://coawp.com/go/f83dfac8-d81c-4dd8-b84d-2b572d55a39c?from=github-us-science-health) |
 | **Walmart** | Pre Grad, Intern | Thornton, CO | — | Oct 28 | [Apply ↗](https://coawp.com/go/3feeeb44-0368-493e-8a07-5d53407cc0ae?from=github-us-science-health) |
