@@ -2,7 +2,7 @@
 
 # US Science & Health Internships 2027
 
-Summer, Fall and Spring 2027 science and health internships and co-ops in the US, in lab and field science, research and healthcare. **772 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 29, 2026.
+Summer, Fall and Spring 2027 science and health internships and co-ops in the US, in lab and field science, research and healthcare. **773 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 29, 2026.
 
 Top cities: Livermore, Boston, Allston, North Chicago and Ridgefield. Terms: Spring, Summer and Fall 2027, mostly 3, 4, 6 or 12 months long.
 
@@ -26,7 +26,7 @@ New roles are added every day. Star this list to find it again, and so other stu
 | Category | Open roles | New this week |
 |:--|--:|--:|
 | [Science & Research](#science--research) | 540 | 18 |
-| [Healthcare](#healthcare) | 232 | 27 |
+| [Healthcare](#healthcare) | 233 | 27 |
 
 Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2027), [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [business](https://github.com/coawp-com/US-Business-Internships-2027) and [finance](https://github.com/coawp-com/US-Finance-Internships-2027), or [science & health in Canada](https://github.com/coawp-com/Canadian-Science-Health-Internships-2027).
 
@@ -551,7 +551,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Healthcare
 
-<sub>232 open roles</sub>
+<sub>233 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -680,6 +680,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Moffitt Cancer Center** | Nurse Extern, Intern | Magnolia, AR<br>United States | — | Dec 3 | [Apply ↗](https://coawp.com/go/f2dea569-83e4-4cf5-a473-0d9ef6902809?from=github-us-science-health) |
 | **Henry Ford Health** | Radiation Therapist, Intern | Detroit, MI | — | Dec 3 | [Apply ↗](https://coawp.com/go/c3c26433-40a7-466b-b088-a1fad7f443f0?from=github-us-science-health) |
 | **Bluestone Center** | Social Work, Intern | University Heights, OH | — | Dec 2 | [Apply ↗](https://coawp.com/go/37955226-06d5-4ff8-909e-1daa42a13e46?from=github-us-science-health) |
+| **Cleveland Clinic** | Pharmacy – Community Pharmacy, Intern | Independence, MO<br>Cleveland, OH | — | Dec 2 | [Apply ↗](https://coawp.com/go/c6e64503-f08e-4300-aa97-4e181cfee2ea?from=github-us-science-health) |
 | **Intermountain Healthcare** | Respiratory Therapy Assistant | United States | — | Dec 2 | [Apply ↗](https://coawp.com/go/6187f6f8-a42d-4d1f-bc4d-7ee7a4df8fc0?from=github-us-science-health) |
 | **Ascension** | Cath Lab Tech, Intern | Racine, WI | — | Dec 2 | [Apply ↗](https://coawp.com/go/4ccf6c2d-0e65-403f-b851-1556dc7010c9?from=github-us-science-health) |
 | **Lifepoint Health** | Respiratory Therapy, Student | Lake Havasu City, AZ | — | Dec 2 | [Apply ↗](https://coawp.com/go/b9210c21-bab8-4530-82a8-26d15e40b90b?from=github-us-science-health) |
