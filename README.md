@@ -395,7 +395,6 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Insmed** | Gene Therapy Research, Intern | San Diego, CA | Summer 2027 | Nov 15 | [Apply ↗](https://coawp.com/go/6f86c677-4fb4-48c7-aaea-dea3e832371d?from=github-us-science-health) |
 | **Regeneron Pharmaceuticals** | Purification Downstream Process Development, Intern | Tarrytown, NY | Summer 2027 | Nov 15 | [Apply ↗](https://coawp.com/go/422828ea-c4b4-4f62-9693-bee4edae3310?from=github-us-science-health) |
 | **Vertex Pharmaceuticals** | Process Chemistry, Intern | San Diego, CA | Summer 2027<br><sub>4 months</sub> | Nov 15 | [Apply ↗](https://coawp.com/go/270b9d7f-0ec2-4b64-9782-25b49eab416b?from=github-us-science-health) |
-| **Kenvue** | R&D, Co-op | Summit, NJ<br><sub>Hybrid</sub> | Spring 2027<br><sub>6 months</sub> | Nov 14 | [Apply ↗](https://coawp.com/go/3710b6b6-9190-4cbf-a069-9d3957be5e5c?from=github-us-science-health) |
 | **Intuitive Surgical** | Clinical Research, Intern | Sunnyvale, CA | — | Nov 13 | [Apply ↗](https://coawp.com/go/5eb95785-6434-40b5-a026-f65b7b53b322?from=github-us-science-health) |
 | **AT&T** | Labs – Advanced Degrees, Intern | Bedminster, NJ<br><sub>Remote</sub> | Summer 2027 | Nov 12 | [Apply ↗](https://coawp.com/go/d180b662-50c3-446f-b7d2-96e6e39e2eae?from=github-us-science-health) |
 | **International Flavors & Fragrances** | Beverage Design, Intern | Pennsylvania | Summer 2027 | Nov 12 | [Apply ↗](https://coawp.com/go/2db88851-b297-4421-81b1-653eea57239f?from=github-us-science-health) |
@@ -546,6 +545,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Mondelez** | Research & Development, Intern | East Hanover, NJ | — | Aug 31 | [Apply ↗](https://coawp.com/go/08e34b8e-1d03-4e51-b08e-cd2b32bc098b?from=github-us-science-health) |
 | **Thea Energy** | Physics, Intern | Kearny, NJ | Spring, Summer 2027 | Aug 29 | [Apply ↗](https://coawp.com/go/322ebff1-8a25-46ec-86d8-df2ea71199ab?from=github-us-science-health) |
 | **General Matter** | Chemical Engineering, Intern | Los Angeles, CA | Summer 2027 | Aug 20 | [Apply ↗](https://coawp.com/go/0d282b4d-1203-4746-a096-036ee493a479?from=github-us-science-health) |
+| **General Motors** | PhD Battery – Physics-Based Battery Modeling, Intern | Warren, MI<br><sub>Hybrid</sub> | — | Aug 16 | [Apply ↗](https://coawp.com/go/5dd7e73c-b333-423f-ac52-f8c60916887c?from=github-us-science-health) |
 | **SGS** | Lab Technician, Intern | Appleton, WI | — | Aug 14 | [Apply ↗](https://coawp.com/go/6e860b74-3f28-40ec-bd2c-d1cadfeb5464?from=github-us-science-health) |
 | **QuEra Computing** | Scientific, Intern | Boston, MA | — | Jun 11 | [Apply ↗](https://coawp.com/go/16ad6379-712c-439d-821b-9b062c844279?from=github-us-science-health) |
 
