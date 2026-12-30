@@ -2,7 +2,7 @@
 
 # US Science & Health Internships 2027
 
-Summer, Fall and Spring 2027 science and health internships and co-ops in the US, in lab and field science, research and healthcare. **783 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 30, 2026.
+Summer, Fall and Spring 2027 science and health internships and co-ops in the US, in lab and field science, research and healthcare. **782 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 30, 2026.
 
 Top cities: Livermore, Boston, Allston, North Chicago and Ridgefield. Terms: Spring, Summer and Fall 2027, mostly 3, 4, 6 or 12 months long.
 
@@ -25,14 +25,14 @@ New roles are added every day. Star this list to find it again, and so other stu
 
 | Category | Open roles | New this week |
 |:--|--:|--:|
-| [Science & Research](#science--research) | 543 | 9 |
+| [Science & Research](#science--research) | 542 | 9 |
 | [Healthcare](#healthcare) | 240 | 24 |
 
 Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2027), [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [business](https://github.com/coawp-com/US-Business-Internships-2027) and [finance](https://github.com/coawp-com/US-Finance-Internships-2027), or [science & health in Canada](https://github.com/coawp-com/Canadian-Science-Health-Internships-2027).
 
 ## Science & Research
 
-<sub>543 open roles</sub>
+<sub>542 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -429,7 +429,6 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | ↳ | Neuroscience TRC (PhD Candidates), Co-op | Allston, MA | — | Nov 3 | [Apply ↗](https://coawp.com/go/44a8f728-0990-4178-8296-7763565ad118?from=github-us-science-health) |
 | **Tepa** | Environmental GIS, Intern | Denver, CO<br><sub>Hybrid</sub> | Summer 2027<br><sub>3 months</sub> | Nov 3 | [Apply ↗](https://coawp.com/go/b091ebb5-3042-44ab-8694-9259bab94611?from=github-us-science-health) |
 | **Commonwealth Fusion Systems** | R&D Multiphysics Simulation, Intern | Somerville, MA | Spring, Summer 2027 | Nov 3 | [Apply ↗](https://coawp.com/go/2ba119b2-6f16-4a80-bdb1-df3586c56fca?from=github-us-science-health) |
-| **Michelin** | Safety Specialist, Intern | Peosta, IA | Summer 2027 | Nov 2 | [Apply ↗](https://coawp.com/go/a39e7299-157a-48e2-92eb-30d38557e80d?from=github-us-science-health) |
 | **Tepa** | Environmental Scientist, Intern | Sacramento, CA<br><sub>Hybrid</sub> | Summer 2027 | Nov 2 | [Apply ↗](https://coawp.com/go/c391ec77-0f74-459f-ac7f-b414b408a659?from=github-us-science-health) |
 | **Metalenz** | Meta-Optics, Intern | Boston, MA | Summer 2027 | Nov 2 | [Apply ↗](https://coawp.com/go/7b7082c1-471f-4092-a811-40b520663eb0?from=github-us-science-health) |
 | **Bristol Myers Squibb** | Neuroscience, Intern | Allston, MA | — | Nov 1 | [Apply ↗](https://coawp.com/go/d2a022d6-caab-43f5-b960-c7fdbbebb1bb?from=github-us-science-health) |
