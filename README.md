@@ -2,7 +2,7 @@
 
 # US Science & Health Internships 2027
 
-Summer, Fall and Spring 2027 science and health internships and co-ops in the US, in lab and field science, research and healthcare. **767 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 29, 2026.
+Summer, Fall and Spring 2027 science and health internships and co-ops in the US, in lab and field science, research and healthcare. **766 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 29, 2026.
 
 Top cities: Livermore, Boston, Allston, North Chicago and Ridgefield. Terms: Spring, Summer and Fall 2027, mostly 3, 4, 6 or 12 months long.
 
@@ -25,14 +25,14 @@ New roles are added every day. Star this list to find it again, and so other stu
 
 | Category | Open roles | New this week |
 |:--|--:|--:|
-| [Science & Research](#science--research) | 537 | 17 |
+| [Science & Research](#science--research) | 536 | 17 |
 | [Healthcare](#healthcare) | 230 | 25 |
 
 Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2027), [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [business](https://github.com/coawp-com/US-Business-Internships-2027) and [finance](https://github.com/coawp-com/US-Finance-Internships-2027), or [science & health in Canada](https://github.com/coawp-com/Canadian-Science-Health-Internships-2027).
 
 ## Science & Research
 
-<sub>537 open roles</sub>
+<sub>536 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -171,7 +171,6 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | ↳ | Clinical Pathology, Intern | Mattawan, MI | Summer 2027 | Dec 10 | [Apply ↗](https://coawp.com/go/4f5cb507-c4a1-47c4-9cd1-bcfea93db279?from=github-us-science-health) |
 | ↳ | Immunochemistry, Intern | Horsham, PA | Summer 2027 | Dec 10 | [Apply ↗](https://coawp.com/go/53dc5439-310b-40ed-a384-c5293bfaa3e3?from=github-us-science-health) |
 | **Intel** | Research PhD – AI Systems, Intern | Hillsboro, OR | — | Dec 10 | [Apply ↗](https://coawp.com/go/ef497d4d-a1d3-45bc-8f8d-c187212fdfa1?from=github-us-science-health) |
-| **Moderna** | Technical Development, Co-op | Norwood, MA<br>United States | Summer 2027 | Dec 10 | [Apply ↗](https://coawp.com/go/2b6d7076-94a2-45a9-984d-1a99845c1e3c?from=github-us-science-health) |
 | **Legend Biotech** | Research, Intern | Philadelphia, PA | — | Dec 10 | [Apply ↗](https://coawp.com/go/e57cd7d2-ac15-41e4-b5cb-fe817efdb233?from=github-us-science-health) |
 | ↳ | Science, Intern | Somerset, NJ | — | Dec 10 | [Apply ↗](https://coawp.com/go/1f74f7bb-30b1-49dd-9251-91a3aa810278?from=github-us-science-health) |
 | ↳ | Novel CAR Design, Intern | Philadelphia, PA | — | Dec 10 | [Apply ↗](https://coawp.com/go/9969fe8a-0adc-47ba-a7c5-0ccee35069fb?from=github-us-science-health) |
