@@ -2,7 +2,7 @@
 
 # US Science & Health Internships 2027
 
-Summer, Fall and Spring 2027 science and health internships and co-ops in the US, in lab and field science, research and healthcare. **784 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 30, 2026.
+Summer, Fall and Spring 2027 science and health internships and co-ops in the US, in lab and field science, research and healthcare. **789 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 30, 2026.
 
 Top cities: Livermore, Boston, Allston, North Chicago and New York City. Terms: Spring, Summer and Fall 2027, mostly 3, 4, 6 or 12 months long.
 
@@ -25,14 +25,14 @@ New roles are added every day. Star this list to find it again, and so other stu
 
 | Category | Open roles | New this week |
 |:--|--:|--:|
-| [Science & Research](#science--research) | 542 | 9 |
+| [Science & Research](#science--research) | 547 | 9 |
 | [Healthcare](#healthcare) | 242 | 24 |
 
 Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2027), [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [business](https://github.com/coawp-com/US-Business-Internships-2027) and [finance](https://github.com/coawp-com/US-Finance-Internships-2027), or [science & health in Canada](https://github.com/coawp-com/Canadian-Science-Health-Internships-2027).
 
 ## Science & Research
 
-<sub>542 open roles</sub>
+<sub>547 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -409,6 +409,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Simplot** | Embryology, Intern | Kuna, ID | — | Nov 10 | [Apply ↗](https://coawp.com/go/b43eaf93-55c2-484e-8fbe-f01ef444c850?from=github-us-science-health) |
 | **AGCO** | Environmental Sustainability, Intern | Jackson, MN | Spring, Summer 2027 | Nov 9 | [Apply ↗](https://coawp.com/go/6e558bf4-852c-4536-b5a3-987d57077915?from=github-us-science-health) |
 | **Amgen** | Grad – Pathology Lab, Intern | South San Francisco, CA | — | Nov 8 | [Apply ↗](https://coawp.com/go/3d2ce5c3-2708-474d-8f41-0da4e4391474?from=github-us-science-health) |
+| **NVIDIA** | Systems Research – Observability, Intern | Santa Clara, CA | Summer 2027 | Nov 8 | [Apply ↗](https://coawp.com/go/77abdce8-6067-4c37-a91c-65eaf8e54d66?from=github-us-science-health) |
 | **Syngenta** | Agronomic Research, Intern | Waterloo, NE | Summer 2027<br><sub>4 months</sub> | Nov 6 | [Apply ↗](https://coawp.com/go/886e2de9-91e8-4a59-ac82-5a0deb019e29?from=github-us-science-health) |
 | **Lawrence Livermore National Laboratory (LLNL)** | Undergraduate Research Associate – CGSR, Intern | Livermore, CA<br><sub>Hybrid</sub> | Summer 2027<br><sub>3 or 4 months</sub> | Nov 5 | [Apply ↗](https://coawp.com/go/34ff263a-a344-48d0-b97f-df5e8363c3cb?from=github-us-science-health) |
 | ↳ | Graduate Research Associate – Global Security Research | Livermore, CA<br><sub>Hybrid</sub> | Summer 2027<br><sub>3 or 4 months</sub> | Nov 5 | [Apply ↗](https://coawp.com/go/eca9ad7d-3eb2-4d12-a86c-d043857f5600?from=github-us-science-health) |
@@ -432,6 +433,10 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Metalenz** | Meta-Optics, Intern | Boston, MA | Summer 2027 | Nov 2 | [Apply ↗](https://coawp.com/go/7b7082c1-471f-4092-a811-40b520663eb0?from=github-us-science-health) |
 | **Bristol Myers Squibb** | Neuroscience, Intern | Allston, MA | — | Nov 1 | [Apply ↗](https://coawp.com/go/d2a022d6-caab-43f5-b960-c7fdbbebb1bb?from=github-us-science-health) |
 | **The Federal Reserve System** | Undergraduate – Research Focus, Intern | Minneapolis, MN | Summer 2027<br><sub>3 months</sub> | Oct 31 | [Apply ↗](https://coawp.com/go/52c6fcd8-0550-4032-98f5-8988e82111c4?from=github-us-science-health) |
+| **NVIDIA** | PhD Research – Electronic Design Automation, Intern | Santa Clara, CA | — | Oct 29 | [Apply ↗](https://coawp.com/go/1fb427ba-d95b-40b6-a32d-6a2b77899d16?from=github-us-science-health) |
+| ↳ | PhD Research – Hardware and Systems Architecture, Intern | Santa Clara, CA | — | Oct 29 | [Apply ↗](https://coawp.com/go/5cc3582e-a44b-4641-b6a5-81f2578772bc?from=github-us-science-health) |
+| ↳ | PhD Research – Networking, Intern | Santa Clara, CA | — | Oct 29 | [Apply ↗](https://coawp.com/go/055c6581-017f-48b1-8a54-6780db3c7b88?from=github-us-science-health) |
+| ↳ | PhD Research – Programming Systems, Intern | Santa Clara, CA | — | Oct 29 | [Apply ↗](https://coawp.com/go/aede73c1-15a2-46b7-b22f-8d12a6dbb3c5?from=github-us-science-health) |
 | **Intuitive Surgical** | Medical Education & Communication, Intern | Sunnyvale, CA<br><sub>Hybrid</sub> | — | Oct 28 | [Apply ↗](https://coawp.com/go/38e5fbcc-5c2c-4311-b736-8382a6302c85?from=github-us-science-health) |
 | **Imperial Oil** | PhD Seeking Opportunities, Intern | Spring, TX | 3, 4 or 5 months | Oct 28 | [Apply ↗](https://coawp.com/go/28fc1c46-2591-404e-9883-62ea373279a7?from=github-us-science-health) |
 | **The Federal Reserve System** | PhD Dissertation Fellow, Intern | Dallas, TX | Summer 2027 | Oct 28 | [Apply ↗](https://coawp.com/go/68b9755b-ac8e-44c2-ada7-1646819375a4?from=github-us-science-health) |
