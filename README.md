@@ -2,21 +2,21 @@
 
 # US Science & Health Internships 2027
 
-Summer, Fall and Spring 2027 science and health internships and co-ops in the US, in lab and field science, research and healthcare. **791 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 30, 2026.
+Summer, Fall and Spring 2027 science and health internships and co-ops in the US, in lab and field science, research and healthcare. **793 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 30, 2026.
 
 Top cities: Livermore, Boston, Allston, North Chicago and New York City. Terms: Spring, Summer and Fall 2027, mostly 3, 4, 6 or 12 months long.
 
 ## New this week
 
-<sub>The newest 5 of 37 added in the past 7 days</sub>
+<sub>The newest 5 of 39 added in the past 7 days</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Northwell Health** | Registered Nurse – Med Surg, Student | Manhasset, NY | — | Dec 30 | [Apply ↗](https://coawp.com/go/77f6426c-284d-45ef-bd50-0bad99730f3e?from=github-us-science-health) |
+| ↳ | Registered Nurse – Skilled Nursing Facility, Student | Manhasset, NY | — | Dec 30 | [Apply ↗](https://coawp.com/go/1aafc025-ab27-429f-8fa7-a404852d6d83?from=github-us-science-health) |
 | **Community Health Systems** | Nurse – Telemetry, Intern | Bullhead City, AZ | — | Dec 30 | [Apply ↗](https://coawp.com/go/18d6c0cb-b4b4-4ae2-8ff1-30a9f91de3a4?from=github-us-science-health) |
 | **Oscar Health** | Pharmacy, Intern | New York City, NY | Summer 2027 | Dec 30 | [Apply ↗](https://coawp.com/go/77b056a3-47cb-4b3e-9e20-377cfc58c4b1?from=github-us-science-health) |
 | **Lifepoint Health** | Respiratory Therapy Second Year PRN, Student | Lake Havasu City, AZ | — | Dec 30 | [Apply ↗](https://coawp.com/go/d3c0f928-073c-4db1-b6be-56965ffa2ea4?from=github-us-science-health) |
-| **Providence** | Clinical – Nursing Residency, Intern | Everett, WA | — | Dec 29 | [Apply ↗](https://coawp.com/go/25ede21f-60b1-424d-ae9e-4f9f315816b9?from=github-us-science-health) |
-| **Nestlé** | Nutrition, Health and Wellness, Intern | Arlington, VA | Summer 2027 | Dec 29 | [Apply ↗](https://coawp.com/go/e45a1245-64b0-4125-b413-0bd050ed3edb?from=github-us-science-health) |
 
 New roles are added every day. Star this list to find it again, and so other students can find it too. Part of **[US Internships 2027](https://github.com/coawp-com/US-Internships-2027)**, the list of every field.
 
@@ -26,7 +26,7 @@ New roles are added every day. Star this list to find it again, and so other stu
 | Category | Open roles | New this week |
 |:--|--:|--:|
 | [Science & Research](#science--research) | 546 | 10 |
-| [Healthcare](#healthcare) | 245 | 27 |
+| [Healthcare](#healthcare) | 247 | 29 |
 
 Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2027), [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [business](https://github.com/coawp-com/US-Business-Internships-2027) and [finance](https://github.com/coawp-com/US-Finance-Internships-2027), or [science & health in Canada](https://github.com/coawp-com/Canadian-Science-Health-Internships-2027).
 
@@ -557,10 +557,12 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Healthcare
 
-<sub>245 open roles</sub>
+<sub>247 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Northwell Health** | Registered Nurse – Med Surg, Student | Manhasset, NY | — | Dec 30 | [Apply ↗](https://coawp.com/go/77f6426c-284d-45ef-bd50-0bad99730f3e?from=github-us-science-health) |
+| ↳ | Registered Nurse – Skilled Nursing Facility, Student | Manhasset, NY | — | Dec 30 | [Apply ↗](https://coawp.com/go/1aafc025-ab27-429f-8fa7-a404852d6d83?from=github-us-science-health) |
 | **Community Health Systems** | Nurse – Telemetry, Intern | Bullhead City, AZ | — | Dec 30 | [Apply ↗](https://coawp.com/go/18d6c0cb-b4b4-4ae2-8ff1-30a9f91de3a4?from=github-us-science-health) |
 | **Oscar Health** | Pharmacy, Intern | New York City, NY | Summer 2027 | Dec 30 | [Apply ↗](https://coawp.com/go/77b056a3-47cb-4b3e-9e20-377cfc58c4b1?from=github-us-science-health) |
 | **Lifepoint Health** | Respiratory Therapy Second Year PRN, Student | Lake Havasu City, AZ | — | Dec 30 | [Apply ↗](https://coawp.com/go/d3c0f928-073c-4db1-b6be-56965ffa2ea4?from=github-us-science-health) |
