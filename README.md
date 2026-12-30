@@ -2,7 +2,7 @@
 
 # US Science & Health Internships 2027
 
-Summer, Fall and Spring 2027 science and health internships and co-ops in the US, in lab and field science, research and healthcare. **785 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 30, 2026.
+Summer, Fall and Spring 2027 science and health internships and co-ops in the US, in lab and field science, research and healthcare. **783 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 30, 2026.
 
 Top cities: Livermore, Boston, Allston, North Chicago and Ridgefield. Terms: Spring, Summer and Fall 2027, mostly 3, 4, 6 or 12 months long.
 
@@ -25,14 +25,14 @@ New roles are added every day. Star this list to find it again, and so other stu
 
 | Category | Open roles | New this week |
 |:--|--:|--:|
-| [Science & Research](#science--research) | 545 | 9 |
+| [Science & Research](#science--research) | 543 | 9 |
 | [Healthcare](#healthcare) | 240 | 24 |
 
 Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2027), [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [business](https://github.com/coawp-com/US-Business-Internships-2027) and [finance](https://github.com/coawp-com/US-Finance-Internships-2027), or [science & health in Canada](https://github.com/coawp-com/Canadian-Science-Health-Internships-2027).
 
 ## Science & Research
 
-<sub>545 open roles</sub>
+<sub>543 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -382,8 +382,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Zoetis** | Environmental Health & Safety (EHS), Intern | Charles City, IA | — | Nov 17 | [Apply ↗](https://coawp.com/go/cc43dfa7-b27c-434f-ab52-123da03170a3?from=github-us-science-health) |
 | **Mastronardi Produce** | Assistant Grower, Intern | Morehead, KY | Spring 2027 | Nov 17 | [Apply ↗](https://coawp.com/go/c470266f-a7b7-4178-8bb0-c6ee986aac46?from=github-us-science-health) |
 | **Basis Research Institute** | Research, Intern | New York City, NY<br>Cambridge, MA | Summer 2027 | Nov 17 | [Apply ↗](https://coawp.com/go/92d8dfd7-5eac-4f83-8f09-78ac59d44ce7?from=github-us-science-health) |
-| **Amgen** | Grad – Inflammation R&D, Intern | South San Francisco, CA | Summer 2027 | Nov 16 | [Apply ↗](https://coawp.com/go/94c8910e-d0f2-48a9-a8c9-261b3b1bbdd1?from=github-us-science-health) |
-| ↳ | Grad – Inflammation, Intern | South San Francisco, CA | Summer 2027 | Nov 16 | [Apply ↗](https://coawp.com/go/e53024bd-d747-4a50-8bfe-11770364df06?from=github-us-science-health) |
+| **Amgen** | Grad – Inflammation, Intern | South San Francisco, CA | Summer 2027 | Nov 16 | [Apply ↗](https://coawp.com/go/e53024bd-d747-4a50-8bfe-11770364df06?from=github-us-science-health) |
 | ↳ | Grad – Lead Discovery Lab, Intern | South San Francisco, CA | Summer 2027 | Nov 16 | [Apply ↗](https://coawp.com/go/39ac06d2-e272-4d1e-822c-7e4d7a7b1d48?from=github-us-science-health) |
 | ↳ | Grad – Protein Engineering, Intern | Thousand Oaks, CA | Summer 2027 | Nov 16 | [Apply ↗](https://coawp.com/go/0565b3e5-2e8e-4a93-8f14-3d6a0c5b81ca?from=github-us-science-health) |
 | ↳ | Grad – Quantitative Pharmacology, Intern | South San Francisco, CA<br><sub>Hybrid</sub> | Summer 2027 | Nov 16 | [Apply ↗](https://coawp.com/go/a2d35cba-8cc9-4fd8-b33f-735d699bf94d?from=github-us-science-health) |
@@ -404,7 +403,6 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Xcimer Energy** | Experimental Lasers (Graduate), Intern | Denver, CO | Summer 2027<br><sub>3 months</sub> | Nov 12 | [Apply ↗](https://coawp.com/go/98a5ba72-431c-4032-8fb9-6944b2deac48?from=github-us-science-health) |
 | ↳ | Experimental Lasers, Intern | Denver, CO | Summer 2027<br><sub>3 months</sub> | Nov 12 | [Apply ↗](https://coawp.com/go/59dc76e3-d620-4417-b481-009ad1bf1c05?from=github-us-science-health) |
 | **Amgen** | Grad – Computational Chemistry, Intern | United States<br><sub>Remote</sub> | Summer 2027 | Nov 11 | [Apply ↗](https://coawp.com/go/c2fe8f57-3af6-4d04-9ad2-b9396de2c67a?from=github-us-science-health) |
-| ↳ | Grad, Intern | South San Francisco, CA | Summer 2027 | Nov 11 | [Apply ↗](https://coawp.com/go/32a7ed0a-619f-4ec9-88d6-8bf0f1363341?from=github-us-science-health) |
 | **Berkeley Research Group** | Economist, Intern | Washington, DC<br>Chicago, IL | Summer 2027 | Nov 10 | [Apply ↗](https://coawp.com/go/573939e5-0477-4f23-9229-fe98700672da?from=github-us-science-health) |
 | **HPE** | Research Associate – Systems Architecture Lab, Intern | Milpitas, CA | — | Nov 10 | [Apply ↗](https://coawp.com/go/d400113b-76cc-4a11-bca2-c4cbce36d55d?from=github-us-science-health) |
 | **Genesis Molecular AI** | Computational Chemistry, Intern | New York City, NY<br><sub>Hybrid</sub> | Summer 2027 | Nov 10 | [Apply ↗](https://coawp.com/go/e9d73b16-7e1f-4220-a2bd-dd9f90b93d3c?from=github-us-science-health) |
