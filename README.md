@@ -2,7 +2,7 @@
 
 # US Science & Health Internships 2027
 
-Summer, Fall and Spring 2027 science and health internships and co-ops in the US, in lab and field science, research and healthcare. **796 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 30, 2026.
+Summer, Fall and Spring 2027 science and health internships and co-ops in the US, in lab and field science, research and healthcare. **797 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 30, 2026.
 
 Top cities: Livermore, Boston, North Chicago, New York City and Allston. Terms: Spring, Summer and Fall 2027, mostly 3, 4, 6 or 12 months long.
 
@@ -25,14 +25,14 @@ New roles are added every day. Star this list to find it again, and so other stu
 
 | Category | Open roles | New this week |
 |:--|--:|--:|
-| [Science & Research](#science--research) | 539 | 10 |
+| [Science & Research](#science--research) | 540 | 10 |
 | [Healthcare](#healthcare) | 257 | 43 |
 
 Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2027), [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [business](https://github.com/coawp-com/US-Business-Internships-2027) and [finance](https://github.com/coawp-com/US-Finance-Internships-2027), or [science & health in Canada](https://github.com/coawp-com/Canadian-Science-Health-Internships-2027).
 
 ## Science & Research
 
-<sub>539 open roles</sub>
+<sub>540 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -487,6 +487,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **P&G** | R&D PhD – Polymer Synthesis, Intern | Glendale, CA | Summer 2027 | Oct 6 | [Apply ↗](https://coawp.com/go/d7441ea8-fbd9-494b-bead-7be0b51c2c92?from=github-us-science-health) |
 | **Salesforce** | Tableau Research, Intern | Palo Alto, CA<br>Seattle, WA<br><sub>Hybrid</sub> | Summer 2027<br><sub>3 months</sub> | Oct 6 | [Apply ↗](https://coawp.com/go/54afc7f2-fe47-4b27-844a-a43448397ac7?from=github-us-science-health) |
 | **Clean Harbors** | Lab Chemist, Intern | [North Dakota](https://coawp.com/go/ee372bc3-582b-49b5-9100-cce2332eece6?from=github-us-science-health)<br>[Buttonwillow, CA](https://coawp.com/go/c6c0291a-ea44-4412-afe2-7e595cf5a623?from=github-us-science-health) | Summer 2027 | Oct 6 | [Apply ↗](https://coawp.com/go/ee372bc3-582b-49b5-9100-cce2332eece6?from=github-us-science-health) |
+| **Insulet** | Graduate R&D Chemistry, Co-op | Acton, MA | Winter 2027<br><sub>6 months</sub> | Oct 5 | [Apply ↗](https://coawp.com/go/9bd1d05e-259f-4325-8959-64d7da224e99?from=github-us-science-health) |
 | **P&G** | Research & Development Scientist/​Engineer, Intern | Glendale, CA<br>Cincinnati, OH<br><sub>+2 more</sub> | Summer 2027<br><sub>3 months</sub> | Oct 5 | [Apply ↗](https://coawp.com/go/9bcd1537-24cd-4c5b-a541-8fedb2f7a3d9?from=github-us-science-health) |
 | **Syngenta** | Vegetables Seed Production, Intern | Woodland, CA | — | Oct 5 | [Apply ↗](https://coawp.com/go/bed946c1-5d7b-4d4a-839c-649058d0004e?from=github-us-science-health) |
 | ↳ | Soil Spectroscopy and Chemometrics, Co-op | Des Moines, IA | Summer 2027<br><sub>4 months</sub> | Oct 5 | [Apply ↗](https://coawp.com/go/59ec1851-ed34-4399-b6bc-6cb49d02de39?from=github-us-science-health) |
