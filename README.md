@@ -2,9 +2,9 @@
 
 # US Science & Health Internships 2027
 
-Summer, Fall and Spring 2027 science and health internships and co-ops in the US, in lab and field science, research and healthcare. **801 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 30, 2026.
+Summer, Fall and Spring 2027 science and health internships and co-ops in the US, in lab and field science, research and healthcare. **803 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 30, 2026.
 
-Top cities: Livermore, Boston, North Chicago, New York City and Allston. Terms: Spring, Summer and Fall 2027, mostly 3, 4, 6 or 12 months long.
+Top cities: Livermore, Boston, New York City, North Chicago and Allston. Terms: Spring, Summer and Fall 2027, mostly 3, 4, 6 or 12 months long.
 
 ## New this week
 
@@ -25,14 +25,14 @@ New roles are added every day. Star this list to find it again, and so other stu
 
 | Category | Open roles | New this week |
 |:--|--:|--:|
-| [Science & Research](#science--research) | 542 | 10 |
+| [Science & Research](#science--research) | 544 | 10 |
 | [Healthcare](#healthcare) | 259 | 44 |
 
 Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2027), [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [business](https://github.com/coawp-com/US-Business-Internships-2027) and [finance](https://github.com/coawp-com/US-Finance-Internships-2027), or [science & health in Canada](https://github.com/coawp-com/Canadian-Science-Health-Internships-2027).
 
 ## Science & Research
 
-<sub>542 open roles</sub>
+<sub>544 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -425,6 +425,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | ↳ | Neuroscience TRC (PhD Candidates), Co-op | Allston, MA | — | Nov 3 | [Apply ↗](https://coawp.com/go/44a8f728-0990-4178-8296-7763565ad118?from=github-us-science-health) |
 | **Tepa** | Environmental GIS, Intern | Denver, CO<br><sub>Hybrid</sub> | Summer 2027<br><sub>3 months</sub> | Nov 3 | [Apply ↗](https://coawp.com/go/b091ebb5-3042-44ab-8694-9259bab94611?from=github-us-science-health) |
 | **Commonwealth Fusion Systems** | R&D Multiphysics Simulation, Intern | Somerville, MA | Spring, Summer 2027 | Nov 3 | [Apply ↗](https://coawp.com/go/2ba119b2-6f16-4a80-bdb1-df3586c56fca?from=github-us-science-health) |
+| **Marsh McLennan** | PhD, Intern | New York City, NY<br>Boston, MA<br><sub>Hybrid, +3 more</sub> | — | Nov 2 | [Apply ↗](https://coawp.com/go/a3d3bc1e-360e-474c-8262-b6cb66a77bb8?from=github-us-science-health) |
 | **Tepa** | Environmental Scientist, Intern | Sacramento, CA<br><sub>Hybrid</sub> | Summer 2027 | Nov 2 | [Apply ↗](https://coawp.com/go/c391ec77-0f74-459f-ac7f-b414b408a659?from=github-us-science-health) |
 | **Metalenz** | Meta-Optics, Intern | Boston, MA | Summer 2027 | Nov 2 | [Apply ↗](https://coawp.com/go/7b7082c1-471f-4092-a811-40b520663eb0?from=github-us-science-health) |
 | **The Federal Reserve System** | Undergraduate – Research Focus, Intern | Minneapolis, MN | Summer 2027<br><sub>3 months</sub> | Oct 31 | [Apply ↗](https://coawp.com/go/52c6fcd8-0550-4032-98f5-8988e82111c4?from=github-us-science-health) |
@@ -495,6 +496,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | ↳ | Soil Spectroscopy and Chemometrics, Co-op | Des Moines, IA | Summer 2027<br><sub>4 months</sub> | Oct 5 | [Apply ↗](https://coawp.com/go/59ec1851-ed34-4399-b6bc-6cb49d02de39?from=github-us-science-health) |
 | **Stantec** | Hydrogeologist Engineering – Energy & Resources, Intern | Denver, CO<br>Fort Collins, CO | Summer 2027 | Oct 5 | [Apply ↗](https://coawp.com/go/3defb6c6-35c4-46ce-86d6-6746bad4e2ee?from=github-us-science-health) |
 | **SGS** | Microbiology, Intern | Fairfield, NJ | 8 months | Oct 5 | [Apply ↗](https://coawp.com/go/fa73200c-4558-4e4a-8133-d03029455280?from=github-us-science-health) |
+| **Marsh McLennan** | Environmental Consulting and Risk Management, Intern | Charlotte, NC<br>Greensboro, NC<br><sub>Hybrid, +2 more</sub> | Summer 2027 | Oct 4 | [Apply ↗](https://coawp.com/go/32687206-f8cc-4cf8-86be-c824e8c1abf9?from=github-us-science-health) |
 | **Nutrien** | Retail Field – Agronomy, Intern | [Indiana](https://coawp.com/go/552e1e3c-03e3-4f0e-bf1d-8af3e2a13520?from=github-us-science-health)<br>[Pennsylvania](https://coawp.com/go/515db375-f8b6-4a1c-a0c5-52ef3dd73a5f?from=github-us-science-health) | Summer 2027 | Oct 4 | [Apply ↗](https://coawp.com/go/552e1e3c-03e3-4f0e-bf1d-8af3e2a13520?from=github-us-science-health) |
 | **Clean Harbors** | Receiving Technician, Intern | El Dorado, AR | Summer 2027 | Oct 1 | [Apply ↗](https://coawp.com/go/fd1363c1-46e9-4721-acc4-40ffddc08ffd?from=github-us-science-health) |
 | **Arkansas Children's** | Science, Intern | Little Rock, AR | Summer 2027 | Sep 30 | [Apply ↗](https://coawp.com/go/c454cbe6-1e4d-4678-8fae-2b6cb2092ace?from=github-us-science-health) |
