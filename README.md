@@ -2,7 +2,7 @@
 
 # US Science & Health Internships 2027
 
-Summer, Fall and Spring 2027 science and health internships and co-ops in the US, in lab and field science, research and healthcare. **805 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 31, 2026.
+Summer, Fall and Spring 2027 science and health internships and co-ops in the US, in lab and field science, research and healthcare. **806 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 31, 2026.
 
 Top cities: Livermore, Boston, New York City, North Chicago and Allston. Terms: Spring, Summer and Fall 2027, mostly 3, 4, 6 or 12 months long.
 
@@ -26,7 +26,7 @@ New roles are added every day. Star this list to find it again, and so other stu
 | Category | Open roles | New this week |
 |:--|--:|--:|
 | [Science & Research](#science--research) | 545 | 8 |
-| [Healthcare](#healthcare) | 260 | 44 |
+| [Healthcare](#healthcare) | 261 | 44 |
 
 Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2027), [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [business](https://github.com/coawp-com/US-Business-Internships-2027) and [finance](https://github.com/coawp-com/US-Finance-Internships-2027), or [science & health in Canada](https://github.com/coawp-com/Canadian-Science-Health-Internships-2027).
 
@@ -556,7 +556,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Healthcare
 
-<sub>260 open roles</sub>
+<sub>261 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -750,6 +750,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **UW Health** | Professional Student Nurse, Intern | Rockford, IL | Summer 2027 | Oct 31 | [Apply ↗](https://coawp.com/go/f83dfac8-d81c-4dd8-b84d-2b572d55a39c?from=github-us-science-health) |
 | **Walmart** | Pre Grad, Intern | Thornton, CO | — | Oct 28 | [Apply ↗](https://coawp.com/go/3feeeb44-0368-493e-8a07-5d53407cc0ae?from=github-us-science-health) |
 | **Regeneron Pharmaceuticals** | Clinical Trial Operations & Study Start-up, Intern | Tarrytown, NY<br>Armonk, NY<br><sub>+1 more</sub> | Summer 2027 | Oct 27 | [Apply ↗](https://coawp.com/go/868c81b9-cec1-4e48-a56a-32d19b2fef32?from=github-us-science-health) |
+| **Medtronic** | Associate Clinical Experience (ACE), Intern | Minnesota<br>Washington, DC<br><sub>Remote, +48 more</sub> | Summer 2027 | Oct 26 | [Apply ↗](https://coawp.com/go/12d23775-0882-4ddf-abb7-347f5ee1ee62?from=github-us-science-health) |
 | **Helpline Center** | Mental Health Services, Intern | Sioux Falls, SD | Fall 2027 | Oct 26 | [Apply ↗](https://coawp.com/go/b1cfbafe-a005-4342-95ed-76b8c8d1d91b?from=github-us-science-health) |
 | **State of Nebraska** | Public Health, Intern | Lincoln, NE | Summer 2027 | Oct 19 | [Apply ↗](https://coawp.com/go/62255f0e-dedd-464d-8441-2a903f5352e6?from=github-us-science-health) |
 | **Bellefaire JCB** | Behavioral Health Respite Care Provider, Intern | Shaker Heights, OH | Spring 2027 | Oct 18 | [Apply ↗](https://coawp.com/go/4cb96674-8e9c-421f-9981-9133fba1148f?from=github-us-science-health) |
