@@ -2,13 +2,13 @@
 
 # US Science & Health Internships 2027
 
-Summer, Fall and Spring 2027 science and health internships and co-ops in the US, in lab and field science, research and healthcare. **804 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 31, 2026.
+Summer, Fall and Spring 2027 science and health internships and co-ops in the US, in lab and field science, research and healthcare. **805 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 31, 2026.
 
 Top cities: Livermore, Boston, New York City, North Chicago and Allston. Terms: Spring, Summer and Fall 2027, mostly 3, 4, 6 or 12 months long.
 
 ## New this week
 
-<sub>The newest 8 of 52 added in the past 7 days</sub>
+<sub>The newest 8 of 53 added in the past 7 days</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -26,7 +26,7 @@ New roles are added every day. Star this list to find it again, and so other stu
 | Category | Open roles | New this week |
 |:--|--:|--:|
 | [Science & Research](#science--research) | 545 | 8 |
-| [Healthcare](#healthcare) | 259 | 44 |
+| [Healthcare](#healthcare) | 260 | 45 |
 
 Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2027), [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [business](https://github.com/coawp-com/US-Business-Internships-2027) and [finance](https://github.com/coawp-com/US-Finance-Internships-2027), or [science & health in Canada](https://github.com/coawp-com/Canadian-Science-Health-Internships-2027).
 
@@ -556,7 +556,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Healthcare
 
-<sub>259 open roles</sub>
+<sub>260 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -571,6 +571,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Intermountain Healthcare** | Nurse Extern, Intern | United States | — | Dec 29 | [Apply ↗](https://coawp.com/go/e73abe0e-ef8a-408c-be2c-cc497fb1fcd8?from=github-us-science-health) |
 | **Memorial Healthcare System** | Respiratory Therapist Extern | United States<br><sub>Remote</sub> | — | Dec 29 | [Apply ↗](https://coawp.com/go/aab05e53-ac9b-42cc-b826-d2de2c329d72?from=github-us-science-health) |
 | **MultiCare Health System** | Radiology Technician, Student | Olympia, WA | — | Dec 29 | [Apply ↗](https://coawp.com/go/1d69d846-9ae5-453a-84ed-d166f94b3007?from=github-us-science-health) |
+| **Saint Luke's** | Nursing – Medical Intermediate, Intern | Kansas City, MO | — | Dec 29 | [Apply ↗](https://coawp.com/go/bbb3507e-030a-41b6-ace0-aa0e582c307c?from=github-us-science-health) |
 | **Walmart** | Pharmacy Pre-Grad, Intern | [United States](https://coawp.com/go/20626cb1-f678-49e3-8fb0-bbd2c036dc80?from=github-us-science-health)<br>[Logansport, IN](https://coawp.com/go/3ddd334c-e8f6-4e8c-bf7f-78556b9733fe?from=github-us-science-health)<br>[Marquette, MI](https://coawp.com/go/c9ef9397-42c7-4f58-aea5-3e712fafd268?from=github-us-science-health)<br>[Hewitt, TX](https://coawp.com/go/7a750992-5299-4dfb-a078-279291e19684?from=github-us-science-health)<br><sub>[+16 more postings](https://coawp.com/?near=5128581&radius=country&field=science_health&company=walmart&q=%22Pharmacy%20Pre-Grad%2C%20Intern%22&utm_source=github&utm_medium=readme&utm_campaign=us-science-health)</sub> | — | Dec 29 | [Apply ↗](https://coawp.com/go/20626cb1-f678-49e3-8fb0-bbd2c036dc80?from=github-us-science-health) |
 | ↳ | Pharmacy Pre-Grad, Intern | [United States](https://coawp.com/go/d09fdf82-f47e-4774-a64a-9d5480aef83b?from=github-us-science-health)<br>[Marquette, MI](https://coawp.com/go/68c69d9e-8227-4cff-a183-1cc14c895c60?from=github-us-science-health)<br>[Seguin, TX](https://coawp.com/go/7e5e8d24-1df8-4c4b-b52b-02f61ae45ce8?from=github-us-science-health)<br>[Kankakee, IL](https://coawp.com/go/81402d75-0766-441e-ba7f-00f4b62a9d29?from=github-us-science-health)<br><sub>[+1 more posting](https://coawp.com/?near=5128581&radius=country&field=science_health&company=walmart&q=%22Pharmacy%20Pre-Grad%2C%20Intern%22&utm_source=github&utm_medium=readme&utm_campaign=us-science-health)</sub> | — | Dec 29 | [Apply ↗](https://coawp.com/go/d09fdf82-f47e-4774-a64a-9d5480aef83b?from=github-us-science-health) |
 | **WVUMedicine** | IR Tech Extern, Intern | United States | — | Dec 29 | [Apply ↗](https://coawp.com/go/a816fe3c-a6f7-4b71-b047-37162e6bdf4a?from=github-us-science-health) |
