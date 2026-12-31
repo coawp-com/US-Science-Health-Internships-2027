@@ -2,7 +2,7 @@
 
 # US Science & Health Internships 2027
 
-Summer, Fall and Spring 2027 science and health internships and co-ops in the US, in lab and field science, research and healthcare. **811 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 31, 2026.
+Summer, Fall and Spring 2027 science and health internships and co-ops in the US, in lab and field science, research and healthcare. **808 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 31, 2026.
 
 Top cities: Livermore, Boston, New York City, North Chicago and Allston. Terms: Spring, Summer and Fall 2027, mostly 3, 4, 6 or 12 months long.
 
@@ -26,7 +26,7 @@ New roles are added every day. Star this list to find it again, and so other stu
 | Category | Open roles | New this week |
 |:--|--:|--:|
 | [Science & Research](#science--research) | 547 | 9 |
-| [Healthcare](#healthcare) | 264 | 54 |
+| [Healthcare](#healthcare) | 261 | 54 |
 
 Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2027), [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [business](https://github.com/coawp-com/US-Business-Internships-2027) and [finance](https://github.com/coawp-com/US-Finance-Internships-2027), or [science & health in Canada](https://github.com/coawp-com/Canadian-Science-Health-Internships-2027).
 
@@ -558,7 +558,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Healthcare
 
-<sub>264 open roles</sub>
+<sub>261 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -630,7 +630,6 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **EHC** | Nurse Extern | [Town and Country, MO](https://coawp.com/go/3907e420-8c43-4b43-85a6-93b4fd774527?from=github-us-science-health)<br>[Fayetteville, AR](https://coawp.com/go/f318366d-5faf-426f-a6f9-db8f32b1a562?from=github-us-science-health)<br>[Johnston, RI](https://coawp.com/go/43c891f4-e094-47c5-88fa-c29d4bf99aff?from=github-us-science-health) | — | Dec 21 | [Apply ↗](https://coawp.com/go/3907e420-8c43-4b43-85a6-93b4fd774527?from=github-us-science-health) |
 | **The Wonderful Company** | Family Wellness, Intern<br><sub>Requires Spanish</sub> | Lost Hills, CA | Summer 2027 | Dec 21 | [Apply ↗](https://coawp.com/go/e6795e35-cf88-4a10-b93c-222faf9fee62?from=github-us-science-health) |
 | **Community Health Systems** | Student Nurse PRN – House Rotation, Intern | Fort Wayne, IN | — | Dec 21 | [Apply ↗](https://coawp.com/go/e05d687d-b34d-41b7-bb62-d1b44e7198b9?from=github-us-science-health) |
-| **Ascension** | Nurse – Medical ICU, Intern | Wichita, KS | — | Dec 21 | [Apply ↗](https://coawp.com/go/dc4c06dd-0d61-4be5-87b6-1883299b2d35?from=github-us-science-health) |
 | **Capital Health** | Patient Care, Intern | Pennington, NJ<br>Rockford, IL | — | Dec 20 | [Apply ↗](https://coawp.com/go/5686358a-9e9c-4015-a421-9654eca2b378?from=github-us-science-health) |
 | **Fresenius Medical Care** | Dietician Clinical Placement, Student | Dallas, TX | — | Dec 20 | [Apply ↗](https://coawp.com/go/689a9c95-bc44-4f9e-8534-bbe67d80dbdf?from=github-us-science-health) |
 | **Intermountain Healthcare** | Hospital Pharmacy, Intern | United States | — | Dec 20 | [Apply ↗](https://coawp.com/go/778d4d29-2c9d-4609-868b-c2456149d946?from=github-us-science-health) |
@@ -672,8 +671,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Yai** | Speech-Language Pathology Externship, Intern | New York City, NY | Spring 2027 | Dec 13 | [Apply ↗](https://coawp.com/go/ad6f34e5-92b6-43bf-930d-b42252dc6a2d?from=github-us-science-health) |
 | **NewYork-Presbyterian** | Nurse Extern | Westchester, FL | Summer 2027 | Dec 12 | [Apply ↗](https://coawp.com/go/6d0183bb-7262-4120-bdcb-e660ab35ea2a?from=github-us-science-health) |
 | **Northwestern Medicine** | Pre-Med Undergraduate Program, Intern | Chicago, IL | Summer 2027 | Dec 11 | [Apply ↗](https://coawp.com/go/3e413102-f0f9-43d3-9d9a-e74e7cb446b7?from=github-us-science-health) |
-| **Ascension** | Nurse – Ortho Neuro, Intern | Wichita, KS | — | Dec 11 | [Apply ↗](https://coawp.com/go/e4fdd0e4-749a-4b1e-b152-83738e9a38fc?from=github-us-science-health) |
-| ↳ | Nurse – Observation Telemetry, Intern | Wichita, KS | — | Dec 11 | [Apply ↗](https://coawp.com/go/90699cb6-3200-482e-afc1-c4962792f5c3?from=github-us-science-health) |
+| **Ascension** | Nurse – Observation Telemetry, Intern | Wichita, KS | — | Dec 11 | [Apply ↗](https://coawp.com/go/90699cb6-3200-482e-afc1-c4962792f5c3?from=github-us-science-health) |
 | **Northwestern Medicine** | Pre-Psychology Undergraduate Program, Intern | Chicago, IL<br><sub>Hybrid</sub> | Summer 2027 | Dec 11 | [Apply ↗](https://coawp.com/go/7b996214-f721-4655-a33b-f08687b5607a?from=github-us-science-health) |
 | **Mayo Clinic** | Clinical Exercise Physiologist – Cardiac, Intern | Rochester, MN | Summer 2027 | Dec 11 | [Apply ↗](https://coawp.com/go/30f84439-e161-4878-9426-f8c32abbae7c?from=github-us-science-health) |
 | **Northwestern Medicine** | Student Nurse Extern Program, Intern | Chicago, IL | Summer 2027 | Dec 11 | [Apply ↗](https://coawp.com/go/b3e7168d-6aad-4c4a-a0a4-d91783ee8b34?from=github-us-science-health) |
@@ -718,7 +716,6 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Rochester Regional Health** | Patient Care Tech – RN Nursing, Student | United States | Summer 2027 | Dec 2 | [Apply ↗](https://coawp.com/go/d25c0216-b2da-461b-b8ce-41dd6e427710?from=github-us-science-health) |
 | **Ascension** | Cath Lab Tech, Intern | Racine, WI | — | Dec 2 | [Apply ↗](https://coawp.com/go/4ccf6c2d-0e65-403f-b851-1556dc7010c9?from=github-us-science-health) |
 | **Henry Ford Health** | Respiratory Therapy Extern – EKG Services, Intern | Jackson, MI | — | Dec 2 | [Apply ↗](https://coawp.com/go/63a4c544-9b2b-47a4-8f00-10a407346369?from=github-us-science-health) |
-| **Northwell Health** | Registered Nurse – Chemo Therapy, Student | New Hyde Park, NY | — | Dec 1 | [Apply ↗](https://coawp.com/go/6a6af80b-5cb6-4e80-bc6c-6c7275010dab?from=github-us-science-health) |
 | **EBAC** | MSW Social Work, Intern | Hayward, CA | — | Dec 1 | [Apply ↗](https://coawp.com/go/ed0928c0-5515-488e-8ae7-dfb3990c5083?from=github-us-science-health) |
 | **Cincinnati Children’s Hospital and Medical Center** | Chaplain Resident, Intern | Burnet, TX | Fall 2027 | Nov 30 | [Apply ↗](https://coawp.com/go/87e7be58-e0a3-4fc1-91c4-db5fc92b1aa3?from=github-us-science-health) |
 | **Fenway Health** | Outpatient Psychotherapy Team, Intern | Boston, MA | Fall 2027 | Nov 30 | [Apply ↗](https://coawp.com/go/8fddd0f6-d143-4e79-b71f-b90d030e944a?from=github-us-science-health) |
