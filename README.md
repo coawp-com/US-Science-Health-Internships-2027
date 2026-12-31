@@ -8,15 +8,15 @@ Top cities: Livermore, Boston, New York City, North Chicago and Allston. Terms: 
 
 ## New this week
 
-<sub>The newest 9 of 57 added in the past 7 days</sub>
+<sub>The newest 10 of 59 added in the past 7 days</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Northwestern Medicine** | Pre-Physician Assistant Undergraduate Program, Intern | [Lake Forest, IL](https://coawp.com/go/76d7d44d-a4d6-4735-88ab-16ffcf593926?from=github-us-science-health)<br>[Chicago, IL](https://coawp.com/go/88cb06ae-c861-4ffd-b1e4-30440053957d?from=github-us-science-health) | Summer 2027 | Dec 31 | [Apply ↗](https://coawp.com/go/76d7d44d-a4d6-4735-88ab-16ffcf593926?from=github-us-science-health) |
 | **Northwell Health** | Registered Nurse (RN) – ED Holding, Student | Staten Island, NY | — | Dec 31 | [Apply ↗](https://coawp.com/go/d5a5bdbe-7cff-46cd-a9f0-99ccbc481309?from=github-us-science-health) |
 | **Instructional ABA Consultants** | Behavior Technician (RBT), Intern | [Naperville, IL](https://coawp.com/go/3afd7de2-409c-480c-952f-b13761b3e837?from=github-us-science-health)<br>[Des Plaines, IL](https://coawp.com/go/acacaabd-bca7-43c2-8ccb-5c3cdc37e0cd?from=github-us-science-health) | 6 months | Dec 30 | [Apply ↗](https://coawp.com/go/3afd7de2-409c-480c-952f-b13761b3e837?from=github-us-science-health) |
 | ↳ | Behavior Technician (RBT), Intern | Oak Lawn, IL | — | Dec 30 | [Apply ↗](https://coawp.com/go/9a0ce8d2-c702-42a5-99cf-dcea7d4c9cdc?from=github-us-science-health) |
 | **Albertsons** | Pharmacy, Intern | [Los Lunas, NM](https://coawp.com/go/3650d097-9417-412f-a98b-fdeb325af4c5?from=github-us-science-health)<br>[Santa Fe, NM](https://coawp.com/go/1d21780d-7335-4831-8682-927250ac6aac?from=github-us-science-health)<br>[Abilene, TX](https://coawp.com/go/1ae57831-ecc4-47d1-80d0-802fd789e1ff?from=github-us-science-health)<br>[Albuquerque, NM](https://coawp.com/go/b7094f42-1769-4b1f-bd25-b243b55d8acf?from=github-us-science-health) | — | Dec 30 | [Apply ↗](https://coawp.com/go/3650d097-9417-412f-a98b-fdeb325af4c5?from=github-us-science-health) |
-| **Northwell Health** | Registered Nurse – Blood Bank, Student | Manhasset, NY | — | Dec 30 | [Apply ↗](https://coawp.com/go/00be41d4-a3dd-4343-9d2b-9a52bb1ca5e6?from=github-us-science-health) |
 
 New roles are added every day. Star this list to find it again, and so other students can find it too. Part of **[US Internships 2027](https://github.com/coawp-com/US-Internships-2027)**, the list of every field.
 
@@ -26,7 +26,7 @@ New roles are added every day. Star this list to find it again, and so other stu
 | Category | Open roles | New this week |
 |:--|--:|--:|
 | [Science & Research](#science--research) | 545 | 8 |
-| [Healthcare](#healthcare) | 261 | 49 |
+| [Healthcare](#healthcare) | 261 | 51 |
 
 Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2027), [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [business](https://github.com/coawp-com/US-Business-Internships-2027) and [finance](https://github.com/coawp-com/US-Finance-Internships-2027), or [science & health in Canada](https://github.com/coawp-com/Canadian-Science-Health-Internships-2027).
 
@@ -560,6 +560,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Northwestern Medicine** | Pre-Physician Assistant Undergraduate Program, Intern | [Lake Forest, IL](https://coawp.com/go/76d7d44d-a4d6-4735-88ab-16ffcf593926?from=github-us-science-health)<br>[Chicago, IL](https://coawp.com/go/88cb06ae-c861-4ffd-b1e4-30440053957d?from=github-us-science-health) | Summer 2027 | Dec 31 | [Apply ↗](https://coawp.com/go/76d7d44d-a4d6-4735-88ab-16ffcf593926?from=github-us-science-health) |
 | **Northwell Health** | Registered Nurse (RN) – ED Holding, Student | Staten Island, NY | — | Dec 31 | [Apply ↗](https://coawp.com/go/d5a5bdbe-7cff-46cd-a9f0-99ccbc481309?from=github-us-science-health) |
 | **Instructional ABA Consultants** | Behavior Technician (RBT), Intern | [Naperville, IL](https://coawp.com/go/3afd7de2-409c-480c-952f-b13761b3e837?from=github-us-science-health)<br>[Des Plaines, IL](https://coawp.com/go/acacaabd-bca7-43c2-8ccb-5c3cdc37e0cd?from=github-us-science-health) | 6 months | Dec 30 | [Apply ↗](https://coawp.com/go/3afd7de2-409c-480c-952f-b13761b3e837?from=github-us-science-health) |
 | ↳ | Behavior Technician (RBT), Intern | Oak Lawn, IL | — | Dec 30 | [Apply ↗](https://coawp.com/go/9a0ce8d2-c702-42a5-99cf-dcea7d4c9cdc?from=github-us-science-health) |
@@ -670,8 +671,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | ↳ | Nurse – Observation Telemetry, Intern | Wichita, KS | — | Dec 11 | [Apply ↗](https://coawp.com/go/90699cb6-3200-482e-afc1-c4962792f5c3?from=github-us-science-health) |
 | **Northwestern Medicine** | Pre-Psychology Undergraduate Program, Intern | Chicago, IL<br><sub>Hybrid</sub> | Summer 2027 | Dec 11 | [Apply ↗](https://coawp.com/go/7b996214-f721-4655-a33b-f08687b5607a?from=github-us-science-health) |
 | **Mayo Clinic** | Clinical Exercise Physiologist – Cardiac, Intern | Rochester, MN | Summer 2027 | Dec 11 | [Apply ↗](https://coawp.com/go/30f84439-e161-4878-9426-f8c32abbae7c?from=github-us-science-health) |
-| **Northwestern Medicine** | Pre-Physician Assistant Undergraduate Program, Intern | [Chicago, IL](https://coawp.com/go/e060afb7-eb6b-4e0f-a030-62f3bd1ae5ce?from=github-us-science-health)<br>[Lake Forest, IL](https://coawp.com/go/0e16a679-fbb1-448e-b19f-2e36afc8be1d?from=github-us-science-health) | Summer 2027 | Dec 11 | [Apply ↗](https://coawp.com/go/e060afb7-eb6b-4e0f-a030-62f3bd1ae5ce?from=github-us-science-health) |
-| ↳ | Student Nurse Extern Program, Intern | Chicago, IL | Summer 2027 | Dec 11 | [Apply ↗](https://coawp.com/go/b3e7168d-6aad-4c4a-a0a4-d91783ee8b34?from=github-us-science-health) |
+| **Northwestern Medicine** | Student Nurse Extern Program, Intern | Chicago, IL | Summer 2027 | Dec 11 | [Apply ↗](https://coawp.com/go/b3e7168d-6aad-4c4a-a0a4-d91783ee8b34?from=github-us-science-health) |
 | ↳ | Student Nurse Program, Intern | Chicago, IL | Summer 2027 | Dec 11 | [Apply ↗](https://coawp.com/go/97101553-c5f1-4bbd-8249-981362b86acf?from=github-us-science-health) |
 | **Moffitt Cancer Center** | Inpatient Social Worker, Intern | Magnolia, AR | — | Dec 10 | [Apply ↗](https://coawp.com/go/825e9de2-d077-4287-947b-fb7ccdc4afd5?from=github-us-science-health) |
 | **Ascension** | Imaging, Intern | [Evansville, IN](https://coawp.com/go/9a4f6fd6-6d98-499b-b4a8-576e90a6a4e5?from=github-us-science-health)<br>[Wichita, KS](https://coawp.com/go/1becd925-067d-4b37-bc8c-2291f178fcdd?from=github-us-science-health) | — | Dec 10 | [Apply ↗](https://coawp.com/go/9a4f6fd6-6d98-499b-b4a8-576e90a6a4e5?from=github-us-science-health) |
