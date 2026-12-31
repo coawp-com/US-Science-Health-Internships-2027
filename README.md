@@ -2,21 +2,21 @@
 
 # US Science & Health Internships 2027
 
-Summer, Fall and Spring 2027 science and health internships and co-ops in the US, in lab and field science, research and healthcare. **805 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 31, 2026.
+Summer, Fall and Spring 2027 science and health internships and co-ops in the US, in lab and field science, research and healthcare. **806 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 31, 2026.
 
 Top cities: Livermore, Boston, New York City, North Chicago and Allston. Terms: Spring, Summer and Fall 2027, mostly 3, 4, 6 or 12 months long.
 
 ## New this week
 
-<sub>The newest 9 of 56 added in the past 7 days</sub>
+<sub>The newest 9 of 57 added in the past 7 days</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Northwell Health** | Registered Nurse (RN) – ED Holding, Student | Staten Island, NY | — | Dec 31 | [Apply ↗](https://coawp.com/go/d5a5bdbe-7cff-46cd-a9f0-99ccbc481309?from=github-us-science-health) |
 | **Instructional ABA Consultants** | Behavior Technician (RBT), Intern | [Naperville, IL](https://coawp.com/go/3afd7de2-409c-480c-952f-b13761b3e837?from=github-us-science-health)<br>[Des Plaines, IL](https://coawp.com/go/acacaabd-bca7-43c2-8ccb-5c3cdc37e0cd?from=github-us-science-health) | 6 months | Dec 30 | [Apply ↗](https://coawp.com/go/3afd7de2-409c-480c-952f-b13761b3e837?from=github-us-science-health) |
 | ↳ | Behavior Technician (RBT), Intern | Oak Lawn, IL | — | Dec 30 | [Apply ↗](https://coawp.com/go/9a0ce8d2-c702-42a5-99cf-dcea7d4c9cdc?from=github-us-science-health) |
 | **Albertsons** | Pharmacy, Intern | [Los Lunas, NM](https://coawp.com/go/3650d097-9417-412f-a98b-fdeb325af4c5?from=github-us-science-health)<br>[Santa Fe, NM](https://coawp.com/go/1d21780d-7335-4831-8682-927250ac6aac?from=github-us-science-health)<br>[Abilene, TX](https://coawp.com/go/1ae57831-ecc4-47d1-80d0-802fd789e1ff?from=github-us-science-health)<br>[Albuquerque, NM](https://coawp.com/go/b7094f42-1769-4b1f-bd25-b243b55d8acf?from=github-us-science-health) | — | Dec 30 | [Apply ↗](https://coawp.com/go/3650d097-9417-412f-a98b-fdeb325af4c5?from=github-us-science-health) |
 | **Northwell Health** | Registered Nurse – Blood Bank, Student | Manhasset, NY | — | Dec 30 | [Apply ↗](https://coawp.com/go/00be41d4-a3dd-4343-9d2b-9a52bb1ca5e6?from=github-us-science-health) |
-| ↳ | Registered Nurse – Med Surg, Student | Manhasset, NY | — | Dec 30 | [Apply ↗](https://coawp.com/go/77f6426c-284d-45ef-bd50-0bad99730f3e?from=github-us-science-health) |
 
 New roles are added every day. Star this list to find it again, and so other students can find it too. Part of **[US Internships 2027](https://github.com/coawp-com/US-Internships-2027)**, the list of every field.
 
@@ -26,7 +26,7 @@ New roles are added every day. Star this list to find it again, and so other stu
 | Category | Open roles | New this week |
 |:--|--:|--:|
 | [Science & Research](#science--research) | 545 | 8 |
-| [Healthcare](#healthcare) | 260 | 48 |
+| [Healthcare](#healthcare) | 261 | 49 |
 
 Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2027), [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [business](https://github.com/coawp-com/US-Business-Internships-2027) and [finance](https://github.com/coawp-com/US-Finance-Internships-2027), or [science & health in Canada](https://github.com/coawp-com/Canadian-Science-Health-Internships-2027).
 
@@ -556,10 +556,11 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Healthcare
 
-<sub>260 open roles</sub>
+<sub>261 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Northwell Health** | Registered Nurse (RN) – ED Holding, Student | Staten Island, NY | — | Dec 31 | [Apply ↗](https://coawp.com/go/d5a5bdbe-7cff-46cd-a9f0-99ccbc481309?from=github-us-science-health) |
 | **Instructional ABA Consultants** | Behavior Technician (RBT), Intern | [Naperville, IL](https://coawp.com/go/3afd7de2-409c-480c-952f-b13761b3e837?from=github-us-science-health)<br>[Des Plaines, IL](https://coawp.com/go/acacaabd-bca7-43c2-8ccb-5c3cdc37e0cd?from=github-us-science-health) | 6 months | Dec 30 | [Apply ↗](https://coawp.com/go/3afd7de2-409c-480c-952f-b13761b3e837?from=github-us-science-health) |
 | ↳ | Behavior Technician (RBT), Intern | Oak Lawn, IL | — | Dec 30 | [Apply ↗](https://coawp.com/go/9a0ce8d2-c702-42a5-99cf-dcea7d4c9cdc?from=github-us-science-health) |
 | **Albertsons** | Pharmacy, Intern | [Los Lunas, NM](https://coawp.com/go/3650d097-9417-412f-a98b-fdeb325af4c5?from=github-us-science-health)<br>[Santa Fe, NM](https://coawp.com/go/1d21780d-7335-4831-8682-927250ac6aac?from=github-us-science-health)<br>[Abilene, TX](https://coawp.com/go/1ae57831-ecc4-47d1-80d0-802fd789e1ff?from=github-us-science-health)<br>[Albuquerque, NM](https://coawp.com/go/b7094f42-1769-4b1f-bd25-b243b55d8acf?from=github-us-science-health)<br><sub>[+2 more postings](https://coawp.com/?near=5128581&radius=country&field=science_health&company=albertsons&q=%22Pharmacy%2C%20Intern%22&utm_source=github&utm_medium=readme&utm_campaign=us-science-health)</sub> | — | Dec 30 | [Apply ↗](https://coawp.com/go/3650d097-9417-412f-a98b-fdeb325af4c5?from=github-us-science-health) |
