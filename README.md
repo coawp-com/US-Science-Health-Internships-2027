@@ -2,7 +2,7 @@
 
 # US Science & Health Internships 2027
 
-Summer, Fall and Spring 2027 science and health internships and co-ops in the US, in lab and field science, research and healthcare. **803 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 30, 2026.
+Summer, Fall and Spring 2027 science and health internships and co-ops in the US, in lab and field science, research and healthcare. **806 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 30, 2026.
 
 Top cities: Livermore, Boston, New York City, North Chicago and Allston. Terms: Spring, Summer and Fall 2027, mostly 3, 4, 6 or 12 months long.
 
@@ -25,14 +25,14 @@ New roles are added every day. Star this list to find it again, and so other stu
 
 | Category | Open roles | New this week |
 |:--|--:|--:|
-| [Science & Research](#science--research) | 544 | 10 |
-| [Healthcare](#healthcare) | 259 | 44 |
+| [Science & Research](#science--research) | 546 | 10 |
+| [Healthcare](#healthcare) | 260 | 44 |
 
 Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2027), [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [business](https://github.com/coawp-com/US-Business-Internships-2027) and [finance](https://github.com/coawp-com/US-Finance-Internships-2027), or [science & health in Canada](https://github.com/coawp-com/Canadian-Science-Health-Internships-2027).
 
 ## Science & Research
 
-<sub>544 open roles</sub>
+<sub>546 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -502,6 +502,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Arkansas Children's** | Science, Intern | Little Rock, AR | Summer 2027 | Sep 30 | [Apply ↗](https://coawp.com/go/c454cbe6-1e4d-4678-8fae-2b6cb2092ace?from=github-us-science-health) |
 | **Sanofi** | Opportunities, Intern | Framingham, MA | Summer 2027 | Sep 30 | [Apply ↗](https://coawp.com/go/50f4354f-7df0-4157-ac3b-8b39bdbce2c8?from=github-us-science-health) |
 | ↳ | Opportunities, Intern | Morristown, NJ | Summer 2027 | Sep 30 | [Apply ↗](https://coawp.com/go/be887768-2428-4f52-ba69-a1b70a3d9b99?from=github-us-science-health) |
+| **Saputo** | R & D, Intern | [Waupun, WI](https://coawp.com/go/9b21e7d8-461c-423b-b32e-91233669002f?from=github-us-science-health)<br>[White Bear Lake, MN](https://coawp.com/go/a3a27d5a-75af-4198-897e-9e6601d3582b?from=github-us-science-health) | — | Sep 29 | [Apply ↗](https://coawp.com/go/9b21e7d8-461c-423b-b32e-91233669002f?from=github-us-science-health) |
 | **Virginia Green** | Turf Management, Intern | Richmond, VA | — | Sep 29 | [Apply ↗](https://coawp.com/go/74b3d51d-e331-4d39-83dd-aefca46b5429?from=github-us-science-health) |
 | **Kinross Gold** | Underground Geology, Intern | Nevada | — | Sep 28 | [Apply ↗](https://coawp.com/go/cfe045b5-87a4-4366-b513-d22d5be05cea?from=github-us-science-health) |
 | **Moderna** | Infectious Disease Epidemiology, Intern | Cambridge, MA<br>United States | Summer 2027 | Sep 28 | [Apply ↗](https://coawp.com/go/d9b61a98-9840-4d00-bb42-ce053d610db7?from=github-us-science-health) |
@@ -555,7 +556,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Healthcare
 
-<sub>259 open roles</sub>
+<sub>260 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -754,6 +755,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Bellefaire JCB** | Behavioral Health Respite Care Provider, Intern | Shaker Heights, OH | Spring 2027 | Oct 18 | [Apply ↗](https://coawp.com/go/4cb96674-8e9c-421f-9981-9133fba1148f?from=github-us-science-health) |
 | **Zoetis** | Laboratory Animal Veterinarian and Behavior, Intern | Kalamazoo, MI | — | Oct 8 | [Apply ↗](https://coawp.com/go/d7bd9099-4e23-474d-b65e-2d710aa854a7?from=github-us-science-health) |
 | **Emergent Holdings** | Pharmacy Services, Intern | United States<br><sub>Remote</sub> | Summer 2027 | Oct 8 | [Apply ↗](https://coawp.com/go/926a70c0-766e-4644-a128-c40db2d5b6d9?from=github-us-science-health) |
+| **Elanco** | Beef Veterinarian – Farm Animal, Intern | United States | Summer 2027 | Oct 1 | [Apply ↗](https://coawp.com/go/11cf9dcf-66c2-4a41-9eba-1fac9633ec03?from=github-us-science-health) |
 | **Bellefaire JCB** | The Educational and Mental Health Alliance (TEAM), Intern | Shaker Heights, OH | Spring 2027 | Sep 15 | [Apply ↗](https://coawp.com/go/092833d0-0ae1-43c2-8535-997aac4d9ce4?from=github-us-science-health) |
 | ↳ | Care Coordinator, Intern | Medina, OH | Spring 2027 | Sep 1 | [Apply ↗](https://coawp.com/go/022f6a32-1b21-4079-9500-20f27a2669b6?from=github-us-science-health) |
 | **Rogers Behavioral Health** | Experiential Therapist, Intern | Oconomowoc, WI<br>West Allis, WI<br><sub>+1 more</sub> | Summer 2027 | Aug 31 | [Apply ↗](https://coawp.com/go/0deeff5e-bebb-4a35-9d4c-efc545781179?from=github-us-science-health) |
