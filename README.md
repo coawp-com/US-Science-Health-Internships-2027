@@ -2,13 +2,13 @@
 
 # US Science & Health Internships 2027
 
-Summer, Fall and Spring 2027 science and health internships and co-ops in the US, in lab and field science, research and healthcare. **809 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Jan 1, 2027.
+Summer, Fall and Spring 2027 science and health internships and co-ops in the US, in lab and field science, research and healthcare. **810 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Jan 1, 2027.
 
 Top cities: Livermore, Boston, New York City, North Chicago and Allston. Terms: Spring, Summer and Fall 2027, mostly 3, 4, 6 or 12 months long.
 
 ## New this week
 
-<sub>The newest 5 of 69 added in the past 7 days</sub>
+<sub>The newest 5 of 70 added in the past 7 days</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -26,7 +26,7 @@ New roles are added every day. Star this list to find it again, and so other stu
 | Category | Open roles | New this week |
 |:--|--:|--:|
 | [Science & Research](#science--research) | 552 | 10 |
-| [Healthcare](#healthcare) | 257 | 59 |
+| [Healthcare](#healthcare) | 258 | 60 |
 
 Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2027), [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [business](https://github.com/coawp-com/US-Business-Internships-2027) and [finance](https://github.com/coawp-com/US-Finance-Internships-2027), or [science & health in Canada](https://github.com/coawp-com/Canadian-Science-Health-Internships-2027).
 
@@ -563,7 +563,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Healthcare
 
-<sub>257 open roles</sub>
+<sub>258 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -598,7 +598,8 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Community Health Systems** | Nurse, Intern | [Dothan, AL](https://coawp.com/go/32927e0c-8d61-4326-aeae-a9f618bd0dc0?from=github-us-science-health)<br>[Birmingham, AL](https://coawp.com/go/81aa92df-1ae3-46b6-a920-73a45013920c?from=github-us-science-health)<br>[Carlsbad, NM](https://coawp.com/go/8d1a85ca-74ab-4f9d-b6a5-89fcca5a7a4c?from=github-us-science-health)<br>[Gadsden, AL](https://coawp.com/go/716bb5a5-8711-4369-b6f9-9ac228a57c63?from=github-us-science-health)<br><sub>[+2 more postings](https://coawp.com/?near=5128581&radius=country&field=science_health&company=community-health-systems&q=%22Nurse%2C%20Intern%22&utm_source=github&utm_medium=readme&utm_campaign=us-science-health)</sub> | — | Dec 29 | [Apply ↗](https://coawp.com/go/32927e0c-8d61-4326-aeae-a9f618bd0dc0?from=github-us-science-health) |
 | **Lifepoint Health** | Nurse Extern, Intern | Maysville, KY | — | Dec 29 | [Apply ↗](https://coawp.com/go/f8da8712-92cc-4fe8-93fe-6f42aee482dc?from=github-us-science-health) |
 | **Centene** | Member Outreach Undergraduate, Intern | Florida<br><sub>Remote</sub> | — | Dec 28 | [Apply ↗](https://coawp.com/go/7e09c6ad-2f88-4e48-93e6-dd2e9970f9ad?from=github-us-science-health) |
-| **CenterWell** | Pharmacy Technician, Intern | Phoenix, AZ | — | Dec 28 | [Apply ↗](https://coawp.com/go/191acb90-b094-4615-b15e-e32605d39201?from=github-us-science-health) |
+| **CenterWell** | Extern – Internal Medicine Clerkship, Intern | Missouri | — | Dec 28 | [Apply ↗](https://coawp.com/go/36eb2d8d-48b6-45c3-8b54-a59a6258e4fb?from=github-us-science-health) |
+| ↳ | Pharmacy Technician, Intern | Phoenix, AZ | — | Dec 28 | [Apply ↗](https://coawp.com/go/191acb90-b094-4615-b15e-e32605d39201?from=github-us-science-health) |
 | **Cleveland Clinic** | Pharmacy, Intern | Akron, OH | — | Dec 28 | [Apply ↗](https://coawp.com/go/3035856c-2f36-4160-af65-e60bc6792862?from=github-us-science-health) |
 | **Corewell Health** | Cardiac Progressive Nurse, Student | Saint Joseph, MI | — | Dec 28 | [Apply ↗](https://coawp.com/go/020c6565-9ec4-4416-8bca-c8307043d4bd?from=github-us-science-health) |
 | **CVS Health** | Pharmacy, Intern | [Anaheim, CA](https://coawp.com/go/87088b4c-b6ee-45c8-a8c8-73f2c0dfa5e7?from=github-us-science-health)<br>[Elk Grove, CA](https://coawp.com/go/bd3c9ab6-e1a7-48a2-8371-199a66f7820d?from=github-us-science-health)<br>[Costa Mesa, CA](https://coawp.com/go/bd87d045-73ba-40e2-a847-5ae283249753?from=github-us-science-health)<br>[Galt, CA](https://coawp.com/go/a391bc4a-a235-4503-bae1-39c25c908642?from=github-us-science-health) | — | Dec 28 | [Apply ↗](https://coawp.com/go/87088b4c-b6ee-45c8-a8c8-73f2c0dfa5e7?from=github-us-science-health) |
