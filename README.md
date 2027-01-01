@@ -2,13 +2,13 @@
 
 # US Science & Health Internships 2027
 
-Summer, Fall and Spring 2027 science and health internships and co-ops in the US, in lab and field science, research and healthcare. **799 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Jan 1, 2027.
+Summer, Fall and Spring 2027 science and health internships and co-ops in the US, in lab and field science, research and healthcare. **800 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Jan 1, 2027.
 
 Top cities: Livermore, Boston, New York City, North Chicago and Allston. Terms: Spring, Summer and Fall 2027, mostly 3, 4, 6 or 12 months long.
 
 ## New this week
 
-<sub>The newest 6 of 62 added in the past 7 days</sub>
+<sub>The newest 6 of 63 added in the past 7 days</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -26,7 +26,7 @@ New roles are added every day. Star this list to find it again, and so other stu
 | Category | Open roles | New this week |
 |:--|--:|--:|
 | [Science & Research](#science--research) | 550 | 8 |
-| [Healthcare](#healthcare) | 249 | 54 |
+| [Healthcare](#healthcare) | 250 | 55 |
 
 Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2027), [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [business](https://github.com/coawp-com/US-Business-Internships-2027) and [finance](https://github.com/coawp-com/US-Finance-Internships-2027), or [science & health in Canada](https://github.com/coawp-com/Canadian-Science-Health-Internships-2027).
 
@@ -561,7 +561,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Healthcare
 
-<sub>249 open roles</sub>
+<sub>250 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -570,6 +570,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Ascension** | Imaging, Intern | [Milwaukee, WI](https://coawp.com/go/c2b78e98-4fe3-455e-84c4-994ce4de7c97?from=github-us-science-health)<br>[Evansville, IN](https://coawp.com/go/9a4f6fd6-6d98-499b-b4a8-576e90a6a4e5?from=github-us-science-health)<br>[Wichita, KS](https://coawp.com/go/1becd925-067d-4b37-bc8c-2291f178fcdd?from=github-us-science-health) | — | Dec 31 | [Apply ↗](https://coawp.com/go/c2b78e98-4fe3-455e-84c4-994ce4de7c97?from=github-us-science-health) |
 | **Northwestern Medicine** | Pre-Physician Assistant Undergraduate Program, Intern | [Lake Forest, IL](https://coawp.com/go/76d7d44d-a4d6-4735-88ab-16ffcf593926?from=github-us-science-health)<br>[Chicago, IL](https://coawp.com/go/88cb06ae-c861-4ffd-b1e4-30440053957d?from=github-us-science-health) | Summer 2027 | Dec 31 | [Apply ↗](https://coawp.com/go/76d7d44d-a4d6-4735-88ab-16ffcf593926?from=github-us-science-health) |
 | **Northwell Health** | Registered Nurse (RN) – ED Holding, Student | Staten Island, NY | — | Dec 31 | [Apply ↗](https://coawp.com/go/d5a5bdbe-7cff-46cd-a9f0-99ccbc481309?from=github-us-science-health) |
+| **Geisinger** | Medical Assistant – Paid Training Program, Intern | Pennsylvania | — | Dec 30 | [Apply ↗](https://coawp.com/go/0f77a212-c4ee-4fcb-9283-ffd437b752d4?from=github-us-science-health) |
 | **Hy-Vee** | Retail Pharmacy, Intern | [Iowa City, IA](https://coawp.com/go/4747b1e0-f175-4064-b21c-b1ae46e83077?from=github-us-science-health)<br>[Lawrence, KS](https://coawp.com/go/b2b923ee-5221-4e63-b2c1-41e7bbe32d04?from=github-us-science-health)<br>[Cedar Rapids, IA](https://coawp.com/go/e8317ec6-fe7f-43c5-8b4b-a6dc24ca995d?from=github-us-science-health) | — | Dec 30 | [Apply ↗](https://coawp.com/go/4747b1e0-f175-4064-b21c-b1ae46e83077?from=github-us-science-health) |
 | **Instructional ABA Consultants** | Behavior Technician (RBT), Intern | [Naperville, IL](https://coawp.com/go/3afd7de2-409c-480c-952f-b13761b3e837?from=github-us-science-health)<br>[Des Plaines, IL](https://coawp.com/go/acacaabd-bca7-43c2-8ccb-5c3cdc37e0cd?from=github-us-science-health) | 6 months | Dec 30 | [Apply ↗](https://coawp.com/go/3afd7de2-409c-480c-952f-b13761b3e837?from=github-us-science-health) |
 | ↳ | Behavior Technician (RBT), Intern | Oak Lawn, IL | — | Dec 30 | [Apply ↗](https://coawp.com/go/9a0ce8d2-c702-42a5-99cf-dcea7d4c9cdc?from=github-us-science-health) |
