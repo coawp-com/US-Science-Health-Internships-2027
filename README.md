@@ -2,7 +2,7 @@
 
 # US Science & Health Internships 2027
 
-Summer, Fall and Spring 2027 science and health internships and co-ops in the US, in lab and field science, research and healthcare. **809 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Jan 1, 2027.
+Summer, Fall and Spring 2027 science and health internships and co-ops in the US, in lab and field science, research and healthcare. **814 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Jan 1, 2027.
 
 Top cities: Livermore, Boston, New York City, North Chicago and Allston. Terms: Spring, Summer and Fall 2027, mostly 3, 4, 6 or 12 months long.
 
@@ -25,14 +25,14 @@ New roles are added every day. Star this list to find it again, and so other stu
 
 | Category | Open roles | New this week |
 |:--|--:|--:|
-| [Science & Research](#science--research) | 547 | 8 |
+| [Science & Research](#science--research) | 552 | 8 |
 | [Healthcare](#healthcare) | 262 | 55 |
 
 Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2027), [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [business](https://github.com/coawp-com/US-Business-Internships-2027) and [finance](https://github.com/coawp-com/US-Finance-Internships-2027), or [science & health in Canada](https://github.com/coawp-com/Canadian-Science-Health-Internships-2027).
 
 ## Science & Research
 
-<sub>547 open roles</sub>
+<sub>552 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -316,6 +316,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | ↳ | Underwater Anthropology, Intern | Juneau, AK | Summer 2027 | Dec 1 | [Apply ↗](https://coawp.com/go/c74bce96-9c3f-416a-a57b-3bfb96c7c90e?from=github-us-science-health) |
 | **Argonne National Laboratory** | Graduate Research Aide – Nuclear Engineering | Lemont, IL<br>United States | — | Nov 30 | [Apply ↗](https://coawp.com/go/c180412a-31cd-4407-96af-66a72c9bc50d?from=github-us-science-health) |
 | **GE Aerospace** | Research – Enterprise Optimization, Intern | Niskayuna, NY | Summer 2027 | Nov 30 | [Apply ↗](https://coawp.com/go/7008344a-1a98-46e7-97d2-bde4425d73b5?from=github-us-science-health) |
+| **HNTB** | Environmental, Intern | Atlanta, GA | Summer 2027 | Nov 30 | [Apply ↗](https://coawp.com/go/66f66be7-07d3-4a34-a2bd-c160a01f23e1?from=github-us-science-health) |
 | **Organon** | Chemistry Graduate, Intern | Pennsylvania | Summer 2027 | Nov 30 | [Apply ↗](https://coawp.com/go/3b028070-11d9-4473-be3a-7745cd7ce9cc?from=github-us-science-health) |
 | ↳ | Chemistry Undergraduate, Intern | Pennsylvania | Summer 2027 | Nov 30 | [Apply ↗](https://coawp.com/go/8e640ad5-acfd-4e40-8c15-b82b424a4fe9?from=github-us-science-health) |
 | **Simons Foundation** | Biomolecular Design, Intern | New York City, NY | Summer 2027 | Nov 30 | [Apply ↗](https://coawp.com/go/0a1e1c06-1f0a-4583-8ba5-7d61794034ac?from=github-us-science-health) |
@@ -441,6 +442,10 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **GTI Energy** | Emissions Management, Intern | Des Plaines, IL | Summer 2027 | Oct 27 | [Apply ↗](https://coawp.com/go/6140d740-e458-46ac-96db-d0bcf0b71526?from=github-us-science-health) |
 | **Carpenter Technology** | R&D Materials Characterization, Intern | Reading, PA | Summer 2027 | Oct 27 | [Apply ↗](https://coawp.com/go/148cd09e-f923-489b-a263-b098988d7bcc?from=github-us-science-health) |
 | **Regeneron Pharmaceuticals** | Clinical Science, Medical Monitoring & Health Econ., Intern | Tarrytown, NY<br>Sleepy Hollow, NY<br><sub>+1 more</sub> | Summer 2027 | Oct 27 | [Apply ↗](https://coawp.com/go/1c6f7d15-5569-4c29-9b7d-99471ab3e402?from=github-us-science-health) |
+| ↳ | Process Sciences – Downstream Purification Support, Intern | Rensselaer, NY | Summer 2027 | Oct 27 | [Apply ↗](https://coawp.com/go/7197a68d-3c4f-4572-8b6f-772074bbe585?from=github-us-science-health) |
+| ↳ | Process Sciences – Upstream Biomanufacturing Support, Intern | Rensselaer, NY | Summer 2027 | Oct 27 | [Apply ↗](https://coawp.com/go/cb92181e-efa1-420e-b7f1-652edc5cee0d?from=github-us-science-health) |
+| ↳ | Quality Control – Laboratory Sciences, Intern | Rensselaer, NY | Summer 2027 | Oct 27 | [Apply ↗](https://coawp.com/go/f1089ca7-e3ab-4101-bcd2-bd6cc102f0dd?from=github-us-science-health) |
+| ↳ | Research Core Facilities – Lab Automation, Intern | Tarrytown, NY | Summer 2027 | Oct 27 | [Apply ↗](https://coawp.com/go/46d5c8de-cd4a-44fc-96dc-3973b62c4de3?from=github-us-science-health) |
 | **Commonwealth Fusion Systems** | Plasma Physics, Intern | Devens, MA | Summer 2027 | Oct 27 | [Apply ↗](https://coawp.com/go/3d2c45eb-5d3f-4593-aaa0-6aa75c4ba3bf?from=github-us-science-health) |
 | **WSP** | Geology, Intern | Mount Laurel, NJ | Summer 2027<br><sub>3 months</sub> | Oct 27 | [Apply ↗](https://coawp.com/go/dc046bbb-6bd7-40dc-bc78-1f693a47a0db?from=github-us-science-health) |
 | **BP** | Seismic Imaging Technology, Intern | Houston, TX<br><sub>Hybrid</sub> | Summer 2027<br><sub>3 months</sub> | Oct 26 | [Apply ↗](https://coawp.com/go/68e4a2ad-a77d-4975-8f9c-7b3a4e48270a?from=github-us-science-health) |
