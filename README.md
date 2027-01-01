@@ -2,7 +2,7 @@
 
 # US Science & Health Internships 2027
 
-Summer, Fall and Spring 2027 science and health internships and co-ops in the US, in lab and field science, research and healthcare. **801 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Jan 1, 2027.
+Summer, Fall and Spring 2027 science and health internships and co-ops in the US, in lab and field science, research and healthcare. **799 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Jan 1, 2027.
 
 Top cities: Livermore, Boston, New York City, North Chicago and Allston. Terms: Spring, Summer and Fall 2027, mostly 3, 4, 6 or 12 months long.
 
@@ -25,14 +25,14 @@ New roles are added every day. Star this list to find it again, and so other stu
 
 | Category | Open roles | New this week |
 |:--|--:|--:|
-| [Science & Research](#science--research) | 551 | 8 |
-| [Healthcare](#healthcare) | 250 | 54 |
+| [Science & Research](#science--research) | 550 | 8 |
+| [Healthcare](#healthcare) | 249 | 54 |
 
 Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2027), [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [business](https://github.com/coawp-com/US-Business-Internships-2027) and [finance](https://github.com/coawp-com/US-Finance-Internships-2027), or [science & health in Canada](https://github.com/coawp-com/Canadian-Science-Health-Internships-2027).
 
 ## Science & Research
 
-<sub>551 open roles</sub>
+<sub>550 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -523,7 +523,6 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **QuEra Computing** | Quantum Applications Research, Intern | Boston, MA | — | Sep 27 | [Apply ↗](https://coawp.com/go/fefc9372-13b9-4f57-b47c-71239e7dc80c?from=github-us-science-health) |
 | ↳ | Quantum Error Correction Research, Intern | Boston, MA | — | Sep 27 | [Apply ↗](https://coawp.com/go/3c53e7fc-2da2-4c4a-8b29-38d73a0b3533?from=github-us-science-health) |
 | **Mars** | Petcare Quality and Food Safety, Intern | Arkansas | Summer 2027 | Sep 24 | [Apply ↗](https://coawp.com/go/772dcfac-2a1a-4050-a475-13f6dff6bb62?from=github-us-science-health) |
-| **Colgate-Palmolive** | Analytical Sciences, Intern | Topeka, KS | Summer 2027 | Sep 22 | [Apply ↗](https://coawp.com/go/0940b17a-3f50-4c59-8453-5edea96d1c43?from=github-us-science-health) |
 | **Nutrien** | Retail Field – Agronomy, Intern | Moultrie, GA | — | Sep 22 | [Apply ↗](https://coawp.com/go/33cd54c0-c3a9-4798-90b3-7311358bb791?from=github-us-science-health) |
 | **Clean Harbors** | Chemist, Intern | Sumter, SC | Summer 2027 | Sep 21 | [Apply ↗](https://coawp.com/go/9d48135f-e6ee-47f0-a2f3-904eaa8c97f3?from=github-us-science-health) |
 | **Colgate-Palmolive** | Clinical Nutrition & Claim, Co-op | Topeka, KS | Summer 2027<br><sub>3 or 6 months</sub> | Sep 20 | [Apply ↗](https://coawp.com/go/cb7c933a-14c5-4def-b434-9d37f99cf649?from=github-us-science-health) |
@@ -562,7 +561,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Healthcare
 
-<sub>250 open roles</sub>
+<sub>249 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -638,7 +637,6 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Intermountain Healthcare** | Hospital Pharmacy, Intern | United States | — | Dec 20 | [Apply ↗](https://coawp.com/go/778d4d29-2c9d-4609-868b-c2456149d946?from=github-us-science-health) |
 | **Saint Luke's** | Nursing, Intern | Overland Park, KS | — | Dec 20 | [Apply ↗](https://coawp.com/go/cdc036ff-619b-4384-b30d-74293b99d45a?from=github-us-science-health) |
 | **Providence** | Nursing Assistant, Student | Valdez, AK | — | Dec 18 | [Apply ↗](https://coawp.com/go/c73c92af-f0be-4ca6-b436-3373d6d0f674?from=github-us-science-health) |
-| ↳ | Nursing Assistant – Orthopedic, Student | Santa Monica, CA | — | Dec 18 | [Apply ↗](https://coawp.com/go/cdf1ac27-0c6c-4572-a417-5dca1b98a659?from=github-us-science-health) |
 | **Ascension** | Nursing, Intern | Mequon, WI | — | Dec 18 | [Apply ↗](https://coawp.com/go/1239e247-afa7-4144-bca3-d02435c15b8a?from=github-us-science-health) |
 | **Northwell Health** | Registered Nurse – Ambulatory Oncology, Student | Bay Shore, NY | — | Dec 18 | [Apply ↗](https://coawp.com/go/c7478d68-a11c-4dcd-8479-4fbf72d1b368?from=github-us-science-health) |
 | **Community Health Systems** | Nurse – Ortho, Intern | Gadsden, AL | — | Dec 18 | [Apply ↗](https://coawp.com/go/7423a194-cecc-48ac-8340-ca13122c44a3?from=github-us-science-health) |
