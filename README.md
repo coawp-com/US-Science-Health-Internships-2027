@@ -2,7 +2,7 @@
 
 # US Science & Health Internships 2027
 
-Summer, Fall and Spring 2027 science and health internships and co-ops in the US, in lab and field science, research and healthcare. **809 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Jan 1, 2027.
+Summer, Fall and Spring 2027 science and health internships and co-ops in the US, in lab and field science, research and healthcare. **810 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Jan 1, 2027.
 
 Top cities: Livermore, Boston, New York City, North Chicago and Allston. Terms: Spring, Summer and Fall 2027, mostly 3, 4, 6 or 12 months long.
 
@@ -25,14 +25,14 @@ New roles are added every day. Star this list to find it again, and so other stu
 
 | Category | Open roles | New this week |
 |:--|--:|--:|
-| [Science & Research](#science--research) | 552 | 9 |
+| [Science & Research](#science--research) | 553 | 9 |
 | [Healthcare](#healthcare) | 257 | 59 |
 
 Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2027), [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [business](https://github.com/coawp-com/US-Business-Internships-2027) and [finance](https://github.com/coawp-com/US-Finance-Internships-2027), or [science & health in Canada](https://github.com/coawp-com/Canadian-Science-Health-Internships-2027).
 
 ## Science & Research
 
-<sub>552 open roles</sub>
+<sub>553 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -292,6 +292,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | ↳ | R&D Bioscience, Intern | Charleston, SC | Summer 2027 | Dec 2 | [Apply ↗](https://coawp.com/go/69d08cdd-9a58-4618-a792-3fc488a1aa8a?from=github-us-science-health) |
 | **Environmental Defense Fund** | Climate Resilience & Mental Health, Intern | United States<br><sub>Remote</sub> | Summer 2027 | Dec 2 | [Apply ↗](https://coawp.com/go/1408de17-16b1-471e-8560-11f5c0901145?from=github-us-science-health) |
 | **HPE** | Research Associate – Labs, Intern | Milpitas, CA | — | Dec 2 | [Apply ↗](https://coawp.com/go/ff17858d-ae40-4d01-af0d-a451d728262f?from=github-us-science-health) |
+| **KLA** | Uncertainty Quantification and Risk Analysis, Intern | Ann Arbor, MI | — | Dec 2 | [Apply ↗](https://coawp.com/go/92c6ed10-00fe-4c68-a5c1-a1f38b63b49a?from=github-us-science-health) |
 | **National Laboratory of the Rockies** | Post Undergraduate/​Graduate – Molecular Biology, Intern | Golden, CO | — | Dec 2 | [Apply ↗](https://coawp.com/go/664b0a35-c696-49ad-a39b-317703cc91dd?from=github-us-science-health) |
 | **Nestlé** | Science & Analytical, Intern | Marysville, OH | Summer 2027<br><sub>3 months</sub> | Dec 2 | [Apply ↗](https://coawp.com/go/6c8e36c8-6910-401f-8b79-feb67ede5673?from=github-us-science-health) |
 | **Underwriters Laboratories** | Fire Science – Heat Transfer, Intern | Columbia, MD | Summer 2027<br><sub>3 months</sub> | Dec 2 | [Apply ↗](https://coawp.com/go/bd50f675-0051-4265-998f-089e14af7923?from=github-us-science-health) |
