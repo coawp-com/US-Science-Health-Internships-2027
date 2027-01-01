@@ -2,7 +2,7 @@
 
 # US Science & Health Internships 2027
 
-Summer, Fall and Spring 2027 science and health internships and co-ops in the US, in lab and field science, research and healthcare. **800 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Jan 1, 2027.
+Summer, Fall and Spring 2027 science and health internships and co-ops in the US, in lab and field science, research and healthcare. **801 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Jan 1, 2027.
 
 Top cities: Livermore, Boston, New York City, North Chicago and Allston. Terms: Spring, Summer and Fall 2027, mostly 3, 4, 6 or 12 months long.
 
@@ -25,14 +25,14 @@ New roles are added every day. Star this list to find it again, and so other stu
 
 | Category | Open roles | New this week |
 |:--|--:|--:|
-| [Science & Research](#science--research) | 550 | 8 |
+| [Science & Research](#science--research) | 551 | 8 |
 | [Healthcare](#healthcare) | 250 | 55 |
 
 Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2027), [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [business](https://github.com/coawp-com/US-Business-Internships-2027) and [finance](https://github.com/coawp-com/US-Finance-Internships-2027), or [science & health in Canada](https://github.com/coawp-com/Canadian-Science-Health-Internships-2027).
 
 ## Science & Research
 
-<sub>550 open roles</sub>
+<sub>551 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -213,6 +213,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Cincinnati Children’s Hospital and Medical Center** | Research, Student | Mobile, AL | — | Dec 8 | [Apply ↗](https://coawp.com/go/eeea3f74-5c13-4223-90df-a0e910432451?from=github-us-science-health) |
 | **Dow** | Research & Development, Co-op | Freeport, TX | 12 months | Dec 8 | [Apply ↗](https://coawp.com/go/bb237930-07e4-414f-be47-8410df0b0ab4?from=github-us-science-health) |
 | **EPRI** | Energy Supply – Materials and Energy Systems, Intern | Charlotte, NC | 4 months | Dec 8 | [Apply ↗](https://coawp.com/go/91e9b4d9-0170-4388-a58a-4b4322dc66d6?from=github-us-science-health) |
+| **Racetrac** | Culinary, Intern | Atlanta, GA | — | Dec 8 | [Apply ↗](https://coawp.com/go/e2c6a4b4-9284-4e81-b872-527b13bf06b3?from=github-us-science-health) |
 | **Sartorius** | Research – Small-scale Bioprocessing, Intern | Marlborough, MA | 6 months | Dec 8 | [Apply ↗](https://coawp.com/go/8ff8a27a-c4a2-42d5-9793-6094617b9537?from=github-us-science-health) |
 | **Shell** | Meteorology, Intern | Houston, TX | — | Dec 8 | [Apply ↗](https://coawp.com/go/eaa0334a-ea44-498b-9212-420c72c7fc97?from=github-us-science-health) |
 | **State of North Carolina** | Applied Restoration Ecologist – Program Development, Intern | North Carolina | Summer 2027 | Dec 8 | [Apply ↗](https://coawp.com/go/028b9dd4-434e-4484-a53e-c39fd976ee83?from=github-us-science-health) |
