@@ -2,13 +2,13 @@
 
 # US Science & Health Internships 2027
 
-Summer, Fall and Spring 2027 science and health internships and co-ops in the US, in lab and field science, research and healthcare. **822 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Jan 2, 2027.
+Summer, Fall and Spring 2027 science and health internships and co-ops in the US, in lab and field science, research and healthcare. **821 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Jan 2, 2027.
 
 Top cities: Livermore, Boston, New York City, North Chicago and Allston. Terms: Spring, Summer and Fall 2027, mostly 3, 4, 6 or 12 months long.
 
 ## New this week
 
-<sub>The newest 5 of 76 added in the past 7 days</sub>
+<sub>The newest 5 of 75 added in the past 7 days</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -26,7 +26,7 @@ New roles are added every day. Star this list to find it again, and so other stu
 | Category | Open roles | New this week |
 |:--|--:|--:|
 | [Science & Research](#science--research) | 550 | 10 |
-| [Healthcare](#healthcare) | 272 | 66 |
+| [Healthcare](#healthcare) | 271 | 65 |
 
 Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2027), [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [business](https://github.com/coawp-com/US-Business-Internships-2027) and [finance](https://github.com/coawp-com/US-Finance-Internships-2027), or [science & health in Canada](https://github.com/coawp-com/Canadian-Science-Health-Internships-2027).
 
@@ -561,7 +561,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Healthcare
 
-<sub>272 open roles</sub>
+<sub>271 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -581,7 +581,6 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Walmart** | Pharmacy Pre-Grad, Intern | [Madison, MS](https://coawp.com/go/2c113e94-294f-45c9-8a6c-45b79d859569?from=github-us-science-health)<br>[United States](https://coawp.com/go/d09fdf82-f47e-4774-a64a-9d5480aef83b?from=github-us-science-health)<br>[Seguin, TX](https://coawp.com/go/7e5e8d24-1df8-4c4b-b52b-02f61ae45ce8?from=github-us-science-health)<br>[Kankakee, IL](https://coawp.com/go/81402d75-0766-441e-ba7f-00f4b62a9d29?from=github-us-science-health)<br><sub>[+2 more postings](https://coawp.com/?near=5128581&radius=country&field=science_health&company=walmart&q=%22Pharmacy%20Pre-Grad%2C%20Intern%22&utm_source=github&utm_medium=readme&utm_campaign=us-science-health)</sub> | — | Dec 30 | [Apply ↗](https://coawp.com/go/2c113e94-294f-45c9-8a6c-45b79d859569?from=github-us-science-health) |
 | ↳ | Pharmacy Pre-Grad, Intern | [Leitchfield, KY](https://coawp.com/go/875ff727-31ea-48e6-829b-06c38133875f?from=github-us-science-health)<br>[United States](https://coawp.com/go/28c9ea57-4f37-4746-8ff5-10bee42d6a1e?from=github-us-science-health)<br>[Marquette, MI](https://coawp.com/go/4e9cd4c5-9100-48a6-9241-5971dbecbc3c?from=github-us-science-health)<br>[Logansport, IN](https://coawp.com/go/3ddd334c-e8f6-4e8c-bf7f-78556b9733fe?from=github-us-science-health)<br><sub>[+31 more postings](https://coawp.com/?near=5128581&radius=country&field=science_health&company=walmart&q=%22Pharmacy%20Pre-Grad%2C%20Intern%22&utm_source=github&utm_medium=readme&utm_campaign=us-science-health)</sub> | — | Dec 30 | [Apply ↗](https://coawp.com/go/875ff727-31ea-48e6-829b-06c38133875f?from=github-us-science-health) |
 | **Albertsons** | Pharmacy, Intern | [Los Lunas, NM](https://coawp.com/go/3650d097-9417-412f-a98b-fdeb325af4c5?from=github-us-science-health)<br>[Santa Fe, NM](https://coawp.com/go/1d21780d-7335-4831-8682-927250ac6aac?from=github-us-science-health)<br>[Abilene, TX](https://coawp.com/go/1ae57831-ecc4-47d1-80d0-802fd789e1ff?from=github-us-science-health)<br>[Albuquerque, NM](https://coawp.com/go/b7094f42-1769-4b1f-bd25-b243b55d8acf?from=github-us-science-health)<br><sub>[+2 more postings](https://coawp.com/?near=5128581&radius=country&field=science_health&company=albertsons&q=%22Pharmacy%2C%20Intern%22&utm_source=github&utm_medium=readme&utm_campaign=us-science-health)</sub> | — | Dec 30 | [Apply ↗](https://coawp.com/go/3650d097-9417-412f-a98b-fdeb325af4c5?from=github-us-science-health) |
-| **Northwell Health** | Registered Nurse – Skilled Nursing Facility, Student | Manhasset, NY | — | Dec 30 | [Apply ↗](https://coawp.com/go/1aafc025-ab27-429f-8fa7-a404852d6d83?from=github-us-science-health) |
 | **Community Health Systems** | Nurse – Telemetry, Intern | Bullhead City, AZ | — | Dec 30 | [Apply ↗](https://coawp.com/go/18d6c0cb-b4b4-4ae2-8ff1-30a9f91de3a4?from=github-us-science-health) |
 | **Oscar Health** | Pharmacy, Intern | New York City, NY | Summer 2027 | Dec 30 | [Apply ↗](https://coawp.com/go/77b056a3-47cb-4b3e-9e20-377cfc58c4b1?from=github-us-science-health) |
 | **Lifepoint Health** | Respiratory Therapy Second Year PRN, Student | Lake Havasu City, AZ | — | Dec 30 | [Apply ↗](https://coawp.com/go/d3c0f928-073c-4db1-b6be-56965ffa2ea4?from=github-us-science-health) |
