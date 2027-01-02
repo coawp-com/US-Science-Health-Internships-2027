@@ -2,7 +2,7 @@
 
 # US Science & Health Internships 2027
 
-Summer, Fall and Spring 2027 science and health internships and co-ops in the US, in lab and field science, research and healthcare. **812 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Jan 1, 2027.
+Summer, Fall and Spring 2027 science and health internships and co-ops in the US, in lab and field science, research and healthcare. **813 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Jan 1, 2027.
 
 Top cities: Livermore, Boston, New York City, North Chicago and Allston. Terms: Spring, Summer and Fall 2027, mostly 3, 4, 6 or 12 months long.
 
@@ -25,14 +25,14 @@ New roles are added every day. Star this list to find it again, and so other stu
 
 | Category | Open roles | New this week |
 |:--|--:|--:|
-| [Science & Research](#science--research) | 553 | 10 |
+| [Science & Research](#science--research) | 554 | 10 |
 | [Healthcare](#healthcare) | 259 | 61 |
 
 Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2027), [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [business](https://github.com/coawp-com/US-Business-Internships-2027) and [finance](https://github.com/coawp-com/US-Finance-Internships-2027), or [science & health in Canada](https://github.com/coawp-com/Canadian-Science-Health-Internships-2027).
 
 ## Science & Research
 
-<sub>553 open roles</sub>
+<sub>554 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -75,6 +75,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Alcoa** | Smelting and Casting Technology, Intern | New Kensington, PA | Summer 2027 | Dec 20 | [Apply ↗](https://coawp.com/go/5a099f77-17e7-4cac-a5da-3ccca83b2205?from=github-us-science-health) |
 | **Amgen** | Process Development – Manufacturing, Intern | Thousand Oaks, CA | Summer 2027 | Dec 20 | [Apply ↗](https://coawp.com/go/b217f2fb-4dd2-4e1e-831a-09a34ca27259?from=github-us-science-health) |
 | **Baxter** | R&D, Intern | Round Lake, IL | — | Dec 20 | [Apply ↗](https://coawp.com/go/957e2a91-959a-48c5-846a-f25fe6d45204?from=github-us-science-health) |
+| **Haleon** | VCU School of Pharmaceutical Sciences, Intern | Richmond, VA | Summer 2027 | Dec 20 | [Apply ↗](https://coawp.com/go/c13a37d3-c6f6-4f35-a3fc-7c597f2c457c?from=github-us-science-health) |
 | **Kodak** | R&D Formulation and Materials, Intern | Oakdale, MN | — | Dec 20 | [Apply ↗](https://coawp.com/go/2bf1ec3f-f9d4-4eb3-a1ce-0c9c88d287ce?from=github-us-science-health) |
 | **Mars** | Snacking Research and Development, Intern | Chicago, IL | Summer 2027 | Dec 20 | [Apply ↗](https://coawp.com/go/8050dd1a-f9ba-4142-9c7c-a01368fc55a8?from=github-us-science-health) |
 | **National Laboratory of the Rockies** | Post-Undergraduate Chemical Engineering, Intern | Golden, CO | Summer 2027<br><sub>12 months</sub> | Dec 20 | [Apply ↗](https://coawp.com/go/d4ee746b-dea0-4689-85b6-34363e81364c?from=github-us-science-health) |
